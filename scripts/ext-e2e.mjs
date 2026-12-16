@@ -29,6 +29,16 @@ async function expectPill(page, label) {
   if (count !== 1) throw new Error(`${label}: ${count} pills on the focal post after X re-rendered it`);
   const text = (await focal.locator('.tn-pill').innerText()).trim();
   const others = await page.locator('article:not([tabindex="-1"]) .tn-ext').count();
+  if (/notext/.test(label)) {
+    // Pill must sit above the action bar and above the reply composer, not at the article's end.
+    const pos = await focal.evaluate((a) => {
+      const pill = a.querySelector('.tn-ext');
+      const before = (el) => !!el && !!(pill.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING);
+      return { group: before(a.querySelector('[role="group"]')), composer: before(a.querySelector('[data-testid="tweetTextarea_0"]')), stamp: before(a.querySelector('a[href$="/2132541635430928570"]')) };
+    });
+    console.log(`${label}: placement`, JSON.stringify(pos));
+    if (!pos.group || !pos.composer || !pos.stamp) throw new Error(`${label}: pill is not above the timestamp row, action bar and composer`);
+  }
   console.log(`${label}: pill "${text}" title="${await focal.locator('.tn-pill').getAttribute('title')}" · pills on untracked posts: ${others}`);
   await focal.locator('.tn-pill').click();
   await focal.locator('.tn-ext-body').waitFor();
@@ -91,7 +101,7 @@ async function injected(qs) {
   }
 }
 
-for (const qs of ['', '?notime']) {
+for (const qs of ['', '?notime', '?notext']) {
   await injected(qs);
   await realExtension(qs);
 }

@@ -73,9 +73,49 @@
       box.appendChild(open);
       pill.setAttribute('aria-expanded', 'true');
     });
-    const text = article.querySelector('[data-testid="tweetText"]');
-    if (text && text.parentElement) text.parentElement.insertAdjacentElement('afterend', box);
-    else article.appendChild(box);
+    place(article, box);
+  }
+
+  const EXACT_STATUS_RE = /^\/[^/]+\/status\/\d+\/?$/;
+  const TIME_TEXT_RE = /·|\b[AP]M\b|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/i;
+
+  // The child of the lowest common ancestor of `a` and `b` that contains `a` (null if unrelated).
+  function childTowards(a, b) {
+    for (let n = a; n && n.parentElement; n = n.parentElement) {
+      if (n.parentElement.contains(b) && !n.contains(b)) return n;
+    }
+    return null;
+  }
+
+  // Put the pill right under the post text, never after the reply composer (the detail-page article holds both).
+  function place(article, box) {
+    // 1. After the parent of the tweet text.
+    const text = Array.from(article.querySelectorAll('[data-testid="tweetText"]')).find((t) => !t.closest('[data-testid="quoteTweet"]'));
+    if (text && text.parentElement) return void text.parentElement.insertAdjacentElement('afterend', box);
+    const group = article.querySelector('[role="group"]');
+    const composer = article.querySelector('[data-testid="tweetTextarea_0"], [contenteditable="true"], [contenteditable=""]');
+    // 2. Before the timestamp/views row: the status link whose path is exactly /handle/status/id and reads like a time.
+    const stamp = Array.from(article.querySelectorAll('a[href*="/status/"]')).find((a) => {
+      if (!EXACT_STATUS_RE.test(pathOf(a))) return false;
+      const q = a.parentElement && a.parentElement.closest('[role="link"], [data-testid="quoteTweet"]');
+      if (q && q !== article && article.contains(q)) return false;
+      return TIME_TEXT_RE.test((a.textContent || '').trim());
+    });
+    if (stamp) {
+      const anchor = (group && childTowards(stamp, group)) || (composer && childTowards(stamp, composer));
+      if (anchor) return void anchor.insertAdjacentElement('beforebegin', box);
+    }
+    // 3. Before the action bar.
+    if (group && !(composer && group.compareDocumentPosition(composer) & Node.DOCUMENT_POSITION_PRECEDING)) {
+      return void group.insertAdjacentElement('beforebegin', box);
+    }
+    // 4. Never after the composer: insert before its container, at the end only when there is no composer.
+    if (composer) {
+      let c = composer;
+      while (c.parentElement && c.parentElement !== article && !c.parentElement.querySelector('[role="group"], a[href*="/status/"]')) c = c.parentElement;
+      return void c.insertAdjacentElement('beforebegin', box);
+    }
+    article.appendChild(box);
   }
 
   function check(article) {
