@@ -1,8 +1,8 @@
 {
   "source": "Centaur API v2 (live)",
-  "computedAt": "2026-12-16T17:50:55.461Z",
-  "stale": true,
-  "lastRefresh": "2026-12-16T17:47:45.619Z",
+  "computedAt": "2026-12-16T18:42:00.093Z",
+  "stale": false,
+  "lastRefresh": "2026-12-16T18:42:00.444Z",
   "rateLimitedUntil": null,
   "count": 70,
   "order": "contradictions_first",
@@ -116,7 +116,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "b2c8a7cb-fbb7-41b6-a6e8-09935f9462ca",
@@ -227,7 +227,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "34a21729-dd28-444d-969b-7bbae6714079",
@@ -338,7 +338,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "cd8e9f9d-73d5-42f8-bebc-d424c514d18b",
@@ -449,7 +449,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "e3a58973-f337-483f-8e65-d12140432648",
@@ -545,7 +545,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "d94b4417-a45a-433b-aa0d-627c63d0bde6",
@@ -656,7 +656,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "4336e688-badf-4019-bd79-7208060b6d71",
@@ -674,7 +674,7 @@
         "handle": "blknoiz06",
         "displayName": "Ansem 🐂🀄️",
         "profileUrl": "https://x.com/blknoiz06",
-        "audienceCount": 1436373
+        "audienceCount": 1436392
       },
       "verdict": {
         "code": "exited_before",
@@ -752,7 +752,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "5a1fde85-5580-41e6-b45a-ee54ac88613f",
@@ -770,7 +770,7 @@
         "handle": "Biotech2k1",
         "displayName": "Biotech2k",
         "profileUrl": "https://x.com/Biotech2k1",
-        "audienceCount": 39084
+        "audienceCount": 39081
       },
       "verdict": {
         "code": "exited_before",
@@ -859,8 +859,8 @@
             "positionId": 634146,
             "openAt": "2026-12-10T23:58:13.000Z",
             "openPrice": 276.2819,
-            "currentPrice": 276.08625,
-            "currentReturnPercentage": -0.07,
+            "currentPrice": 277.61,
+            "currentReturnPercentage": 0.48,
             "openingMessageId": "bdd676de-ba1d-4859-9748-05157854d519"
           },
           "heldAtPost": true,
@@ -894,7 +894,7 @@
           },
           "verdict": {
             "code": "backed",
-            "label": "Backed — holding since Dec 10, −0.1%",
+            "label": "Backed — holding since Dec 10, +0.5%",
             "tone": "green",
             "stamp": "BACKED"
           },
@@ -908,7 +908,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long SNOW since Dec 10 · entry $276.28 · now $276.09 · −0.1%",
+              "text": "Open long SNOW since Dec 10 · entry $276.28 · now $277.61 · +0.5%",
               "url": "https://x.com/Biotech2k1/status/2131176693637464237"
             },
             {
@@ -924,7 +924,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "8074d70b-c315-4536-92fc-6515491ee685",
@@ -942,7 +942,7 @@
         "handle": "blknoiz06",
         "displayName": "Ansem 🐂🀄️",
         "profileUrl": "https://x.com/blknoiz06",
-        "audienceCount": 1436373
+        "audienceCount": 1436392
       },
       "verdict": {
         "code": "exited_before",
@@ -1020,7 +1020,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "d2281995-0831-4e80-98f8-29f8e4fc0721",
@@ -1131,7 +1131,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "57f83ec4-543d-4ecc-9ac9-f4952a593a0f",
@@ -1149,7 +1149,7 @@
         "handle": "TheLongInvest",
         "displayName": "The Long Investor",
         "profileUrl": "https://x.com/TheLongInvest",
-        "audienceCount": 278629
+        "audienceCount": 278623
       },
       "verdict": {
         "code": "shill_exit",
@@ -1179,8 +1179,8 @@
             "positionId": 596519,
             "openAt": "2026-12-11T14:50:25.000Z",
             "openPrice": 125.175,
-            "currentPrice": 120.22,
-            "currentReturnPercentage": -3.96,
+            "currentPrice": 121.00925,
+            "currentReturnPercentage": -3.33,
             "openingMessageId": "6e041f9a-6af2-405a-b78f-f877e51478e6"
           },
           "heldAtPost": true,
@@ -1228,7 +1228,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long NVDA since Dec 11 · entry $125.18 · now $120.22 · −4.0%",
+              "text": "Open long NVDA since Dec 11 · entry $125.18 · now $121.01 · −3.3%",
               "url": "https://x.com/TheLongInvest/status/2131401220258517043"
             },
             {
@@ -1255,8 +1255,8 @@
             "positionId": 596517,
             "openAt": "2026-12-03T17:35:17.000Z",
             "openPrice": 115.6418,
-            "currentPrice": 87.8747005,
-            "currentReturnPercentage": -24.01,
+            "currentPrice": 88.765,
+            "currentReturnPercentage": -23.24,
             "openingMessageId": "76749794-28dd-461a-b3a8-1aeac29e92ae"
           },
           "heldAtPost": true,
@@ -1270,7 +1270,7 @@
           },
           "verdict": {
             "code": "backed",
-            "label": "Backed — holding since Dec 3, −24.0%",
+            "label": "Backed — holding since Dec 3, −23.2%",
             "tone": "green",
             "stamp": "BACKED"
           },
@@ -1284,7 +1284,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long NBIS since Dec 3 · entry $115.64 · now $87.87 · −24.0%",
+              "text": "Open long NBIS since Dec 3 · entry $115.64 · now $88.77 · −23.2%",
               "url": "https://x.com/TheLongInvest/status/2128543610241179975"
             },
             {
@@ -1306,8 +1306,8 @@
             "positionId": 596518,
             "openAt": "2026-12-11T13:21:50.000Z",
             "openPrice": 87.615,
-            "currentPrice": 88.945,
-            "currentReturnPercentage": 1.52,
+            "currentPrice": 89.425,
+            "currentReturnPercentage": 2.07,
             "openingMessageId": "69cbcfc6-6757-40a2-b61a-10df762e8d83"
           },
           "heldAtPost": true,
@@ -1355,7 +1355,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long SNDK since Dec 11 · entry $87.62 · now $88.95 · +1.5%",
+              "text": "Open long SNDK since Dec 11 · entry $87.62 · now $89.43 · +2.1%",
               "url": "https://x.com/TheLongInvest/status/2131378931034919247"
             },
             {
@@ -1420,7 +1420,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "b8e51adc-ccb1-4232-856d-eb75200900d9",
@@ -1438,7 +1438,7 @@
         "handle": "TheLongInvest",
         "displayName": "The Long Investor",
         "profileUrl": "https://x.com/TheLongInvest",
-        "audienceCount": 278629
+        "audienceCount": 278623
       },
       "verdict": {
         "code": "shill_exit",
@@ -1468,8 +1468,8 @@
             "positionId": 596519,
             "openAt": "2026-12-11T14:50:25.000Z",
             "openPrice": 125.175,
-            "currentPrice": 120.22,
-            "currentReturnPercentage": -3.96,
+            "currentPrice": 121.00925,
+            "currentReturnPercentage": -3.33,
             "openingMessageId": "6e041f9a-6af2-405a-b78f-f877e51478e6"
           },
           "heldAtPost": true,
@@ -1517,7 +1517,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long NVDA since Dec 11 · entry $125.18 · now $120.22 · −4.0%",
+              "text": "Open long NVDA since Dec 11 · entry $125.18 · now $121.01 · −3.3%",
               "url": "https://x.com/TheLongInvest/status/2131401220258517043"
             },
             {
@@ -1533,7 +1533,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "70f83c65-c9e2-4ae4-b533-c100f6738a24",
@@ -1581,8 +1581,8 @@
             "positionId": 582004,
             "openAt": "2026-12-11T23:18:11.000Z",
             "openPrice": 121.5526,
-            "currentPrice": 131.44,
-            "currentReturnPercentage": -8.13,
+            "currentPrice": 132.6525,
+            "currentReturnPercentage": -9.13,
             "openingMessageId": "97d3dff0-1e80-4896-b114-6575fc995a43"
           },
           "heldAtPost": true,
@@ -1640,7 +1640,7 @@
             },
             {
               "kind": "held",
-              "text": "Open short ANT since Dec 11 · entry $121.55 · now $131.44 · −8.1%",
+              "text": "Open short ANT since Dec 11 · entry $121.55 · now $132.65 · −9.1%",
               "url": "https://x.com/Wild_Randomness/status/2131529006386438159"
             },
             {
@@ -1666,7 +1666,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "27b4a2cd-512b-4edc-8e44-ea8e1c246e86",
@@ -1714,8 +1714,8 @@
             "positionId": 612367,
             "openAt": "2026-12-11T14:33:47.000Z",
             "openPrice": 1057.3,
-            "currentPrice": 1019.0125,
-            "currentReturnPercentage": 3.62,
+            "currentPrice": 1015.9175,
+            "currentReturnPercentage": 3.91,
             "openingMessageId": "27b4a2cd-512b-4edc-8e44-ea8e1c246e86"
           },
           "heldAtPost": true,
@@ -1739,7 +1739,7 @@
           },
           "verdict": {
             "code": "backed",
-            "label": "Backed — holding since Dec 11, +3.6%",
+            "label": "Backed — holding since Dec 11, +3.9%",
             "tone": "green",
             "stamp": "BACKED"
           },
@@ -1753,7 +1753,7 @@
             },
             {
               "kind": "held",
-              "text": "Open short COST since Dec 11 · entry $1,057 · now $1,019 · +3.6%",
+              "text": "Open short COST since Dec 11 · entry $1,057 · now $1,016 · +3.9%",
               "url": "https://x.com/ripster47/status/2131397034078880003"
             },
             {
@@ -1775,8 +1775,8 @@
             "positionId": 612368,
             "openAt": "2026-12-11T16:02:35.000Z",
             "openPrice": 344.15,
-            "currentPrice": 358.4075,
-            "currentReturnPercentage": 4.14,
+            "currentPrice": 358.96255,
+            "currentReturnPercentage": 4.3,
             "openingMessageId": "2c3c2bb4-2b03-431b-8622-3f7eeb8e337b"
           },
           "heldAtPost": true,
@@ -1824,7 +1824,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long AVGO since Dec 11 · entry $344.15 · now $358.41 · +4.1%",
+              "text": "Open long AVGO since Dec 11 · entry $344.15 · now $358.96 · +4.3%",
               "url": "https://x.com/ripster47/status/2131419382773662001"
             },
             {
@@ -1845,7 +1845,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "54cb0af0-9e19-49b9-b8ff-a8644d27b9fc",
@@ -1863,7 +1863,7 @@
         "handle": "based16z",
         "displayName": "based16z",
         "profileUrl": "https://x.com/based16z",
-        "audienceCount": 128621
+        "audienceCount": 128620
       },
       "verdict": {
         "code": "shill_exit",
@@ -1956,7 +1956,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "35567213-fdcc-4de1-8e47-50a3532775aa",
@@ -2126,7 +2126,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "a768aba5-ef54-40fa-83eb-8923802ddc2a",
@@ -2238,7 +2238,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "d455073a-d0ba-4dd8-8758-e020e03685fc",
@@ -2349,7 +2349,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "1a95ae2a-79fe-4734-834a-41872daa03d6",
@@ -2460,7 +2460,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "d8a0f473-c06f-4924-8a23-87a65d1706c4",
@@ -2645,7 +2645,609 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "908bbdac-9e68-4229-957c-db4876681a02",
+      "url": "https://x.com/robin_j_brooks/status/2133270996560031839",
+      "statusId": "2133270996560031839",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:40:14.000Z",
+      "text": "@even_look Looks like that will be sooner rather than later...",
+      "isReply": true,
+      "author": {
+        "traderId": 3128,
+        "name": "Robin Brooks",
+        "slug": "robin-brooks",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/931170812262010880/-X2Xdf_U_400x400.jpg",
+        "handle": "robin_j_brooks",
+        "displayName": "Robin Brooks",
+        "profileUrl": "https://x.com/robin_j_brooks",
+        "audienceCount": 405167
+      },
+      "verdict": {
+        "code": "talk_only",
+        "label": "Talk, no trade — no position on EUR",
+        "tone": "amber",
+        "stamp": "TALK ONLY"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": null,
+        "medianReturnPercentage": null,
+        "averageReturnPercentage": null,
+        "positionsCount": 0,
+        "longCount": 0,
+        "shortCount": 0
+      },
+      "notes": [
+        {
+          "asset": "EUR",
+          "assetId": 856,
+          "direction": "short",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": false,
+          "heldNow": null,
+          "heldAtPost": false,
+          "openNearPost": null,
+          "talkOnly": true,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "talk_only",
+            "label": "Talk, no trade — no position on EUR",
+            "tone": "amber",
+            "stamp": "TALK ONLY"
+          },
+          "assetName": "EUR/USD",
+          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/EUR.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: short EUR · posted Dec 16 18:40 UTC",
+              "url": "https://x.com/robin_j_brooks/status/2133270996560031839"
+            },
+            {
+              "kind": "not_held",
+              "text": "No open short position on EUR right now",
+              "url": null
+            },
+            {
+              "kind": "no_open",
+              "text": "No EUR trade opened within 24h of the post",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on EUR in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "1084dbab-83e8-466d-83e7-e8febc48b2b7",
+      "url": "https://x.com/jords/status/2133270894168662322",
+      "statusId": "2133270894168662322",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:39:50.000Z",
+      "text": "BTC trading like it caused cancer",
+      "isReply": false,
+      "author": {
+        "traderId": 1042,
+        "name": "jords",
+        "slug": "jords",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1846181078442106880/WvdVeNBj_400x400.jpg",
+        "handle": "jords",
+        "displayName": "jords",
+        "profileUrl": "https://x.com/jords",
+        "audienceCount": 75832
+      },
+      "verdict": {
+        "code": "talk_only",
+        "label": "Talk, no trade — no position on BTC",
+        "tone": "amber",
+        "stamp": "TALK ONLY"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 36.36,
+        "medianReturnPercentage": -1.19,
+        "averageReturnPercentage": -2.11,
+        "positionsCount": 11,
+        "longCount": 10,
+        "shortCount": 2
+      },
+      "notes": [
+        {
+          "asset": "BTC",
+          "assetId": 1,
+          "direction": "short",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": false,
+          "heldNow": null,
+          "heldAtPost": false,
+          "openNearPost": null,
+          "talkOnly": true,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 2
+          },
+          "verdict": {
+            "code": "talk_only",
+            "label": "Talk, no trade — no position on BTC",
+            "tone": "amber",
+            "stamp": "TALK ONLY"
+          },
+          "assetName": "Bitcoin",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: short BTC · posted Dec 16 18:39 UTC",
+              "url": "https://x.com/jords/status/2133270894168662322"
+            },
+            {
+              "kind": "not_held",
+              "text": "No open short position on BTC right now",
+              "url": null
+            },
+            {
+              "kind": "no_open",
+              "text": "No BTC trade opened within 24h of the post",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "2 positions opened on BTC in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "8411371d-5dc6-4b96-adf8-dd996869721e",
+      "url": "https://x.com/fundstrat/status/2133269019897565349",
+      "statusId": "2133269019897565349",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:32:23.000Z",
+      "text": "Agree https://t.co/010qAUd0BC",
+      "isReply": false,
+      "author": {
+        "traderId": 1271,
+        "name": "Tom Lee",
+        "slug": "thomas-lee",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1946026960305410048/h2oEpnJS_400x400.jpg",
+        "handle": "fundstrat",
+        "displayName": "Thomas (Tom) Lee (not drummer) FundstratDirect.com",
+        "profileUrl": "https://x.com/fundstrat",
+        "audienceCount": 672981
+      },
+      "verdict": {
+        "code": "talk_only",
+        "label": "Talk, no trade — no position on XLF",
+        "tone": "amber",
+        "stamp": "TALK ONLY"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 50,
+        "medianReturnPercentage": -8.27,
+        "averageReturnPercentage": -8.27,
+        "positionsCount": 2,
+        "longCount": 3,
+        "shortCount": 0
+      },
+      "notes": [
+        {
+          "asset": "XLF",
+          "assetId": 1084,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": false,
+          "heldNow": null,
+          "heldAtPost": false,
+          "openNearPost": null,
+          "talkOnly": true,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "talk_only",
+            "label": "Talk, no trade — no position on XLF",
+            "tone": "amber",
+            "stamp": "TALK ONLY"
+          },
+          "assetName": "Financial Select Sector SPDR Fund",
+          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/financial-SPDR--big.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long XLF · posted Dec 16 18:32 UTC",
+              "url": "https://x.com/fundstrat/status/2133269019897565349"
+            },
+            {
+              "kind": "not_held",
+              "text": "No open long position on XLF right now",
+              "url": null
+            },
+            {
+              "kind": "no_open",
+              "text": "No XLF trade opened within 24h of the post",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on XLF in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "2cb04b04-ca32-4586-ab0f-fb83a741b227",
+      "url": "https://x.com/eliant_capital/status/2133265177953116246",
+      "statusId": "2133265177953116246",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:17:07.000Z",
+      "text": "2027 is going to be a huge year for robotics",
+      "isReply": false,
+      "author": {
+        "traderId": 730,
+        "name": "Eliant Capital",
+        "slug": "eliant-capital",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1976469775640358912/JZ9RPHyl_400x400.jpg",
+        "handle": "eliant_capital",
+        "displayName": "Eliant Capital",
+        "profileUrl": "https://x.com/eliant_capital",
+        "audienceCount": 207482
+      },
+      "verdict": {
+        "code": "talk_only",
+        "label": "Talk, no trade — no position on BOTZ",
+        "tone": "amber",
+        "stamp": "TALK ONLY"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 60.23,
+        "medianReturnPercentage": 1.68,
+        "averageReturnPercentage": 4.06,
+        "positionsCount": 176,
+        "longCount": 159,
+        "shortCount": 19
+      },
+      "notes": [
+        {
+          "asset": "BOTZ",
+          "assetId": 1521,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": false,
+          "heldNow": null,
+          "heldAtPost": false,
+          "openNearPost": null,
+          "talkOnly": true,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "talk_only",
+            "label": "Talk, no trade — no position on BOTZ",
+            "tone": "amber",
+            "stamp": "TALK ONLY"
+          },
+          "assetName": "Global X Robotics & Artificial Intelligence ETF",
+          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/global-x--big.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long BOTZ · posted Dec 16 18:17 UTC",
+              "url": "https://x.com/eliant_capital/status/2133265177953116246"
+            },
+            {
+              "kind": "not_held",
+              "text": "No open long position on BOTZ right now",
+              "url": null
+            },
+            {
+              "kind": "no_open",
+              "text": "No BOTZ trade opened within 24h of the post",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on BOTZ in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "b71cc820-f014-44e8-aa7b-37ddaf0a91a1",
+      "url": "https://x.com/MartinShkreli/status/2133263546666688637",
+      "statusId": "2133263546666688637",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:10:38.000Z",
+      "text": "@PolarizingLit this is the biggest POS",
+      "isReply": true,
+      "author": {
+        "traderId": 213,
+        "name": "Martin Shkreli",
+        "slug": "martin-shkreli",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2097525632427282432/c7tdYJlv_400x400.jpg",
+        "handle": "MartinShkreli",
+        "displayName": "Martin Shkreli",
+        "profileUrl": "https://x.com/MartinShkreli",
+        "audienceCount": 646429
+      },
+      "verdict": {
+        "code": "talk_only",
+        "label": "Talk, no trade — no position on LAES",
+        "tone": "amber",
+        "stamp": "TALK ONLY"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 90,
+        "medianReturnPercentage": 27.37,
+        "averageReturnPercentage": 29.77,
+        "positionsCount": 10,
+        "longCount": 1,
+        "shortCount": 9
+      },
+      "notes": [
+        {
+          "asset": "LAES",
+          "assetId": 1863,
+          "direction": "short",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": false,
+          "heldNow": null,
+          "heldAtPost": false,
+          "openNearPost": null,
+          "talkOnly": true,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "talk_only",
+            "label": "Talk, no trade — no position on LAES",
+            "tone": "amber",
+            "stamp": "TALK ONLY"
+          },
+          "assetName": "SEALSQ",
+          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/sealsq--big.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: short LAES · posted Dec 16 18:10 UTC",
+              "url": "https://x.com/MartinShkreli/status/2133263546666688637"
+            },
+            {
+              "kind": "not_held",
+              "text": "No open short position on LAES right now",
+              "url": null
+            },
+            {
+              "kind": "no_open",
+              "text": "No LAES trade opened within 24h of the post",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on LAES in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "7d7e4a62-4a12-41bd-b797-baa10a21ac49",
+      "url": "https://x.com/Hoyooyoo/status/2133259711025942813",
+      "statusId": "2133259711025942813",
+      "platform": "X",
+      "writtenAt": "2026-12-16T17:55:23.000Z",
+      "text": "MSTR，给到目标价36.5吧，多5毛哈。 https://t.co/p2ojXgBbHx",
+      "isReply": false,
+      "author": {
+        "traderId": 3023,
+        "name": "Hoyooyoo",
+        "slug": "hoyooyoo",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1348954898386149382/Yf1kNBc9_400x400.jpg",
+        "handle": "Hoyooyoo",
+        "displayName": "秋生trader",
+        "profileUrl": "https://x.com/Hoyooyoo",
+        "audienceCount": 66967
+      },
+      "verdict": {
+        "code": "talk_only",
+        "label": "Talk, no trade — no position on MSTR",
+        "tone": "amber",
+        "stamp": "TALK ONLY"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 51.85,
+        "medianReturnPercentage": 0.29,
+        "averageReturnPercentage": 0.43,
+        "positionsCount": 108,
+        "longCount": 56,
+        "shortCount": 57
+      },
+      "notes": [
+        {
+          "asset": "MSTR",
+          "assetId": 817,
+          "direction": "short",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": false,
+          "heldNow": null,
+          "heldAtPost": false,
+          "openNearPost": null,
+          "talkOnly": true,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "talk_only",
+            "label": "Talk, no trade — no position on MSTR",
+            "tone": "amber",
+            "stamp": "TALK ONLY"
+          },
+          "assetName": "MicroStrategy (Strategy)",
+          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/strategy.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: short MSTR · posted Dec 16 17:55 UTC",
+              "url": "https://x.com/Hoyooyoo/status/2133259711025942813"
+            },
+            {
+              "kind": "not_held",
+              "text": "No open short position on MSTR right now",
+              "url": null
+            },
+            {
+              "kind": "no_open",
+              "text": "No MSTR trade opened within 24h of the post",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on MSTR in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "e4b574a6-6ee6-45a7-bee7-806f4c835c23",
+      "url": "https://x.com/Hoyooyoo/status/2133259092743667853",
+      "statusId": "2133259092743667853",
+      "platform": "X",
+      "writtenAt": "2026-12-16T17:52:56.000Z",
+      "text": "@lilyguo1127 36问题不大。",
+      "isReply": true,
+      "author": {
+        "traderId": 3023,
+        "name": "Hoyooyoo",
+        "slug": "hoyooyoo",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1348954898386149382/Yf1kNBc9_400x400.jpg",
+        "handle": "Hoyooyoo",
+        "displayName": "秋生trader",
+        "profileUrl": "https://x.com/Hoyooyoo",
+        "audienceCount": 66967
+      },
+      "verdict": {
+        "code": "talk_only",
+        "label": "Talk, no trade — no position on MSTR",
+        "tone": "amber",
+        "stamp": "TALK ONLY"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 51.85,
+        "medianReturnPercentage": 0.29,
+        "averageReturnPercentage": 0.43,
+        "positionsCount": 108,
+        "longCount": 56,
+        "shortCount": 57
+      },
+      "notes": [
+        {
+          "asset": "MSTR",
+          "assetId": 817,
+          "direction": "short",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": false,
+          "heldNow": null,
+          "heldAtPost": false,
+          "openNearPost": null,
+          "talkOnly": true,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "talk_only",
+            "label": "Talk, no trade — no position on MSTR",
+            "tone": "amber",
+            "stamp": "TALK ONLY"
+          },
+          "assetName": "MicroStrategy (Strategy)",
+          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/strategy.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: short MSTR · posted Dec 16 17:52 UTC",
+              "url": "https://x.com/Hoyooyoo/status/2133259092743667853"
+            },
+            {
+              "kind": "not_held",
+              "text": "No open short position on MSTR right now",
+              "url": null
+            },
+            {
+              "kind": "no_open",
+              "text": "No MSTR trade opened within 24h of the post",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on MSTR in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "30640aca-ca18-4d53-916b-237f0a383046",
@@ -2663,7 +3265,7 @@
         "handle": "CKCapitalxx",
         "displayName": "CK Capital",
         "profileUrl": "https://x.com/CKCapitalxx",
-        "audienceCount": 94997
+        "audienceCount": 95000
       },
       "verdict": {
         "code": "talk_only",
@@ -2731,7 +3333,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "4a3c0304-f2bb-43f0-8417-6bfc1a87e385",
@@ -2817,7 +3419,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "23bb2e46-1eee-4389-804c-128c3123230c",
@@ -2952,7 +3554,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "06ff37fc-14f0-4726-9b52-59f29d3e95e4",
@@ -2970,7 +3572,7 @@
         "handle": "ACInvestorBlog",
         "displayName": "Antonio Costa",
         "profileUrl": "https://x.com/ACInvestorBlog",
-        "audienceCount": 220782
+        "audienceCount": 220784
       },
       "verdict": {
         "code": "talk_only",
@@ -3038,7 +3640,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "d3f68b93-2d53-468a-aaac-290b3bdced90",
@@ -3056,7 +3658,7 @@
         "handle": "OptionsHawk",
         "displayName": "Joe Kunkle",
         "profileUrl": "https://x.com/OptionsHawk",
-        "audienceCount": 119557
+        "audienceCount": 119558
       },
       "verdict": {
         "code": "talk_only",
@@ -3124,7 +3726,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "e0caa642-1ab6-47ca-a009-356e4c0b41cf",
@@ -3210,7 +3812,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "330e4324-11eb-4618-bf4e-d34732d1a8e2",
@@ -3296,7 +3898,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "3d123ecb-d04e-44de-abdb-8ac12831be15",
@@ -3382,7 +3984,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "56f6d888-83ec-47cc-a489-8d1cf86c8842",
@@ -3468,7 +4070,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "e6782256-d730-4280-b808-cdd2ef52e5cf",
@@ -3486,7 +4088,7 @@
         "handle": "Stoiiic",
         "displayName": "Stoic",
         "profileUrl": "https://x.com/Stoiiic",
-        "audienceCount": 57619
+        "audienceCount": 57618
       },
       "verdict": {
         "code": "talk_only",
@@ -3554,7 +4156,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "834fbca9-5684-4003-a24d-22688c8b626b",
@@ -3572,7 +4174,7 @@
         "handle": "ACInvestorBlog",
         "displayName": "Antonio Costa",
         "profileUrl": "https://x.com/ACInvestorBlog",
-        "audienceCount": 220782
+        "audienceCount": 220784
       },
       "verdict": {
         "code": "talk_only",
@@ -3640,7 +4242,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "a16766f4-b16d-45ae-a325-633e227343d9",
@@ -3658,7 +4260,7 @@
         "handle": "SpartanTrading",
         "displayName": "Spartan",
         "profileUrl": "https://x.com/SpartanTrading",
-        "audienceCount": 34058
+        "audienceCount": 34056
       },
       "verdict": {
         "code": "talk_only",
@@ -3726,7 +4328,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "ef479805-6af8-42ac-8206-f2ef46cfd846",
@@ -3812,658 +4414,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "ec2ea89b-1a24-4ef0-b2f4-af04a40eb885",
-      "url": "https://x.com/BigCheds/status/2133237680859476062",
-      "statusId": "2133237680859476062",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:27:51.000Z",
-      "text": "GOLD flirting with a breakdown https://t.co/jlygZ0zxSQ",
-      "isReply": false,
-      "author": {
-        "traderId": 430,
-        "name": "Cheds Trading",
-        "slug": "cheds-trading",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1392285045012959236/yviT9T7A_400x400.jpg",
-        "handle": "BigCheds",
-        "displayName": "Cheds Trading",
-        "profileUrl": "https://x.com/BigCheds",
-        "audienceCount": 375052
-      },
-      "verdict": {
-        "code": "talk_only",
-        "label": "Talk, no trade — no position on XAU",
-        "tone": "amber",
-        "stamp": "TALK ONLY"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 0,
-        "medianReturnPercentage": -23.52,
-        "averageReturnPercentage": -25.57,
-        "positionsCount": 4,
-        "longCount": 5,
-        "shortCount": 0
-      },
-      "notes": [
-        {
-          "asset": "XAU",
-          "assetId": 2047,
-          "direction": "short",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": false,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": true,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "talk_only",
-            "label": "Talk, no trade — no position on XAU",
-            "tone": "amber",
-            "stamp": "TALK ONLY"
-          },
-          "assetName": "Gold",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/gold.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short XAU · posted Dec 16 16:27 UTC",
-              "url": "https://x.com/BigCheds/status/2133237680859476062"
-            },
-            {
-              "kind": "not_held",
-              "text": "No open short position on XAU right now",
-              "url": null
-            },
-            {
-              "kind": "no_open",
-              "text": "No XAU trade opened within 24h of the post",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on XAU in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "55c38765-fa0b-48c6-8acd-5c552d2e2703",
-      "url": "https://x.com/RosannaInvests/status/2133237683195723990",
-      "statusId": "2133237683195723990",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:27:51.000Z",
-      "text": "@TheProfInvestor Prof, market is shameless didn’t you know?! Taking most money from bears and bulls. I vote no bounce. ✅",
-      "isReply": true,
-      "author": {
-        "traderId": 2753,
-        "name": "Rosanna Prestia",
-        "slug": "rosanna-prestia",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1924532893776334848/sHLontiR_400x400.jpg",
-        "handle": "RosannaInvests",
-        "displayName": "Rosanna Prestia, MBA",
-        "profileUrl": "https://x.com/RosannaInvests",
-        "audienceCount": 38728
-      },
-      "verdict": {
-        "code": "talk_only",
-        "label": "Talk, no trade — no position on SP500",
-        "tone": "amber",
-        "stamp": "TALK ONLY"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 41.32,
-        "medianReturnPercentage": -3.68,
-        "averageReturnPercentage": -3.61,
-        "positionsCount": 121,
-        "longCount": 135,
-        "shortCount": 2
-      },
-      "notes": [
-        {
-          "asset": "SP500",
-          "assetId": 839,
-          "direction": "short",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": false,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": true,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "talk_only",
-            "label": "Talk, no trade — no position on SP500",
-            "tone": "amber",
-            "stamp": "TALK ONLY"
-          },
-          "assetName": "S&P 500",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/s-and-p-500.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short SP500 · posted Dec 16 16:27 UTC",
-              "url": "https://x.com/RosannaInvests/status/2133237683195723990"
-            },
-            {
-              "kind": "not_held",
-              "text": "No open short position on SP500 right now",
-              "url": null
-            },
-            {
-              "kind": "no_open",
-              "text": "No SP500 trade opened within 24h of the post",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on SP500 in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "df17f058-44d8-4425-98b5-e1c6c594af68",
-      "url": "https://x.com/Geiger_Capital/status/2133233757968539782",
-      "statusId": "2133233757968539782",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:12:16.000Z",
-      "text": "The Dollar is unstoppable. 🇺🇸 https://t.co/QKQNoNBce9",
-      "isReply": false,
-      "author": {
-        "traderId": 383,
-        "name": "Geiger Capital",
-        "slug": "geiger-capital",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1486812287730081794/FbqQsGVz_400x400.jpg",
-        "handle": "Geiger_Capital",
-        "displayName": "Geiger Capital",
-        "profileUrl": "https://x.com/Geiger_Capital",
-        "audienceCount": 376874
-      },
-      "verdict": {
-        "code": "talk_only",
-        "label": "Talk, no trade — no position on UUP",
-        "tone": "amber",
-        "stamp": "TALK ONLY"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 30,
-        "medianReturnPercentage": -6.77,
-        "averageReturnPercentage": -2.43,
-        "positionsCount": 20,
-        "longCount": 19,
-        "shortCount": 3
-      },
-      "notes": [
-        {
-          "asset": "UUP",
-          "assetId": 2056,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": false,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": true,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "talk_only",
-            "label": "Talk, no trade — no position on UUP",
-            "tone": "amber",
-            "stamp": "TALK ONLY"
-          },
-          "assetName": "Invesco DB US Dollar Index Fund",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/invesco--big.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long UUP · posted Dec 16 16:12 UTC",
-              "url": "https://x.com/Geiger_Capital/status/2133233757968539782"
-            },
-            {
-              "kind": "not_held",
-              "text": "No open long position on UUP right now",
-              "url": null
-            },
-            {
-              "kind": "no_open",
-              "text": "No UUP trade opened within 24h of the post",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on UUP in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "e0d90d30-c440-4496-801c-b9fbb4134740",
-      "url": "https://x.com/BobLoukas/status/2133233558382850395",
-      "statusId": "2133233558382850395",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:11:28.000Z",
-      "text": "@ChorkieChorkie It sure is.",
-      "isReply": true,
-      "author": {
-        "traderId": 694,
-        "name": "Bob Loukas",
-        "slug": "bob-loukas",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/2127805875771318273/kNQ9SqzU_400x400.jpg",
-        "handle": "BobLoukas",
-        "displayName": "Bob Loukas 🗽",
-        "profileUrl": "https://x.com/BobLoukas",
-        "audienceCount": 394084
-      },
-      "verdict": {
-        "code": "talk_only",
-        "label": "Talk, no trade — no position on SP500",
-        "tone": "amber",
-        "stamp": "TALK ONLY"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 17.65,
-        "medianReturnPercentage": -3.65,
-        "averageReturnPercentage": -10.46,
-        "positionsCount": 17,
-        "longCount": 17,
-        "shortCount": 2
-      },
-      "notes": [
-        {
-          "asset": "SP500",
-          "assetId": 839,
-          "direction": "short",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": false,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": true,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 2
-          },
-          "verdict": {
-            "code": "talk_only",
-            "label": "Talk, no trade — no position on SP500",
-            "tone": "amber",
-            "stamp": "TALK ONLY"
-          },
-          "assetName": "S&P 500",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/s-and-p-500.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short SP500 · posted Dec 16 16:11 UTC",
-              "url": "https://x.com/BobLoukas/status/2133233558382850395"
-            },
-            {
-              "kind": "not_held",
-              "text": "No open short position on SP500 right now",
-              "url": null
-            },
-            {
-              "kind": "no_open",
-              "text": "No SP500 trade opened within 24h of the post",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "2 positions opened on SP500 in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "c5d67532-587b-45ae-b2c9-30064d00028f",
-      "url": "https://x.com/StockSavvyShay/status/2133232617172693467",
-      "statusId": "2133232617172693467",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:07:44.000Z",
-      "text": "$GOOGL just unveiled Gemini Titanium which is a dedicated AI model designed to find and fix critical cybersecurity vulnerabilities.\n\nMarket is still underestimating Google's ability to bundle Titanium, Wiz and Mandiant into a single cloud offering. https://t.co/5Jx9tV2sZt",
-      "isReply": false,
-      "author": {
-        "traderId": 1889,
-        "name": "Shay Boloor",
-        "slug": "shay-boloor",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1878129937737187328/DnEflT4L_400x400.jpg",
-        "handle": "StockSavvyShay",
-        "displayName": "Shay Boloor",
-        "profileUrl": "https://x.com/StockSavvyShay",
-        "audienceCount": 466966
-      },
-      "verdict": {
-        "code": "talk_only",
-        "label": "Talk, no trade — no position on GOOGL",
-        "tone": "amber",
-        "stamp": "TALK ONLY"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 56.04,
-        "medianReturnPercentage": 3.67,
-        "averageReturnPercentage": 5.18,
-        "positionsCount": 91,
-        "longCount": 91,
-        "shortCount": 1
-      },
-      "notes": [
-        {
-          "asset": "GOOGL",
-          "assetId": 800,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": false,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": true,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "talk_only",
-            "label": "Talk, no trade — no position on GOOGL",
-            "tone": "amber",
-            "stamp": "TALK ONLY"
-          },
-          "assetName": "Alphabet (Google)",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/alphabet.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long GOOGL · posted Dec 16 16:07 UTC",
-              "url": "https://x.com/StockSavvyShay/status/2133232617172693467"
-            },
-            {
-              "kind": "not_held",
-              "text": "No open long position on GOOGL right now",
-              "url": null
-            },
-            {
-              "kind": "no_open",
-              "text": "No GOOGL trade opened within 24h of the post",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on GOOGL in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "5dedf185-ca51-42f3-964c-34577bb280bb",
-      "url": "https://x.com/MilkRoadStocks/status/2133232471772918213",
-      "statusId": "2133232471772918213",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:07:09.000Z",
-      "text": "@m0xt_ Bullish!",
-      "isReply": true,
-      "author": {
-        "traderId": 2824,
-        "name": "Milk Road Stocks",
-        "slug": "milk-road-stocks",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/2090058401262804992/uKGmkvjN_400x400.jpg",
-        "handle": "MilkRoadStocks",
-        "displayName": "Milk Road Stocks",
-        "profileUrl": "https://x.com/MilkRoadStocks",
-        "audienceCount": 26050
-      },
-      "verdict": {
-        "code": "talk_only",
-        "label": "Talk, no trade — no position on APP",
-        "tone": "amber",
-        "stamp": "TALK ONLY"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 48.98,
-        "medianReturnPercentage": -0.59,
-        "averageReturnPercentage": -2.77,
-        "positionsCount": 49,
-        "longCount": 47,
-        "shortCount": 2
-      },
-      "notes": [
-        {
-          "asset": "APP",
-          "assetId": 1030,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": false,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": true,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "talk_only",
-            "label": "Talk, no trade — no position on APP",
-            "tone": "amber",
-            "stamp": "TALK ONLY"
-          },
-          "assetName": "Applovin",
-          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/applovin-cdr-cad-hedged--big.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long APP · posted Dec 16 16:07 UTC",
-              "url": "https://x.com/MilkRoadStocks/status/2133232471772918213"
-            },
-            {
-              "kind": "not_held",
-              "text": "No open long position on APP right now",
-              "url": null
-            },
-            {
-              "kind": "no_open",
-              "text": "No APP trade opened within 24h of the post",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on APP in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "92c4aae6-c8f4-4fcc-8914-2e55e4e90b8f",
-      "url": "https://x.com/OptionsHawk/status/2133232394266464331",
-      "statusId": "2133232394266464331",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:06:50.000Z",
-      "text": "$NVDA new lows, $AMD rock solid... https://t.co/x64xikp8iD",
-      "isReply": false,
-      "author": {
-        "traderId": 3155,
-        "name": "Joe Kunkle",
-        "slug": "joe-kunkle",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1892023318871519232/tIzLnLW0_400x400.jpg",
-        "handle": "OptionsHawk",
-        "displayName": "Joe Kunkle",
-        "profileUrl": "https://x.com/OptionsHawk",
-        "audienceCount": 119557
-      },
-      "verdict": {
-        "code": "talk_only",
-        "label": "Talk, no trade — no position on AMD",
-        "tone": "amber",
-        "stamp": "TALK ONLY"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 48.34,
-        "medianReturnPercentage": -0.24,
-        "averageReturnPercentage": 0.01,
-        "positionsCount": 211,
-        "longCount": 211,
-        "shortCount": 14
-      },
-      "notes": [
-        {
-          "asset": "AMD",
-          "assetId": 781,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": false,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": true,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "talk_only",
-            "label": "Talk, no trade — no position on AMD",
-            "tone": "amber",
-            "stamp": "TALK ONLY"
-          },
-          "assetName": "Advanced Micro Devices",
-          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/39489.png",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long AMD · posted Dec 16 16:06 UTC",
-              "url": "https://x.com/OptionsHawk/status/2133232394266464331"
-            },
-            {
-              "kind": "not_held",
-              "text": "No open long position on AMD right now",
-              "url": null
-            },
-            {
-              "kind": "no_open",
-              "text": "No AMD trade opened within 24h of the post",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on AMD in the last 90 days",
-              "url": null
-            }
-          ]
-        },
-        {
-          "asset": "NVDA",
-          "assetId": 822,
-          "direction": "short",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": false,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": true,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 2
-          },
-          "verdict": {
-            "code": "talk_only",
-            "label": "Talk, no trade — no position on NVDA",
-            "tone": "amber",
-            "stamp": "TALK ONLY"
-          },
-          "assetName": "NVIDIA",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/nvidia.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short NVDA · posted Dec 16 16:06 UTC",
-              "url": "https://x.com/OptionsHawk/status/2133232394266464331"
-            },
-            {
-              "kind": "not_held",
-              "text": "No open short position on NVDA right now",
-              "url": null
-            },
-            {
-              "kind": "no_open",
-              "text": "No NVDA trade opened within 24h of the post",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "2 positions opened on NVDA in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "b2516c75-16c9-4b92-aa86-43f1ce8aca95",
@@ -4511,9 +4462,9 @@
             "positionId": 612374,
             "openAt": "2026-12-15T16:49:41.000Z",
             "openPrice": 340.71,
-            "currentPrice": 342.5325,
-            "currentReturnPercentage": 0.53,
-            "openingMessageId": null
+            "currentPrice": 343.56,
+            "currentReturnPercentage": 0.84,
+            "openingMessageId": "b2516c75-16c9-4b92-aa86-43f1ce8aca95"
           },
           "heldAtPost": true,
           "openNearPost": {
@@ -4552,7 +4503,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": 0
+            "positions90d": 1
           },
           "verdict": {
             "code": "trimmed_after",
@@ -4570,12 +4521,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long NET since Dec 15 · entry $340.71 · now $342.53 · +0.5%",
-              "url": null
-            },
-            {
-              "kind": "open_near",
-              "text": "Opened NET Dec 15 at $340.71 (1m after the post)",
+              "text": "Open long NET since Dec 15 · entry $340.71 · now $343.56 · +0.8%",
               "url": "https://x.com/ripster47/status/2132880786806194655"
             },
             {
@@ -4585,13 +4531,13 @@
             },
             {
               "kind": "history",
-              "text": "0 positions opened on NET in the last 90 days",
+              "text": "1 position opened on NET in the last 90 days",
               "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "eae7f9f3-f8ff-4ec4-8dee-14346d9914a2",
@@ -4639,9 +4585,9 @@
             "positionId": 582940,
             "openAt": "2026-10-26T14:21:16.000Z",
             "openPrice": 80149.01636536208,
-            "currentPrice": 42941.770393442624,
-            "currentReturnPercentage": -46.42,
-            "openingMessageId": null
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": -46.49,
+            "openingMessageId": "291f3d6c-3abc-4ac3-a5f2-4c68168bba32"
           },
           "heldAtPost": true,
           "openNearPost": {
@@ -4680,7 +4626,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 1
           },
           "verdict": {
             "code": "trimmed_after",
@@ -4698,8 +4644,8 @@
             },
             {
               "kind": "held",
-              "text": "Open long BTC since Oct 26 · entry $80,149 · now $42,942 · −46.4%",
-              "url": null
+              "text": "Open long BTC since Oct 26 · entry $80,149 · now $42,890 · −46.5%",
+              "url": "https://x.com/CryptoMichNL/status/2114724045056868472"
             },
             {
               "kind": "open_near",
@@ -4710,6 +4656,11 @@
               "kind": "exit_after",
               "text": "Trimmed BTC 17h after the post at $44,113",
               "url": "https://x.com/CryptoMichNL/status/2132747496765927754"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on BTC in the last 90 days",
+              "url": null
             }
           ]
         },
@@ -4725,9 +4676,9 @@
             "positionId": 582950,
             "openAt": "2026-12-15T15:45:00.000Z",
             "openPrice": 21.832586531669413,
-            "currentPrice": 23.80362919816099,
-            "currentReturnPercentage": 9.03,
-            "openingMessageId": null
+            "currentPrice": 24.038978668700082,
+            "currentReturnPercentage": 10.11,
+            "openingMessageId": "801ca2cf-23e1-4088-8251-7232d370647c"
           },
           "heldAtPost": false,
           "openNearPost": null,
@@ -4736,7 +4687,7 @@
           "trimAfterPost": null,
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 2
           },
           "verdict": {
             "code": "exit_posted",
@@ -4754,13 +4705,18 @@
             },
             {
               "kind": "held",
-              "text": "Open long VVV since Dec 15 · entry $21.83 · now $23.8 · +9.0%",
+              "text": "Open long VVV since Dec 15 · entry $21.83 · now $24.04 · +10.1%",
+              "url": "https://x.com/CryptoMichNL/status/2132864509559689628"
+            },
+            {
+              "kind": "history",
+              "text": "2 positions opened on VVV in the last 90 days",
               "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "2155a89e-14b1-4ada-b0db-be0f16f1b38c",
@@ -4808,9 +4764,9 @@
             "positionId": 582940,
             "openAt": "2026-10-26T14:21:16.000Z",
             "openPrice": 80149.01636536208,
-            "currentPrice": 42941.770393442624,
-            "currentReturnPercentage": -46.42,
-            "openingMessageId": null
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": -46.49,
+            "openingMessageId": "291f3d6c-3abc-4ac3-a5f2-4c68168bba32"
           },
           "heldAtPost": true,
           "openNearPost": {
@@ -4849,7 +4805,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 1
           },
           "verdict": {
             "code": "trimmed_after",
@@ -4867,8 +4823,8 @@
             },
             {
               "kind": "held",
-              "text": "Open long BTC since Oct 26 · entry $80,149 · now $42,942 · −46.4%",
-              "url": null
+              "text": "Open long BTC since Oct 26 · entry $80,149 · now $42,890 · −46.5%",
+              "url": "https://x.com/CryptoMichNL/status/2114724045056868472"
             },
             {
               "kind": "open_near",
@@ -4879,11 +4835,16 @@
               "kind": "exit_after",
               "text": "Trimmed BTC 18h after the post at $44,113",
               "url": "https://x.com/CryptoMichNL/status/2132747496765927754"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on BTC in the last 90 days",
+              "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "f2cf60df-5b33-4b94-9144-b01333f88dfe",
@@ -4931,9 +4892,9 @@
             "positionId": 582940,
             "openAt": "2026-10-26T14:21:16.000Z",
             "openPrice": 80149.01636536208,
-            "currentPrice": 42941.770393442624,
-            "currentReturnPercentage": -46.42,
-            "openingMessageId": null
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": -46.49,
+            "openingMessageId": "291f3d6c-3abc-4ac3-a5f2-4c68168bba32"
           },
           "heldAtPost": true,
           "openNearPost": {
@@ -4972,7 +4933,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 1
           },
           "verdict": {
             "code": "trimmed_after",
@@ -4990,8 +4951,8 @@
             },
             {
               "kind": "held",
-              "text": "Open long BTC since Oct 26 · entry $80,149 · now $42,942 · −46.4%",
-              "url": null
+              "text": "Open long BTC since Oct 26 · entry $80,149 · now $42,890 · −46.5%",
+              "url": "https://x.com/CryptoMichNL/status/2114724045056868472"
             },
             {
               "kind": "open_near",
@@ -5002,11 +4963,16 @@
               "kind": "exit_after",
               "text": "Trimmed BTC 24h after the post at $44,113",
               "url": "https://x.com/CryptoMichNL/status/2132747496765927754"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on BTC in the last 90 days",
+              "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "635fb9c1-d53a-42e2-b179-4cb543430bcc",
@@ -5054,9 +5020,9 @@
             "positionId": 582940,
             "openAt": "2026-10-26T14:21:16.000Z",
             "openPrice": 80149.01636536208,
-            "currentPrice": 42941.770393442624,
-            "currentReturnPercentage": -46.42,
-            "openingMessageId": null
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": -46.49,
+            "openingMessageId": "291f3d6c-3abc-4ac3-a5f2-4c68168bba32"
           },
           "heldAtPost": true,
           "openNearPost": {
@@ -5095,7 +5061,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 1
           },
           "verdict": {
             "code": "trimmed_after",
@@ -5113,8 +5079,8 @@
             },
             {
               "kind": "held",
-              "text": "Open long BTC since Oct 26 · entry $80,149 · now $42,942 · −46.4%",
-              "url": null
+              "text": "Open long BTC since Oct 26 · entry $80,149 · now $42,890 · −46.5%",
+              "url": "https://x.com/CryptoMichNL/status/2114724045056868472"
             },
             {
               "kind": "open_near",
@@ -5125,11 +5091,16 @@
               "kind": "exit_after",
               "text": "Trimmed BTC 37h after the post at $44,113",
               "url": "https://x.com/CryptoMichNL/status/2132747496765927754"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on BTC in the last 90 days",
+              "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "9a4e8567-32c7-46db-96ec-d5c957faa9de",
@@ -5147,7 +5118,7 @@
         "handle": "anandragn",
         "displayName": "Anand",
         "profileUrl": "https://x.com/anandragn",
-        "audienceCount": 36882
+        "audienceCount": 36885
       },
       "verdict": {
         "code": "trimmed_after",
@@ -5177,9 +5148,9 @@
             "positionId": 558076,
             "openAt": "2026-12-12T20:29:27.000Z",
             "openPrice": 149.51,
-            "currentPrice": 169.065,
-            "currentReturnPercentage": 13.08,
-            "openingMessageId": null
+            "currentPrice": 169.51,
+            "currentReturnPercentage": 13.38,
+            "openingMessageId": "beef09ec-f3b3-4bfd-aaca-389a951c7c30"
           },
           "heldAtPost": true,
           "openNearPost": {
@@ -5218,7 +5189,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 1
           },
           "verdict": {
             "code": "trimmed_after",
@@ -5236,23 +5207,23 @@
             },
             {
               "kind": "held",
-              "text": "Open long LSCC since Dec 12 · entry $149.51 · now $169.07 · +13.1%",
-              "url": null
-            },
-            {
-              "kind": "open_near",
-              "text": "Opened LSCC Dec 12 at $149.51 (2h before the post)",
+              "text": "Open long LSCC since Dec 12 · entry $149.51 · now $169.51 · +13.4%",
               "url": "https://x.com/anandragn/status/2131848931164250173"
             },
             {
               "kind": "exit_after",
               "text": "Trimmed LSCC 41h after the post at $159.45",
               "url": "https://x.com/anandragn/status/2132494397585396023"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on LSCC in the last 90 days",
+              "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "beef09ec-f3b3-4bfd-aaca-389a951c7c30",
@@ -5270,7 +5241,7 @@
         "handle": "anandragn",
         "displayName": "Anand",
         "profileUrl": "https://x.com/anandragn",
-        "audienceCount": 36882
+        "audienceCount": 36885
       },
       "verdict": {
         "code": "trimmed_after",
@@ -5300,9 +5271,9 @@
             "positionId": 558076,
             "openAt": "2026-12-12T20:29:27.000Z",
             "openPrice": 149.51,
-            "currentPrice": 169.065,
-            "currentReturnPercentage": 13.08,
-            "openingMessageId": null
+            "currentPrice": 169.51,
+            "currentReturnPercentage": 13.38,
+            "openingMessageId": "beef09ec-f3b3-4bfd-aaca-389a951c7c30"
           },
           "heldAtPost": true,
           "openNearPost": {
@@ -5341,7 +5312,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 1
           },
           "verdict": {
             "code": "trimmed_after",
@@ -5359,23 +5330,23 @@
             },
             {
               "kind": "held",
-              "text": "Open long LSCC since Dec 12 · entry $149.51 · now $169.07 · +13.1%",
-              "url": null
-            },
-            {
-              "kind": "open_near",
-              "text": "Opened LSCC Dec 12 at $149.51 (1m after the post)",
+              "text": "Open long LSCC since Dec 12 · entry $149.51 · now $169.51 · +13.4%",
               "url": "https://x.com/anandragn/status/2131848931164250173"
             },
             {
               "kind": "exit_after",
               "text": "Trimmed LSCC 43h after the post at $159.45",
               "url": "https://x.com/anandragn/status/2132494397585396023"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on LSCC in the last 90 days",
+              "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "ae7c220f-63ae-4143-948c-b7cd964827ff",
@@ -5423,9 +5394,9 @@
             "positionId": 578193,
             "openAt": "2026-12-11T12:05:18.000Z",
             "openPrice": 635.9252,
-            "currentPrice": 632.8919,
-            "currentReturnPercentage": -0.48,
-            "openingMessageId": null
+            "currentPrice": 635.775,
+            "currentReturnPercentage": -0.02,
+            "openingMessageId": "ae7c220f-63ae-4143-948c-b7cd964827ff"
           },
           "heldAtPost": true,
           "openNearPost": {
@@ -5464,7 +5435,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 2
           },
           "verdict": {
             "code": "trimmed_after",
@@ -5482,18 +5453,18 @@
             },
             {
               "kind": "held",
-              "text": "Open long QQQ since Dec 11 · entry $635.93 · now $632.89 · −0.5%",
-              "url": null
-            },
-            {
-              "kind": "open_near",
-              "text": "Opened QQQ Dec 11 at $635.93 (1m after the post)",
+              "text": "Open long QQQ since Dec 11 · entry $635.93 · now $635.78 · ±0.0%",
               "url": "https://x.com/CRUDEOIL231/status/2131359668056334387"
             },
             {
               "kind": "exit_after",
               "text": "Trimmed QQQ 71h after the post at $640.24",
               "url": "https://x.com/CRUDEOIL231/status/2132428905365807330"
+            },
+            {
+              "kind": "history",
+              "text": "2 positions opened on QQQ in the last 90 days",
+              "url": null
             }
           ]
         },
@@ -5509,9 +5480,9 @@
             "positionId": 578182,
             "openAt": "2026-11-19T16:45:56.000Z",
             "openPrice": 139.12,
-            "currentPrice": 131.3,
-            "currentReturnPercentage": -5.62,
-            "openingMessageId": null
+            "currentPrice": 131.75,
+            "currentReturnPercentage": -5.3,
+            "openingMessageId": "6480aa99-d65d-4d65-ac36-27ed00ca5a45"
           },
           "heldAtPost": true,
           "openNearPost": null,
@@ -5540,7 +5511,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": null
+            "positions90d": 1
           },
           "verdict": {
             "code": "exit_posted",
@@ -5558,18 +5529,23 @@
             },
             {
               "kind": "held",
-              "text": "Open long CL since Nov 19 · entry $139.12 · now $131.3 · −5.6%",
-              "url": null
+              "text": "Open long CL since Nov 19 · entry $139.12 · now $131.75 · −5.3%",
+              "url": "https://x.com/CRUDEOIL231/status/2123457761614958895"
             },
             {
               "kind": "exit_after",
               "text": "Trimmed CL 71h after the post at $130.92",
               "url": "https://x.com/CRUDEOIL231/status/2132428905365807330"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on CL in the last 90 days",
+              "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "5eed4858-8083-4b18-abd9-3f728b50951a",
@@ -5587,7 +5563,7 @@
         "handle": "Zeke_Gripto",
         "displayName": "Zeke",
         "profileUrl": "https://x.com/Zeke_Gripto",
-        "audienceCount": 26719
+        "audienceCount": 26721
       },
       "verdict": {
         "code": "trimmed_after",
@@ -5601,7 +5577,7 @@
         "medianReturnPercentage": -1.13,
         "averageReturnPercentage": -1.26,
         "positionsCount": 77,
-        "longCount": 53,
+        "longCount": 54,
         "shortCount": 36
       },
       "notes": [
@@ -5613,14 +5589,7 @@
             "open"
           ],
           "backedByPosition": true,
-          "heldNow": {
-            "positionId": 602833,
-            "openAt": "2026-12-10T18:10:00.000Z",
-            "openPrice": 47600.86252311681,
-            "currentPrice": 43038.41544556467,
-            "currentReturnPercentage": 9.58,
-            "openingMessageId": "5eed4858-8083-4b18-abd9-3f728b50951a"
-          },
+          "heldNow": null,
           "heldAtPost": true,
           "openNearPost": {
             "eventId": 1643511,
@@ -5635,15 +5604,15 @@
           },
           "talkOnly": false,
           "exitAfterPost": {
-            "eventId": 1643512,
-            "type": "decrease",
-            "at": "2026-12-11T14:56:06.000Z",
-            "price": 45774.86979089829,
+            "eventId": 1737332,
+            "type": "close",
+            "at": "2026-12-16T18:11:32.000Z",
+            "price": 42680.24594018915,
             "priceStatus": "final",
-            "assumed": false,
-            "messageId": "dd746735-e751-4f7e-9eef-623d71f46c31",
+            "assumed": true,
+            "messageId": "d1ef6db4-594e-4619-b135-4a5b31ddb2f0",
             "positionId": 602833,
-            "minutes": 1246
+            "minutes": 8642
           },
           "trimAfterPost": {
             "eventId": 1643512,
@@ -5658,7 +5627,7 @@
           },
           "exitBeforePost": null,
           "assetHistory": {
-            "positions90d": 10
+            "positions90d": 11
           },
           "verdict": {
             "code": "trimmed_after",
@@ -5675,24 +5644,29 @@
               "url": "https://x.com/Zeke_Gripto/status/2131089059833352378"
             },
             {
-              "kind": "held",
-              "text": "Open short BTC since Dec 10 · entry $47,601 · now $43,038 · +9.6%",
+              "kind": "not_held",
+              "text": "No open short position on BTC right now",
+              "url": null
+            },
+            {
+              "kind": "open_near",
+              "text": "Opened BTC Dec 10 at $47,601 (1m after the post)",
               "url": "https://x.com/Zeke_Gripto/status/2131089059833352378"
             },
             {
               "kind": "exit_after",
-              "text": "Trimmed BTC 21h after the post at $45,775",
-              "url": "https://x.com/Zeke_Gripto/status/2131402651401339262"
+              "text": "Closed BTC 6d after the post at $42,680",
+              "url": "https://x.com/Zeke_Gripto/status/2133263773544980557"
             },
             {
               "kind": "history",
-              "text": "10 positions opened on BTC in the last 90 days",
+              "text": "11 positions opened on BTC in the last 90 days",
               "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "28a3a410-d815-4851-ae5d-5310c2157dee",
@@ -5710,7 +5684,7 @@
         "handle": "Zeke_Gripto",
         "displayName": "Zeke",
         "profileUrl": "https://x.com/Zeke_Gripto",
-        "audienceCount": 26719
+        "audienceCount": 26721
       },
       "verdict": {
         "code": "trimmed_after",
@@ -5724,7 +5698,7 @@
         "medianReturnPercentage": -1.13,
         "averageReturnPercentage": -1.26,
         "positionsCount": 77,
-        "longCount": 53,
+        "longCount": 54,
         "shortCount": 36
       },
       "notes": [
@@ -5740,8 +5714,8 @@
             "positionId": 602830,
             "openAt": "2026-12-09T21:20:31.000Z",
             "openPrice": 320.64665,
-            "currentPrice": 358.4075,
-            "currentReturnPercentage": 11.78,
+            "currentPrice": 358.96255,
+            "currentReturnPercentage": 11.95,
             "openingMessageId": "28a3a410-d815-4851-ae5d-5310c2157dee"
           },
           "heldAtPost": true,
@@ -5799,7 +5773,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long AVGO since Dec 9 · entry $320.65 · now $358.41 · +11.8%",
+              "text": "Open long AVGO since Dec 9 · entry $320.65 · now $358.96 · +12.0%",
               "url": "https://x.com/Zeke_Gripto/status/2130774618000744798"
             },
             {
@@ -5815,251 +5789,70 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
-      "id": "9a5a392b-1c00-4187-b956-7a042f5397fb",
-      "url": "https://x.com/TheLongInvest/status/2133257626943193124",
-      "statusId": "2133257626943193124",
+      "id": "8ec88834-fdde-49fb-85d8-5bef4a3a4249",
+      "url": "https://x.com/ParadisLabs/status/2133271240773177477",
+      "statusId": "2133271240773177477",
       "platform": "X",
-      "writtenAt": "2026-12-16T17:47:06.000Z",
-      "text": "$NVDA has declined below its 200 WMA but it’s not hated. \n\nThere is a narrative of fear. \n\n$AMD dropped below its 200 WMA at $100 but it was hated. \n\n$NVDA has no confirmed issues right now and no changes to their fundamentals \n\n$AMD was below its 200 WMA because the market foolishly thought there would only need to be one player in the market…and ironically that was $NVDA. \n\n$AMD still jumped +600% and remains inferior to $NVDA. \n\nDo you understand the issue here? \n\nIt’s negative sentiment brought on by Jensen and spread like a contagion. \n\nBut there are no underlying issues, which is fantastic for us right now.\n\nSo you have a situation where $NVDA is both technically and fundamentally undervalued but nothing has changed for the company.",
+      "writtenAt": "2026-12-16T18:41:12.000Z",
+      "text": "Went long $TLT\n\nRationale:\n- Tight global central bank policy = squeezing growth assets\n- Disinflation is coming\n- Growing recession fears (GS cut 2027 US GDP fcst + increased recession odds)\n- Portfolio is cash heavy and I wanted to buy something\n\nProbably a bit early, but sometimes you gotta buy something small just to get it out your system (not advisable btw lol).\n\nKinda like how you bought that nice jacket you only ever wore once before putting it to the back of your wardrobe!",
       "isReply": false,
       "author": {
-        "traderId": 2281,
-        "name": "The Long Investor",
-        "slug": "the-long-investor",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/2017932339863543808/3BE5YgCr_400x400.jpg",
-        "handle": "TheLongInvest",
-        "displayName": "The Long Investor",
-        "profileUrl": "https://x.com/TheLongInvest",
-        "audienceCount": 278623
+        "traderId": 2081,
+        "name": "Paradis Labs",
+        "slug": "paradis-labs",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2110719323362717696/Ypu0GLqO_400x400.jpg",
+        "handle": "ParadisLabs",
+        "displayName": "Paradis",
+        "profileUrl": "https://x.com/ParadisLabs",
+        "audienceCount": 88809
       },
       "verdict": {
         "code": "backed",
-        "label": "Backed — holding since Dec 11, −4.0%",
+        "label": "Backed — holding since Dec 16, −0.2%",
         "tone": "green",
         "stamp": "BACKED"
       },
       "record": {
         "window": "30D",
-        "winRatePercentage": 42.47,
-        "medianReturnPercentage": -3.48,
-        "averageReturnPercentage": -1.28,
-        "positionsCount": 73,
-        "longCount": 75,
-        "shortCount": 5
+        "winRatePercentage": 65.08,
+        "medianReturnPercentage": 3.86,
+        "averageReturnPercentage": 12.51,
+        "positionsCount": 63,
+        "longCount": 65,
+        "shortCount": 3
       },
       "notes": [
         {
-          "asset": "NVDA",
-          "assetId": 822,
+          "asset": "TLT",
+          "assetId": 1056,
           "direction": "long",
           "kinds": [
-            "view"
+            "increase"
           ],
           "backedByPosition": true,
           "heldNow": {
-            "positionId": 596519,
-            "openAt": "2026-12-11T14:50:25.000Z",
-            "openPrice": 125.175,
-            "currentPrice": 120.22,
-            "currentReturnPercentage": -3.96,
-            "openingMessageId": "6e041f9a-6af2-405a-b78f-f877e51478e6"
-          },
-          "heldAtPost": true,
-          "openNearPost": null,
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 2
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 11, −4.0%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "NVIDIA",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/nvidia.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long NVDA · posted Dec 16 17:47 UTC",
-              "url": "https://x.com/TheLongInvest/status/2133257626943193124"
-            },
-            {
-              "kind": "held",
-              "text": "Open long NVDA since Dec 11 · entry $125.18 · now $120.22 · −4.0%",
-              "url": "https://x.com/TheLongInvest/status/2131401220258517043"
-            },
-            {
-              "kind": "history",
-              "text": "2 positions opened on NVDA in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "fc6c5e46-af31-4963-b460-0fca3cb9a755",
-      "url": "https://x.com/StockSavvyShay/status/2133254733817426127",
-      "statusId": "2133254733817426127",
-      "platform": "X",
-      "writtenAt": "2026-12-16T17:35:37.000Z",
-      "text": "I understand the dilution concerns but $RKLB being down over 10% following approval of the Iridium acquisition still feels like a pretty significant disconnect to me.\n\nJust look at how this deal takes Rocket Lab's 2027 EBITDA from ~$66M to ~$590M and that's before you even consider the opportunity to build and launch Iridium's next generation of satellites.",
-      "isReply": false,
-      "author": {
-        "traderId": 1889,
-        "name": "Shay Boloor",
-        "slug": "shay-boloor",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1878129937737187328/DnEflT4L_400x400.jpg",
-        "handle": "StockSavvyShay",
-        "displayName": "Shay Boloor",
-        "profileUrl": "https://x.com/StockSavvyShay",
-        "audienceCount": 466966
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Apr 18, −39.5%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 56.04,
-        "medianReturnPercentage": 3.67,
-        "averageReturnPercentage": 5.18,
-        "positionsCount": 91,
-        "longCount": 91,
-        "shortCount": 1
-      },
-      "notes": [
-        {
-          "asset": "RKLB",
-          "assetId": 882,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 468006,
-            "openAt": "2026-04-18T15:37:45.000Z",
-            "openPrice": 84.42,
-            "currentPrice": 51.06975,
-            "currentReturnPercentage": -39.51,
-            "openingMessageId": null
+            "positionId": 624194,
+            "openAt": "2026-12-16T13:47:13.000Z",
+            "openPrice": 81.7297,
+            "currentPrice": 81.5675,
+            "currentReturnPercentage": -0.2,
+            "openingMessageId": "cfcefc7f-70e7-45f0-bbb7-5cdda935d0cd"
           },
           "heldAtPost": true,
           "openNearPost": {
-            "eventId": 1717786,
+            "eventId": 1737339,
             "type": "increase",
-            "at": "2026-12-16T14:45:46.000Z",
-            "price": 53.9525,
-            "priceStatus": "final",
+            "at": "2026-12-16T18:41:12.000Z",
+            "price": 81.565,
+            "priceStatus": "provisional",
             "assumed": false,
-            "messageId": "3d2c505d-cf2b-4fde-95f1-58bb1c43dfcc",
-            "positionId": 468006,
-            "minutes": 170
+            "messageId": "8ec88834-fdde-49fb-85d8-5bef4a3a4249",
+            "positionId": 624194,
+            "minutes": 0
           },
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Apr 18, −39.5%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Rocket Lab Corporation",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/rocket-lab--big.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long RKLB · posted Dec 16 17:35 UTC",
-              "url": "https://x.com/StockSavvyShay/status/2133254733817426127"
-            },
-            {
-              "kind": "held",
-              "text": "Open long RKLB since Apr 18 · entry $84.42 · now $51.07 · −39.5%",
-              "url": null
-            },
-            {
-              "kind": "open_near",
-              "text": "Added to RKLB Dec 16 at $53.95 (3h before the post)",
-              "url": "https://x.com/StockSavvyShay/status/2133211989174636561"
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on RKLB in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "97acc101-6334-438a-8c7e-47f8a16f8630",
-      "url": "https://x.com/Hoyooyoo/status/2133254544029295029",
-      "statusId": "2133254544029295029",
-      "platform": "X",
-      "writtenAt": "2026-12-16T17:34:51.000Z",
-      "text": "比特币，更新。\n当前定型依然是超大头肩结构破位后的下降趋势，\n～反抽结束，前推按照中继计算的向上空点已失效。\n～前低40800是重要支撑，多头撑住则形成更大的震荡结构。\n～那么1号位39780有效，2号位给到34000。",
-      "isReply": false,
-      "author": {
-        "traderId": 3023,
-        "name": "Hoyooyoo",
-        "slug": "hoyooyoo",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1348954898386149382/Yf1kNBc9_400x400.jpg",
-        "handle": "Hoyooyoo",
-        "displayName": "秋生trader",
-        "profileUrl": "https://x.com/Hoyooyoo",
-        "audienceCount": 66969
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 9, +11.4%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 51.85,
-        "medianReturnPercentage": 0.29,
-        "averageReturnPercentage": 0.43,
-        "positionsCount": 108,
-        "longCount": 56,
-        "shortCount": 57
-      },
-      "notes": [
-        {
-          "asset": "BTC",
-          "assetId": 1,
-          "direction": "short",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 577640,
-            "openAt": "2026-12-09T11:28:03.000Z",
-            "openPrice": 48597.40895862216,
-            "currentPrice": 43038.41544556467,
-            "currentReturnPercentage": 11.44,
-            "openingMessageId": "3e99a8c9-03d7-412d-acec-60e4f6937358"
-          },
-          "heldAtPost": true,
-          "openNearPost": null,
           "talkOnly": false,
           "exitAfterPost": null,
           "trimAfterPost": null,
@@ -6069,40 +5862,45 @@
           },
           "verdict": {
             "code": "backed",
-            "label": "Backed — holding since Dec 9, +11.4%",
+            "label": "Backed — holding since Dec 16, −0.2%",
             "tone": "green",
             "stamp": "BACKED"
           },
-          "assetName": "Bitcoin",
-          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "assetName": "iShares 20+ Year Treasury Bond ETF",
+          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/ishares--big.svg",
           "evidence": [
             {
               "kind": "post",
-              "text": "Call: short BTC · posted Dec 16 17:34 UTC",
-              "url": "https://x.com/Hoyooyoo/status/2133254544029295029"
+              "text": "Call: long TLT · posted Dec 16 18:41 UTC",
+              "url": "https://x.com/ParadisLabs/status/2133271240773177477"
             },
             {
               "kind": "held",
-              "text": "Open short BTC since Dec 9 · entry $48,597 · now $43,038 · +11.4%",
-              "url": "https://x.com/Hoyooyoo/status/2130625517569360087"
+              "text": "Open long TLT since Dec 16 · entry $81.73 · now $81.57 · −0.2%",
+              "url": "https://x.com/ParadisLabs/status/2133197258518630463"
+            },
+            {
+              "kind": "open_near",
+              "text": "Added to TLT Dec 16 at $81.57 (1m after the post)",
+              "url": "https://x.com/ParadisLabs/status/2133271240773177477"
             },
             {
               "kind": "history",
-              "text": "1 position opened on BTC in the last 90 days",
+              "text": "1 position opened on TLT in the last 90 days",
               "url": null
             }
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
-      "id": "57071c25-02a4-4196-91b8-a83cc4331f69",
-      "url": "https://x.com/MikeLongTerm/status/2133249422163341700",
-      "statusId": "2133249422163341700",
+      "id": "5b12eb79-1cc7-48b6-ba21-769ec32f8190",
+      "url": "https://x.com/MikeLongTerm/status/2133270824845230333",
+      "statusId": "2133270824845230333",
       "platform": "X",
-      "writtenAt": "2026-12-16T17:14:30.000Z",
-      "text": "Customers are already buying as much chips from $AMD as possible https://t.co/NEs960DB3z",
+      "writtenAt": "2026-12-16T18:39:33.000Z",
+      "text": "BREAKING $AMD | $NET CFO Comment on CPUs at Barclays ✍️\nCompanies are telling us the CPU shortage is worsening, yet @AMD short sellers continue to lie. \n\nCloudflare CFO Thomas Seifert’s remarks at the Barclays 24th Annual Global Technology Conference \n\n“In our understanding, what we call an agentic cloud now describes is a platform that is built for workload patterns of agents rather than just other whatever commodity GPU offerings or general-purpose public clouds. Agents are not just responding to and generating text responses. They are not just running inference on GPUs. They are more and more orchestrating really complex workloads. And that requires a humongous amount of CPU compute capacity, and orchestrating and delivering highly dense, highly efficient CPU compute capacity in a world where there are not just enough CPUs to run hundreds of millions of agents, or let alone billions of agents concurrently and provide for every agent its box-contained compute space. Our decision many, many years ago to move to an architecture that is called isolates, that was a very questionable choice. And we were very alone many years ago when we did this.\n\nNow it turns out to have the perfect product fit for what the market and agentic workloads require. Among many other things, they literally have the ability to infinitely scale horizontally. In a world where these workloads are exploding, where we do not have enough CPUs to provide every one of these agents a safe compute, contained compute space, this ability becomes a tremendous asset. This gets now even more compounded in a world where data center build-out seems too slow, and access to data center space becomes very more valuable.\n\nHow densely you can pack, among other things, CPU compute capacity in spaces like that makes us very unique. On top of just the hardware efficiency, you get a software stack that has been optimized to run these workloads. That is why we think we are in a very special place. Made an architecture decision many years ago for reasons that allowed us to speed up our own innovation flywheel, allows us to really deploy code very fast at the edge of our network. Gives us now this huge competitive moat in terms of how you run, how you compute, how you could secure agentic workloads.”",
       "isReply": false,
       "author": {
         "traderId": 2153,
@@ -6116,7 +5914,7 @@
       },
       "verdict": {
         "code": "backed",
-        "label": "Backed — holding since Jan 11, +116.0%",
+        "label": "Backed — holding since Jan 11, +119.5%",
         "tone": "green",
         "stamp": "BACKED"
       },
@@ -6142,8 +5940,8 @@
             "positionId": 468536,
             "openAt": "2026-01-11T18:39:01.000Z",
             "openPrice": 203.5096,
-            "currentPrice": 439.59,
-            "currentReturnPercentage": 116,
+            "currentPrice": 446.7275,
+            "currentReturnPercentage": 119.51,
             "openingMessageId": null
           },
           "heldAtPost": true,
@@ -6157,7 +5955,1415 @@
           },
           "verdict": {
             "code": "backed",
-            "label": "Backed — holding since Jan 11, +116.0%",
+            "label": "Backed — holding since Jan 11, +119.5%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Advanced Micro Devices",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/39489.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long AMD · posted Dec 16 18:39 UTC",
+              "url": "https://x.com/MikeLongTerm/status/2133270824845230333"
+            },
+            {
+              "kind": "held",
+              "text": "Open long AMD since Jan 11 · entry $203.51 · now $446.73 · +119.5%",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on AMD in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "82ce17f3-cc31-4d6c-b73a-dfe71d53a0cb",
+      "url": "https://x.com/Grains_BTC/status/2133270285482967475",
+      "statusId": "2133270285482967475",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:37:24.000Z",
+      "text": "@YoshlikXBT 53 before 30s i think",
+      "isReply": true,
+      "author": {
+        "traderId": 3205,
+        "name": "Grains",
+        "slug": "grains",
+        "avatarUrl": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "handle": "Grains_BTC",
+        "displayName": "Grains",
+        "profileUrl": "https://x.com/Grains_BTC",
+        "audienceCount": 17969
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 16, +0.4%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 18.75,
+        "medianReturnPercentage": -5.37,
+        "averageReturnPercentage": -12.29,
+        "positionsCount": 16,
+        "longCount": 65,
+        "shortCount": 47
+      },
+      "notes": [
+        {
+          "asset": "BTC",
+          "assetId": 1,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 636269,
+            "openAt": "2026-12-16T18:31:10.000Z",
+            "openPrice": 42703.25789814975,
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": 0.44,
+            "openingMessageId": "d7dfaa4a-2f50-48ac-a6aa-e3ce2ce8f794"
+          },
+          "heldAtPost": true,
+          "openNearPost": {
+            "eventId": 1737337,
+            "type": "open",
+            "at": "2026-12-16T18:31:10.000Z",
+            "price": 42703.25789814975,
+            "priceStatus": "final",
+            "assumed": false,
+            "messageId": "d7dfaa4a-2f50-48ac-a6aa-e3ce2ce8f794",
+            "positionId": 636269,
+            "minutes": 6
+          },
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 40
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 16, +0.4%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Bitcoin",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long BTC · posted Dec 16 18:37 UTC",
+              "url": "https://x.com/Grains_BTC/status/2133270285482967475"
+            },
+            {
+              "kind": "held",
+              "text": "Open long BTC since Dec 16 · entry $42,703 · now $42,890 · +0.4%",
+              "url": "https://x.com/Grains_BTC/status/2133268713180700830"
+            },
+            {
+              "kind": "history",
+              "text": "40 positions opened on BTC in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "a14e0668-3ed7-4e61-a518-c520bfe69849",
+      "url": "https://x.com/JonahLupton/status/2133269640369598523",
+      "statusId": "2133269640369598523",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:34:51.000Z",
+      "text": "This is where $CRDO looks like a fat pitch... trading at less than 10x NTM EPS... bouncing off the March 2026 lows and the January 2025 highs \n\nNFA.\nDYOR. https://t.co/jnaawARx9P https://t.co/Z3OnszUcLk",
+      "isReply": false,
+      "author": {
+        "traderId": 2540,
+        "name": "Jonah Lupton",
+        "slug": "jonah-lupton",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2059018722522914816/GrsQ6pC__400x400.jpg",
+        "handle": "JonahLupton",
+        "displayName": "Jonah Lupton",
+        "profileUrl": "https://x.com/JonahLupton",
+        "audienceCount": 552785
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Mar 11, −25.5%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 38.1,
+        "medianReturnPercentage": -4.03,
+        "averageReturnPercentage": -1.95,
+        "positionsCount": 63,
+        "longCount": 73,
+        "shortCount": 5
+      },
+      "notes": [
+        {
+          "asset": "CRDO",
+          "assetId": 931,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 468403,
+            "openAt": "2026-03-11T15:07:08.000Z",
+            "openPrice": 119.915,
+            "currentPrice": 89.2775,
+            "currentReturnPercentage": -25.55,
+            "openingMessageId": null
+          },
+          "heldAtPost": true,
+          "openNearPost": null,
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Mar 11, −25.5%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Credo Technology Group Holding",
+          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/credo-technology-ltd--big.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long CRDO · posted Dec 16 18:34 UTC",
+              "url": "https://x.com/JonahLupton/status/2133269640369598523"
+            },
+            {
+              "kind": "held",
+              "text": "Open long CRDO since Mar 11 · entry $119.92 · now $89.28 · −25.5%",
+              "url": null
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on CRDO in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "7141abe9-3567-43a7-b48d-884897a44b87",
+      "url": "https://x.com/Biotech2k1/status/2133269342615961651",
+      "statusId": "2133269342615961651",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:33:40.000Z",
+      "text": "@taeyoon43334145 Because it has huge growth and cheap valuation.",
+      "isReply": true,
+      "author": {
+        "traderId": 2586,
+        "name": "Biotech2k",
+        "slug": "biotech2k",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1868360326128803840/gJZsPse7_400x400.jpg",
+        "handle": "Biotech2k1",
+        "displayName": "Biotech2k",
+        "profileUrl": "https://x.com/Biotech2k1",
+        "audienceCount": 39082
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 10, −6.2%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 49.56,
+        "medianReturnPercentage": -0.01,
+        "averageReturnPercentage": -0.47,
+        "positionsCount": 1124,
+        "longCount": 1190,
+        "shortCount": 6
+      },
+      "notes": [
+        {
+          "asset": "SOFI",
+          "assetId": 956,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 634145,
+            "openAt": "2026-12-10T22:54:59.000Z",
+            "openPrice": 12.5699,
+            "currentPrice": 11.79025,
+            "currentReturnPercentage": -6.2,
+            "openingMessageId": "6e69fcab-c618-4468-ba7f-543048fca47f"
+          },
+          "heldAtPost": true,
+          "openNearPost": {
+            "eventId": 1737334,
+            "type": "increase",
+            "at": "2026-12-16T18:20:05.000Z",
+            "price": 11.73,
+            "priceStatus": "provisional",
+            "assumed": false,
+            "messageId": "9acdf2e5-f39a-45f7-b8cb-dfa8c415fd6e",
+            "positionId": 634145,
+            "minutes": 14
+          },
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 7
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 10, −6.2%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "SoFi Technologies",
+          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/sofi--big.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long SOFI · posted Dec 16 18:33 UTC",
+              "url": "https://x.com/Biotech2k1/status/2133269342615961651"
+            },
+            {
+              "kind": "held",
+              "text": "Open long SOFI since Dec 10 · entry $12.57 · now $11.79 · −6.2%",
+              "url": "https://x.com/Biotech2k1/status/2131160780804661271"
+            },
+            {
+              "kind": "open_near",
+              "text": "Added to SOFI Dec 16 at $11.73 (14m before the post)",
+              "url": "https://x.com/Biotech2k1/status/2133265926275678433"
+            },
+            {
+              "kind": "history",
+              "text": "7 positions opened on SOFI in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "d7dfaa4a-2f50-48ac-a6aa-e3ce2ce8f794",
+      "url": "https://x.com/Grains_BTC/status/2133268713180700830",
+      "statusId": "2133268713180700830",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:31:10.000Z",
+      "text": "Longed BTC 42.7k",
+      "isReply": false,
+      "author": {
+        "traderId": 3205,
+        "name": "Grains",
+        "slug": "grains",
+        "avatarUrl": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "handle": "Grains_BTC",
+        "displayName": "Grains",
+        "profileUrl": "https://x.com/Grains_BTC",
+        "audienceCount": 17969
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 16, +0.4%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 18.75,
+        "medianReturnPercentage": -5.37,
+        "averageReturnPercentage": -12.29,
+        "positionsCount": 16,
+        "longCount": 65,
+        "shortCount": 47
+      },
+      "notes": [
+        {
+          "asset": "BTC",
+          "assetId": 1,
+          "direction": "long",
+          "kinds": [
+            "open"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 636269,
+            "openAt": "2026-12-16T18:31:10.000Z",
+            "openPrice": 42703.25789814975,
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": 0.44,
+            "openingMessageId": "d7dfaa4a-2f50-48ac-a6aa-e3ce2ce8f794"
+          },
+          "heldAtPost": true,
+          "openNearPost": {
+            "eventId": 1737337,
+            "type": "open",
+            "at": "2026-12-16T18:31:10.000Z",
+            "price": 42703.25789814975,
+            "priceStatus": "final",
+            "assumed": false,
+            "messageId": "d7dfaa4a-2f50-48ac-a6aa-e3ce2ce8f794",
+            "positionId": 636269,
+            "minutes": 0
+          },
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 40
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 16, +0.4%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Bitcoin",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long BTC · posted Dec 16 18:31 UTC",
+              "url": "https://x.com/Grains_BTC/status/2133268713180700830"
+            },
+            {
+              "kind": "held",
+              "text": "Open long BTC since Dec 16 · entry $42,703 · now $42,890 · +0.4%",
+              "url": "https://x.com/Grains_BTC/status/2133268713180700830"
+            },
+            {
+              "kind": "history",
+              "text": "40 positions opened on BTC in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "1c4b3e13-370b-442b-8670-d48ae4fead09",
+      "url": "https://x.com/Grains_BTC/status/2133266778759598121",
+      "statusId": "2133266778759598121",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:23:28.000Z",
+      "text": "Closed BTC short 42,660\n\nLimit bid still waiting https://t.co/jxbVy1z5A4",
+      "isReply": false,
+      "author": {
+        "traderId": 3205,
+        "name": "Grains",
+        "slug": "grains",
+        "avatarUrl": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "handle": "Grains_BTC",
+        "displayName": "Grains",
+        "profileUrl": "https://x.com/Grains_BTC",
+        "audienceCount": 17969
+      },
+      "verdict": {
+        "code": "exit_posted",
+        "label": "Exit posted — closed BTC at $42,695 in public",
+        "tone": "green",
+        "stamp": "EXIT POSTED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 18.75,
+        "medianReturnPercentage": -5.37,
+        "averageReturnPercentage": -12.29,
+        "positionsCount": 16,
+        "longCount": 65,
+        "shortCount": 47
+      },
+      "notes": [
+        {
+          "asset": "BTC",
+          "assetId": 1,
+          "direction": "short",
+          "kinds": [
+            "close"
+          ],
+          "backedByPosition": true,
+          "heldNow": null,
+          "heldAtPost": false,
+          "openNearPost": {
+            "eventId": 1617344,
+            "type": "open",
+            "at": "2026-12-15T23:00:00.000Z",
+            "price": 45050.30448686472,
+            "priceStatus": "final",
+            "assumed": false,
+            "messageId": "7f0ccbb7-14d3-4661-a67e-8978be67fda5",
+            "positionId": 592692,
+            "minutes": 1163
+          },
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 40
+          },
+          "verdict": {
+            "code": "exit_posted",
+            "label": "Exit posted — closed BTC at $42,695 in public",
+            "tone": "green",
+            "stamp": "EXIT POSTED"
+          },
+          "assetName": "Bitcoin",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: short BTC · posted Dec 16 18:23 UTC",
+              "url": "https://x.com/Grains_BTC/status/2133266778759598121"
+            },
+            {
+              "kind": "open_near",
+              "text": "Opened BTC Dec 15 at $45,050 (19h before the post)",
+              "url": "https://x.com/Grains_BTC/status/2132973983079219678"
+            },
+            {
+              "kind": "history",
+              "text": "40 positions opened on BTC in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "9acdf2e5-f39a-45f7-b8cb-dfa8c415fd6e",
+      "url": "https://x.com/Biotech2k1/status/2133265926275678433",
+      "statusId": "2133265926275678433",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:20:05.000Z",
+      "text": "My next buy for $SOFI triggered at $11.75.",
+      "isReply": false,
+      "author": {
+        "traderId": 2586,
+        "name": "Biotech2k",
+        "slug": "biotech2k",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1868360326128803840/gJZsPse7_400x400.jpg",
+        "handle": "Biotech2k1",
+        "displayName": "Biotech2k",
+        "profileUrl": "https://x.com/Biotech2k1",
+        "audienceCount": 39082
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 10, −6.2%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 49.56,
+        "medianReturnPercentage": -0.01,
+        "averageReturnPercentage": -0.47,
+        "positionsCount": 1124,
+        "longCount": 1190,
+        "shortCount": 6
+      },
+      "notes": [
+        {
+          "asset": "SOFI",
+          "assetId": 956,
+          "direction": "long",
+          "kinds": [
+            "increase"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 634145,
+            "openAt": "2026-12-10T22:54:59.000Z",
+            "openPrice": 12.5699,
+            "currentPrice": 11.79025,
+            "currentReturnPercentage": -6.2,
+            "openingMessageId": "6e69fcab-c618-4468-ba7f-543048fca47f"
+          },
+          "heldAtPost": true,
+          "openNearPost": {
+            "eventId": 1737334,
+            "type": "increase",
+            "at": "2026-12-16T18:20:05.000Z",
+            "price": 11.73,
+            "priceStatus": "provisional",
+            "assumed": false,
+            "messageId": "9acdf2e5-f39a-45f7-b8cb-dfa8c415fd6e",
+            "positionId": 634145,
+            "minutes": 0
+          },
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 7
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 10, −6.2%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "SoFi Technologies",
+          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/sofi--big.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long SOFI · posted Dec 16 18:20 UTC",
+              "url": "https://x.com/Biotech2k1/status/2133265926275678433"
+            },
+            {
+              "kind": "held",
+              "text": "Open long SOFI since Dec 10 · entry $12.57 · now $11.79 · −6.2%",
+              "url": "https://x.com/Biotech2k1/status/2131160780804661271"
+            },
+            {
+              "kind": "open_near",
+              "text": "Added to SOFI Dec 16 at $11.73 (1m after the post)",
+              "url": "https://x.com/Biotech2k1/status/2133265926275678433"
+            },
+            {
+              "kind": "history",
+              "text": "7 positions opened on SOFI in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "cb1bfac1-ca6d-4e75-97c1-7109d9398925",
+      "url": "https://x.com/DrProfitCrypto/status/2133265003771998326",
+      "statusId": "2133265003771998326",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:16:25.000Z",
+      "text": "$BTC: Net shorts on Binance are back at 2022 SHORT peak, this was when BTC was at $20,000. This time history is not different, Shorts kept adding as price fell from around $87,000 to $47,000, and now most of the leveraged positions are shorts.\n\nThat builds a high short squeeze risk. If price moves up slightly, those shorts have to buy back to close, which pushes price higher and higher, and forces the shorts out with a liquidation cascade, or in other words short squeeze.\n\nThe last time shorts were this crowded, BTC went on to a generational bull from 16k to above $120,000. Again, bottoms take time to form and I am not visiting out a visit of 40k once again, and we need to spend some time here to form the bottom, however, I am confident that the bottom formation is between 40-50k as mentioned at 120k a year ago. My first theory was right, and I should have sticked to it.\n\nNo financial advice, educational only",
+      "isReply": false,
+      "author": {
+        "traderId": 2728,
+        "name": "DrProfit Crypto",
+        "slug": "drprofit-crypto",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1868283617241190401/jqSya1td_400x400.jpg",
+        "handle": "DrProfitCrypto",
+        "displayName": "Doctor Profit 🇨🇭",
+        "profileUrl": "https://x.com/DrProfitCrypto",
+        "audienceCount": 496094
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Oct 22, −47.6%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 41.98,
+        "medianReturnPercentage": -1.28,
+        "averageReturnPercentage": -3.09,
+        "positionsCount": 81,
+        "longCount": 33,
+        "shortCount": 48
+      },
+      "notes": [
+        {
+          "asset": "BTC",
+          "assetId": 1,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 572658,
+            "openAt": "2026-10-22T09:58:54.000Z",
+            "openPrice": 81879.09302810949,
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": -47.62,
+            "openingMessageId": "9e87ff4d-5fef-4c48-9795-4dc3588e37cd"
+          },
+          "heldAtPost": true,
+          "openNearPost": null,
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 3
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Oct 22, −47.6%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Bitcoin",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long BTC · posted Dec 16 18:16 UTC",
+              "url": "https://x.com/DrProfitCrypto/status/2133265003771998326"
+            },
+            {
+              "kind": "held",
+              "text": "Open long BTC since Oct 22 · entry $81,879 · now $42,890 · −47.6%",
+              "url": "https://x.com/DrProfitCrypto/status/2113208465724170721"
+            },
+            {
+              "kind": "history",
+              "text": "3 positions opened on BTC in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "d1ef6db4-594e-4619-b135-4a5b31ddb2f0",
+      "url": "https://x.com/Zeke_Gripto/status/2133263773544980557",
+      "statusId": "2133263773544980557",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:11:32.000Z",
+      "text": "started longing $BTC again, my thesis is that we don’t make new lows significantly lower until end of the year.\n\nsame tax loss harvesting logic remains so want to go long with size in Jan, for now playing… https://t.co/amGR6y0H6Z",
+      "isReply": false,
+      "author": {
+        "traderId": 316,
+        "name": "Zeke",
+        "slug": "zeke-gripto",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1801558882256621570/2QR97OsS_400x400.jpg",
+        "handle": "Zeke_Gripto",
+        "displayName": "Zeke",
+        "profileUrl": "https://x.com/Zeke_Gripto",
+        "audienceCount": 26721
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 16, +0.5%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 46.75,
+        "medianReturnPercentage": -1.13,
+        "averageReturnPercentage": -1.26,
+        "positionsCount": 77,
+        "longCount": 54,
+        "shortCount": 36
+      },
+      "notes": [
+        {
+          "asset": "BTC",
+          "assetId": 1,
+          "direction": "long",
+          "kinds": [
+            "open"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 636268,
+            "openAt": "2026-12-16T18:11:32.000Z",
+            "openPrice": 42680.24594018915,
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": 0.49,
+            "openingMessageId": "d1ef6db4-594e-4619-b135-4a5b31ddb2f0"
+          },
+          "heldAtPost": true,
+          "openNearPost": {
+            "eventId": 1737333,
+            "type": "open",
+            "at": "2026-12-16T18:11:32.000Z",
+            "price": 42680.24594018915,
+            "priceStatus": "final",
+            "assumed": false,
+            "messageId": "d1ef6db4-594e-4619-b135-4a5b31ddb2f0",
+            "positionId": 636268,
+            "minutes": 0
+          },
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 11
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 16, +0.5%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Bitcoin",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long BTC · posted Dec 16 18:11 UTC",
+              "url": "https://x.com/Zeke_Gripto/status/2133263773544980557"
+            },
+            {
+              "kind": "held",
+              "text": "Open long BTC since Dec 16 · entry $42,680 · now $42,890 · +0.5%",
+              "url": "https://x.com/Zeke_Gripto/status/2133263773544980557"
+            },
+            {
+              "kind": "history",
+              "text": "11 positions opened on BTC in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "500416ba-becf-4f26-937e-c2ca6f11077c",
+      "url": "https://x.com/KillaXBT/status/2133261877501427934",
+      "statusId": "2133261877501427934",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:04:00.000Z",
+      "text": "I don't think people truly understand the severity of this bear market in terms of the sheer number of holders sitting in unrealized losses.\n\nETF holders are deep underwater. This is what peak capitulation looks like. It's not a matter of opinion when so many on chain metrics are pointing towards the same conclusion.\n\nThe fact that we've been given the opportunity to buy $BTC at 40K, after it was trading at 126K just over a year ago, is absurd to me.\n\nPeople were begging for lower prices near the highs, yet now that those prices are here, nobody wants to buy.",
+      "isReply": false,
+      "author": {
+        "traderId": 1336,
+        "name": "Killa",
+        "slug": "killa",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_400x400.jpg",
+        "handle": "KillaXBT",
+        "displayName": "Killa",
+        "profileUrl": "https://x.com/KillaXBT",
+        "audienceCount": 244085
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 12, −10.9%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 54.93,
+        "medianReturnPercentage": 0.55,
+        "averageReturnPercentage": 1.7,
+        "positionsCount": 71,
+        "longCount": 48,
+        "shortCount": 25
+      },
+      "notes": [
+        {
+          "asset": "BTC",
+          "assetId": 1,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 580634,
+            "openAt": "2026-12-12T14:30:05.000Z",
+            "openPrice": 48153.72294511667,
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": -10.93,
+            "openingMessageId": "46fca373-37b4-4156-80bd-8cd42ddb3888"
+          },
+          "heldAtPost": true,
+          "openNearPost": null,
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 7
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 12, −10.9%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Bitcoin",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long BTC · posted Dec 16 18:04 UTC",
+              "url": "https://x.com/KillaXBT/status/2133261877501427934"
+            },
+            {
+              "kind": "held",
+              "text": "Open long BTC since Dec 12 · entry $48,154 · now $42,890 · −10.9%",
+              "url": "https://x.com/KillaXBT/status/2131758493786861867"
+            },
+            {
+              "kind": "history",
+              "text": "7 positions opened on BTC in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "bbdcf963-e6d5-4393-83a9-8ac0b73c2127",
+      "url": "https://x.com/kiantrades/status/2133261564069515579",
+      "statusId": "2133261564069515579",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:02:45.000Z",
+      "text": "you think this PA is bad? Just wait until next week. JP Morgan, Goldman Sachs already in the hamptons",
+      "isReply": false,
+      "author": {
+        "traderId": 2550,
+        "name": "Flowseidon",
+        "slug": "flowseidon",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2085123741236031488/GKotSM4g_400x400.jpg",
+        "handle": "kiantrades",
+        "displayName": "Flowseidon",
+        "profileUrl": "https://x.com/kiantrades",
+        "audienceCount": 93908
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 7, +3.7%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 47.95,
+        "medianReturnPercentage": -0.36,
+        "averageReturnPercentage": 0.18,
+        "positionsCount": 244,
+        "longCount": 204,
+        "shortCount": 54
+      },
+      "notes": [
+        {
+          "asset": "SP500",
+          "assetId": 839,
+          "direction": "short",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 574676,
+            "openAt": "2026-12-07T17:04:16.000Z",
+            "openPrice": 721.11,
+            "currentPrice": 694.5,
+            "currentReturnPercentage": 3.69,
+            "openingMessageId": "a29b187e-66bf-472b-8990-d2f55f6c3b68"
+          },
+          "heldAtPost": true,
+          "openNearPost": null,
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 9
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 7, +3.7%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "S&P 500",
+          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/s-and-p-500.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: short SP500 · posted Dec 16 18:02 UTC",
+              "url": "https://x.com/kiantrades/status/2133261564069515579"
+            },
+            {
+              "kind": "held",
+              "text": "Open short SP500 since Dec 7 · entry $721.11 · now $694.5 · +3.7%",
+              "url": "https://x.com/kiantrades/status/2129985356057788446"
+            },
+            {
+              "kind": "history",
+              "text": "9 positions opened on SP500 in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "b6ac7167-f4ba-4b58-bf00-9af997d96a3e",
+      "url": "https://x.com/JonahLupton/status/2133260917110399181",
+      "statusId": "2133260917110399181",
+      "platform": "X",
+      "writtenAt": "2026-12-16T18:00:11.000Z",
+      "text": "Keep in mind, management said revenue growth will accelerate each of the next 3 years... which means worst case they do 28% in 2027, 29% in 2028 and 30% in 2029... over that same time net income margins should double (or more) from 2026 levels which means EPS growth over next 3 years should be at leas 50% and could definitely hit 60%",
+      "isReply": true,
+      "author": {
+        "traderId": 2540,
+        "name": "Jonah Lupton",
+        "slug": "jonah-lupton",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2059018722522914816/GrsQ6pC__400x400.jpg",
+        "handle": "JonahLupton",
+        "displayName": "Jonah Lupton",
+        "profileUrl": "https://x.com/JonahLupton",
+        "audienceCount": 552785
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 16, −5.6%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 38.1,
+        "medianReturnPercentage": -4.03,
+        "averageReturnPercentage": -1.95,
+        "positionsCount": 63,
+        "longCount": 73,
+        "shortCount": 5
+      },
+      "notes": [
+        {
+          "asset": "TMDX",
+          "assetId": 2057,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 610397,
+            "openAt": "2026-12-16T01:07:30.000Z",
+            "openPrice": 93.89,
+            "currentPrice": 88.59,
+            "currentReturnPercentage": -5.64,
+            "openingMessageId": "f0dab62a-70ae-4c70-9d65-8fd27df443d6"
+          },
+          "heldAtPost": true,
+          "openNearPost": {
+            "eventId": 1668288,
+            "type": "open",
+            "at": "2026-12-16T01:07:30.000Z",
+            "price": 93.89,
+            "priceStatus": "provisional",
+            "assumed": true,
+            "messageId": "f0dab62a-70ae-4c70-9d65-8fd27df443d6",
+            "positionId": 610397,
+            "minutes": 1013
+          },
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 1
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 16, −5.6%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "TransMedics Group",
+          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/transmedics--big.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long TMDX · posted Dec 16 18:00 UTC",
+              "url": "https://x.com/JonahLupton/status/2133260917110399181"
+            },
+            {
+              "kind": "held",
+              "text": "Open long TMDX since Dec 16 · entry $93.89 · now $88.59 · −5.6%",
+              "url": "https://x.com/JonahLupton/status/2133006065578938595"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on TMDX in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "9a5a392b-1c00-4187-b956-7a042f5397fb",
+      "url": "https://x.com/TheLongInvest/status/2133257626943193124",
+      "statusId": "2133257626943193124",
+      "platform": "X",
+      "writtenAt": "2026-12-16T17:47:06.000Z",
+      "text": "$NVDA has declined below its 200 WMA but it’s not hated. \n\nThere is a narrative of fear. \n\n$AMD dropped below its 200 WMA at $100 but it was hated. \n\n$NVDA has no confirmed issues right now and no changes to their fundamentals \n\n$AMD was below its 200 WMA because the market foolishly thought there would only need to be one player in the market…and ironically that was $NVDA. \n\n$AMD still jumped +600% and remains inferior to $NVDA. \n\nDo you understand the issue here? \n\nIt’s negative sentiment brought on by Jensen and spread like a contagion. \n\nBut there are no underlying issues, which is fantastic for us right now.\n\nSo you have a situation where $NVDA is both technically and fundamentally undervalued but nothing has changed for the company.",
+      "isReply": false,
+      "author": {
+        "traderId": 2281,
+        "name": "The Long Investor",
+        "slug": "the-long-investor",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2017932339863543808/3BE5YgCr_400x400.jpg",
+        "handle": "TheLongInvest",
+        "displayName": "The Long Investor",
+        "profileUrl": "https://x.com/TheLongInvest",
+        "audienceCount": 278624
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 11, −3.3%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 42.47,
+        "medianReturnPercentage": -3.48,
+        "averageReturnPercentage": -1.28,
+        "positionsCount": 73,
+        "longCount": 75,
+        "shortCount": 5
+      },
+      "notes": [
+        {
+          "asset": "NVDA",
+          "assetId": 822,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 596519,
+            "openAt": "2026-12-11T14:50:25.000Z",
+            "openPrice": 125.175,
+            "currentPrice": 121.00925,
+            "currentReturnPercentage": -3.33,
+            "openingMessageId": "6e041f9a-6af2-405a-b78f-f877e51478e6"
+          },
+          "heldAtPost": true,
+          "openNearPost": null,
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 2
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 11, −3.3%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "NVIDIA",
+          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/nvidia.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long NVDA · posted Dec 16 17:47 UTC",
+              "url": "https://x.com/TheLongInvest/status/2133257626943193124"
+            },
+            {
+              "kind": "held",
+              "text": "Open long NVDA since Dec 11 · entry $125.18 · now $121.01 · −3.3%",
+              "url": "https://x.com/TheLongInvest/status/2131401220258517043"
+            },
+            {
+              "kind": "history",
+              "text": "2 positions opened on NVDA in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "fc6c5e46-af31-4963-b460-0fca3cb9a755",
+      "url": "https://x.com/StockSavvyShay/status/2133254733817426127",
+      "statusId": "2133254733817426127",
+      "platform": "X",
+      "writtenAt": "2026-12-16T17:35:37.000Z",
+      "text": "I understand the dilution concerns but $RKLB being down over 10% following approval of the Iridium acquisition still feels like a pretty significant disconnect to me.\n\nJust look at how this deal takes Rocket Lab's 2027 EBITDA from ~$66M to ~$590M and that's before you even consider the opportunity to build and launch Iridium's next generation of satellites.",
+      "isReply": false,
+      "author": {
+        "traderId": 1889,
+        "name": "Shay Boloor",
+        "slug": "shay-boloor",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1878129937737187328/DnEflT4L_400x400.jpg",
+        "handle": "StockSavvyShay",
+        "displayName": "Shay Boloor",
+        "profileUrl": "https://x.com/StockSavvyShay",
+        "audienceCount": 466969
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Apr 18, −38.6%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 56.04,
+        "medianReturnPercentage": 3.67,
+        "averageReturnPercentage": 5.18,
+        "positionsCount": 91,
+        "longCount": 91,
+        "shortCount": 1
+      },
+      "notes": [
+        {
+          "asset": "RKLB",
+          "assetId": 882,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 468006,
+            "openAt": "2026-04-18T15:37:45.000Z",
+            "openPrice": 84.42,
+            "currentPrice": 51.86,
+            "currentReturnPercentage": -38.57,
+            "openingMessageId": null
+          },
+          "heldAtPost": true,
+          "openNearPost": {
+            "eventId": 1717786,
+            "type": "increase",
+            "at": "2026-12-16T14:45:46.000Z",
+            "price": 53.9525,
+            "priceStatus": "final",
+            "assumed": false,
+            "messageId": "3d2c505d-cf2b-4fde-95f1-58bb1c43dfcc",
+            "positionId": 468006,
+            "minutes": 170
+          },
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Apr 18, −38.6%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Rocket Lab Corporation",
+          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/rocket-lab--big.svg",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: long RKLB · posted Dec 16 17:35 UTC",
+              "url": "https://x.com/StockSavvyShay/status/2133254733817426127"
+            },
+            {
+              "kind": "held",
+              "text": "Open long RKLB since Apr 18 · entry $84.42 · now $51.86 · −38.6%",
+              "url": null
+            },
+            {
+              "kind": "open_near",
+              "text": "Added to RKLB Dec 16 at $53.95 (3h before the post)",
+              "url": "https://x.com/StockSavvyShay/status/2133211989174636561"
+            },
+            {
+              "kind": "history",
+              "text": "0 positions opened on RKLB in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "97acc101-6334-438a-8c7e-47f8a16f8630",
+      "url": "https://x.com/Hoyooyoo/status/2133254544029295029",
+      "statusId": "2133254544029295029",
+      "platform": "X",
+      "writtenAt": "2026-12-16T17:34:51.000Z",
+      "text": "比特币，更新。\n当前定型依然是超大头肩结构破位后的下降趋势，\n～反抽结束，前推按照中继计算的向上空点已失效。\n～前低40800是重要支撑，多头撑住则形成更大的震荡结构。\n～那么1号位39780有效，2号位给到34000。",
+      "isReply": false,
+      "author": {
+        "traderId": 3023,
+        "name": "Hoyooyoo",
+        "slug": "hoyooyoo",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/1348954898386149382/Yf1kNBc9_400x400.jpg",
+        "handle": "Hoyooyoo",
+        "displayName": "秋生trader",
+        "profileUrl": "https://x.com/Hoyooyoo",
+        "audienceCount": 66967
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Dec 9, +11.7%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 51.85,
+        "medianReturnPercentage": 0.29,
+        "averageReturnPercentage": 0.43,
+        "positionsCount": 108,
+        "longCount": 56,
+        "shortCount": 57
+      },
+      "notes": [
+        {
+          "asset": "BTC",
+          "assetId": 1,
+          "direction": "short",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 577640,
+            "openAt": "2026-12-09T11:28:03.000Z",
+            "openPrice": 48597.40895862216,
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": 11.74,
+            "openingMessageId": "3e99a8c9-03d7-412d-acec-60e4f6937358"
+          },
+          "heldAtPost": true,
+          "openNearPost": null,
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 1
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Dec 9, +11.7%",
+            "tone": "green",
+            "stamp": "BACKED"
+          },
+          "assetName": "Bitcoin",
+          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
+          "evidence": [
+            {
+              "kind": "post",
+              "text": "Call: short BTC · posted Dec 16 17:34 UTC",
+              "url": "https://x.com/Hoyooyoo/status/2133254544029295029"
+            },
+            {
+              "kind": "held",
+              "text": "Open short BTC since Dec 9 · entry $48,597 · now $42,890 · +11.7%",
+              "url": "https://x.com/Hoyooyoo/status/2130625517569360087"
+            },
+            {
+              "kind": "history",
+              "text": "1 position opened on BTC in the last 90 days",
+              "url": null
+            }
+          ]
+        }
+      ],
+      "computedAt": "2026-12-16T18:42:00.093Z"
+    },
+    {
+      "id": "57071c25-02a4-4196-91b8-a83cc4331f69",
+      "url": "https://x.com/MikeLongTerm/status/2133249422163341700",
+      "statusId": "2133249422163341700",
+      "platform": "X",
+      "writtenAt": "2026-12-16T17:14:30.000Z",
+      "text": "Customers are already buying as much chips from $AMD as possible https://t.co/NEs960DB3z",
+      "isReply": false,
+      "author": {
+        "traderId": 2153,
+        "name": "MikeLongTerm",
+        "slug": "mikelongterm",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2109098828372541440/ika3nLmK_400x400.jpg",
+        "handle": "MikeLongTerm",
+        "displayName": "Mike",
+        "profileUrl": "https://x.com/MikeLongTerm",
+        "audienceCount": 28366
+      },
+      "verdict": {
+        "code": "backed",
+        "label": "Backed — holding since Jan 11, +119.5%",
+        "tone": "green",
+        "stamp": "BACKED"
+      },
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 42.11,
+        "medianReturnPercentage": -4.92,
+        "averageReturnPercentage": -4.45,
+        "positionsCount": 19,
+        "longCount": 18,
+        "shortCount": 2
+      },
+      "notes": [
+        {
+          "asset": "AMD",
+          "assetId": 781,
+          "direction": "long",
+          "kinds": [
+            "view"
+          ],
+          "backedByPosition": true,
+          "heldNow": {
+            "positionId": 468536,
+            "openAt": "2026-01-11T18:39:01.000Z",
+            "openPrice": 203.5096,
+            "currentPrice": 446.7275,
+            "currentReturnPercentage": 119.51,
+            "openingMessageId": null
+          },
+          "heldAtPost": true,
+          "openNearPost": null,
+          "talkOnly": false,
+          "exitAfterPost": null,
+          "trimAfterPost": null,
+          "exitBeforePost": null,
+          "assetHistory": {
+            "positions90d": 0
+          },
+          "verdict": {
+            "code": "backed",
+            "label": "Backed — holding since Jan 11, +119.5%",
             "tone": "green",
             "stamp": "BACKED"
           },
@@ -6171,7 +7377,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long AMD since Jan 11 · entry $203.51 · now $439.59 · +116.0%",
+              "text": "Open long AMD since Jan 11 · entry $203.51 · now $446.73 · +119.5%",
               "url": null
             },
             {
@@ -6182,7 +7388,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "2a8fcd61-f459-408c-a6ac-06b06460aa3a",
@@ -6200,11 +7406,11 @@
         "handle": "ZeeContrarian1",
         "displayName": "Z",
         "profileUrl": "https://x.com/ZeeContrarian1",
-        "audienceCount": 67573
+        "audienceCount": 67565
       },
       "verdict": {
         "code": "backed",
-        "label": "Backed — holding since Oct 11, +9.3%",
+        "label": "Backed — holding since Oct 11, +9.2%",
         "tone": "green",
         "stamp": "BACKED"
       },
@@ -6230,8 +7436,8 @@
             "positionId": 602601,
             "openAt": "2026-10-11T06:16:17.000Z",
             "openPrice": 29.9072,
-            "currentPrice": 32.685,
-            "currentReturnPercentage": 9.29,
+            "currentPrice": 32.654,
+            "currentReturnPercentage": 9.18,
             "openingMessageId": "c6ad842f-1d1d-4407-96da-f535617cebea"
           },
           "heldAtPost": true,
@@ -6245,7 +7451,7 @@
           },
           "verdict": {
             "code": "backed",
-            "label": "Backed — holding since Oct 11, +9.3%",
+            "label": "Backed — holding since Oct 11, +9.2%",
             "tone": "green",
             "stamp": "BACKED"
           },
@@ -6259,7 +7465,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long ZIM since Oct 11 · entry $29.91 · now $32.69 · +9.3%",
+              "text": "Open long ZIM since Oct 11 · entry $29.91 · now $32.65 · +9.2%",
               "url": "https://x.com/ZeeContrarian1/status/2109166174617698372"
             },
             {
@@ -6270,7 +7476,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "1124e378-93dd-4b1d-9c0b-0f0bd474607c",
@@ -6288,11 +7494,11 @@
         "handle": "rektober",
         "displayName": "rektober",
         "profileUrl": "https://x.com/rektober",
-        "audienceCount": 104814
+        "audienceCount": 104815
       },
       "verdict": {
         "code": "backed",
-        "label": "Backed — holding since Dec 16, ±0.0%",
+        "label": "Backed — holding since Dec 16, −0.3%",
         "tone": "green",
         "stamp": "BACKED"
       },
@@ -6318,8 +7524,8 @@
             "positionId": 636267,
             "openAt": "2026-12-16T17:03:29.000Z",
             "openPrice": 43021.425255430004,
-            "currentPrice": 43038.41544556467,
-            "currentReturnPercentage": 0.04,
+            "currentPrice": 42889.733108587316,
+            "currentReturnPercentage": -0.31,
             "openingMessageId": "1124e378-93dd-4b1d-9c0b-0f0bd474607c"
           },
           "heldAtPost": true,
@@ -6353,7 +7559,7 @@
           },
           "verdict": {
             "code": "backed",
-            "label": "Backed — holding since Dec 16, ±0.0%",
+            "label": "Backed — holding since Dec 16, −0.3%",
             "tone": "green",
             "stamp": "BACKED"
           },
@@ -6367,7 +7573,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long BTC since Dec 16 · entry $43,021 · now $43,038 · ±0.0%",
+              "text": "Open long BTC since Dec 16 · entry $43,021 · now $42,890 · −0.3%",
               "url": "https://x.com/rektober/status/2133246648415305830"
             },
             {
@@ -6383,7 +7589,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "51fed80c-b298-4b91-9144-56ed4d29da59",
@@ -6401,11 +7607,11 @@
         "handle": "ZeeContrarian1",
         "displayName": "Z",
         "profileUrl": "https://x.com/ZeeContrarian1",
-        "audienceCount": 67573
+        "audienceCount": 67565
       },
       "verdict": {
         "code": "backed",
-        "label": "Backed — holding since Oct 11, +9.3%",
+        "label": "Backed — holding since Oct 11, +9.2%",
         "tone": "green",
         "stamp": "BACKED"
       },
@@ -6431,8 +7637,8 @@
             "positionId": 602601,
             "openAt": "2026-10-11T06:16:17.000Z",
             "openPrice": 29.9072,
-            "currentPrice": 32.685,
-            "currentReturnPercentage": 9.29,
+            "currentPrice": 32.654,
+            "currentReturnPercentage": 9.18,
             "openingMessageId": "c6ad842f-1d1d-4407-96da-f535617cebea"
           },
           "heldAtPost": true,
@@ -6446,7 +7652,7 @@
           },
           "verdict": {
             "code": "backed",
-            "label": "Backed — holding since Oct 11, +9.3%",
+            "label": "Backed — holding since Oct 11, +9.2%",
             "tone": "green",
             "stamp": "BACKED"
           },
@@ -6460,7 +7666,7 @@
             },
             {
               "kind": "held",
-              "text": "Open long ZIM since Oct 11 · entry $29.91 · now $32.69 · +9.3%",
+              "text": "Open long ZIM since Oct 11 · entry $29.91 · now $32.65 · +9.2%",
               "url": "https://x.com/ZeeContrarian1/status/2109166174617698372"
             },
             {
@@ -6471,1199 +7677,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "96c307b3-294d-4bea-8a7b-0811cc1a4122",
-      "url": "https://x.com/Globalflows/status/2133245227171524831",
-      "statusId": "2133245227171524831",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:57:50.000Z",
-      "text": "None of this is going to end well \n\nBitcoin use to be antiestablishment but then it was institutionalized \n\nMy strategy continued to have Bitcoin and MSTR products skewed to the downside. If it changes, I’ll change but we have not seen a capitulation in price yet. https://t.co/ylw2UEYDwZ",
-      "isReply": false,
-      "author": {
-        "traderId": 1104,
-        "name": "Capital Flows",
-        "slug": "capital-flows",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1775914379982389248/N59oRUId_400x400.jpg",
-        "handle": "Globalflows",
-        "displayName": "Capital Flows",
-        "profileUrl": "https://x.com/Globalflows",
-        "audienceCount": 223900
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 16, −1.0%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 64.29,
-        "medianReturnPercentage": 2.28,
-        "averageReturnPercentage": 1.49,
-        "positionsCount": 14,
-        "longCount": 16,
-        "shortCount": 7
-      },
-      "notes": [
-        {
-          "asset": "MSTR",
-          "assetId": 817,
-          "direction": "short",
-          "kinds": [
-            "open"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 636266,
-            "openAt": "2026-12-16T16:57:50.000Z",
-            "openPrice": 52.3,
-            "currentPrice": 52.82995,
-            "currentReturnPercentage": -1.01,
-            "openingMessageId": "96c307b3-294d-4bea-8a7b-0811cc1a4122"
-          },
-          "heldAtPost": true,
-          "openNearPost": {
-            "eventId": 1737317,
-            "type": "open",
-            "at": "2026-12-16T16:57:50.000Z",
-            "price": 52.3,
-            "priceStatus": "final",
-            "assumed": true,
-            "messageId": "96c307b3-294d-4bea-8a7b-0811cc1a4122",
-            "positionId": 636266,
-            "minutes": 0
-          },
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 1
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 16, −1.0%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "MicroStrategy (Strategy)",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/strategy.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short MSTR · posted Dec 16 16:57 UTC",
-              "url": "https://x.com/Globalflows/status/2133245227171524831"
-            },
-            {
-              "kind": "held",
-              "text": "Open short MSTR since Dec 16 · entry $52.3 · now $52.83 · −1.0%",
-              "url": "https://x.com/Globalflows/status/2133245227171524831"
-            },
-            {
-              "kind": "history",
-              "text": "1 position opened on MSTR in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "40798d3a-ccec-4d16-9ab3-9b621d77a0a5",
-      "url": "https://x.com/HyperTechInvest/status/2133244859083551209",
-      "statusId": "2133244859083551209",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:56:22.000Z",
-      "text": "In drawdowns like this, you understand the importance of diversification\n\nSometimes, you're not even wrong about the thesis. You just have bad timing\n\nIn some cases, that bad timing is inevitable\n\nI became really bullish on $IREN, far from its peak in the 70s, but clearly nowhere near the lows it's making now\n\nHowever, it was never a massive position for me because, despite how bullish I can become on a particular play (in this case, the powered shell + compute theme), one always has to remain humble enough to recognize that one can be wrong, either about the thesis itself or its timing\n\nI believe $IREN will actually 10x, but I also think that if I had a massive position, I'd be struggling to sleep right now, purely because of the amount of red I'd see in my portfolio\n\nSo, my advice is to always diversify, no matter how certain or bullish you are\n\nIt's the ultimate display of humility as an investor",
-      "isReply": false,
-      "author": {
-        "traderId": 2150,
-        "name": "Daniel Romero",
-        "slug": "daniel-romero",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/2130347809153134592/VF7gafxM_400x400.jpg",
-        "handle": "HyperTechInvest",
-        "displayName": "Daniel Romero",
-        "profileUrl": "https://x.com/HyperTechInvest",
-        "audienceCount": 47574
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 16, +0.7%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 50,
-        "medianReturnPercentage": 2.9,
-        "averageReturnPercentage": 2.72,
-        "positionsCount": 12,
-        "longCount": 14,
-        "shortCount": 2
-      },
-      "notes": [
-        {
-          "asset": "IREN",
-          "assetId": 916,
-          "direction": "long",
-          "kinds": [
-            "open"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 636265,
-            "openAt": "2026-12-16T16:56:22.000Z",
-            "openPrice": 11.69585,
-            "currentPrice": 11.78,
-            "currentReturnPercentage": 0.72,
-            "openingMessageId": "40798d3a-ccec-4d16-9ab3-9b621d77a0a5"
-          },
-          "heldAtPost": true,
-          "openNearPost": {
-            "eventId": 1737316,
-            "type": "open",
-            "at": "2026-12-16T16:56:22.000Z",
-            "price": 11.69585,
-            "priceStatus": "final",
-            "assumed": true,
-            "messageId": "40798d3a-ccec-4d16-9ab3-9b621d77a0a5",
-            "positionId": 636265,
-            "minutes": 0
-          },
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 1
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 16, +0.7%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "IREN",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/707.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long IREN · posted Dec 16 16:56 UTC",
-              "url": "https://x.com/HyperTechInvest/status/2133244859083551209"
-            },
-            {
-              "kind": "held",
-              "text": "Open long IREN since Dec 16 · entry $11.7 · now $11.78 · +0.7%",
-              "url": "https://x.com/HyperTechInvest/status/2133244859083551209"
-            },
-            {
-              "kind": "history",
-              "text": "1 position opened on IREN in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "b8c564f0-52fc-42bb-b937-91691de5a9f2",
-      "url": "https://x.com/Jason/status/2133242348637483086",
-      "statusId": "2133242348637483086",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:46:24.000Z",
-      "text": "@realroseceline At this price it's going to get bought — which will be at a 25-35% premium \n\nSo you're right",
-      "isReply": true,
-      "author": {
-        "traderId": 2436,
-        "name": "Jason Calacanis",
-        "slug": "jason-calacanis",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1828870492633104384/o37xorx4_400x400.jpg",
-        "handle": "Jason",
-        "displayName": "@jason",
-        "profileUrl": "https://x.com/Jason",
-        "audienceCount": 1877752
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Oct 19, −18.6%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 36.36,
-        "medianReturnPercentage": -6.96,
-        "averageReturnPercentage": -8.04,
-        "positionsCount": 33,
-        "longCount": 33,
-        "shortCount": 0
-      },
-      "notes": [
-        {
-          "asset": "UBER",
-          "assetId": 968,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 578241,
-            "openAt": "2026-10-19T04:19:16.000Z",
-            "openPrice": 70.345,
-            "currentPrice": 57.2675,
-            "currentReturnPercentage": -18.59,
-            "openingMessageId": "db01e318-202a-4fc1-b694-7d4d311eb729"
-          },
-          "heldAtPost": true,
-          "openNearPost": null,
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 1
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Oct 19, −18.6%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Uber",
-          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/uber--big.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long UBER · posted Dec 16 16:46 UTC",
-              "url": "https://x.com/Jason/status/2133242348637483086"
-            },
-            {
-              "kind": "held",
-              "text": "Open long UBER since Oct 19 · entry $70.35 · now $57.27 · −18.6%",
-              "url": "https://x.com/Jason/status/2112035832857002481"
-            },
-            {
-              "kind": "history",
-              "text": "1 position opened on UBER in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "d6912e61-7d81-4c3e-a806-8a2f235a03ca",
-      "url": "https://x.com/PaperGainsInc/status/2133238012096201215",
-      "statusId": "2133238012096201215",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:29:10.000Z",
-      "text": "@Pitlane_Capital SL UP",
-      "isReply": true,
-      "author": {
-        "traderId": 2155,
-        "name": "Paper Gains",
-        "slug": "paper-gains",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1349471018960658432/V6PQq1sA_400x400.jpg",
-        "handle": "PaperGainsInc",
-        "displayName": "Paper Gains",
-        "profileUrl": "https://x.com/PaperGainsInc",
-        "audienceCount": 58430
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 16, −3.7%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 42.55,
-        "medianReturnPercentage": -2.36,
-        "averageReturnPercentage": -3.71,
-        "positionsCount": 47,
-        "longCount": 37,
-        "shortCount": 25
-      },
-      "notes": [
-        {
-          "asset": "ANT",
-          "assetId": 2041,
-          "direction": "short",
-          "kinds": [
-            "open"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 636140,
-            "openAt": "2026-12-16T16:29:10.000Z",
-            "openPrice": 126.6974,
-            "currentPrice": 131.44,
-            "currentReturnPercentage": -3.74,
-            "openingMessageId": "d6912e61-7d81-4c3e-a806-8a2f235a03ca"
-          },
-          "heldAtPost": true,
-          "openNearPost": {
-            "eventId": 1736988,
-            "type": "open",
-            "at": "2026-12-16T16:29:10.000Z",
-            "price": 126.6974,
-            "priceStatus": "final",
-            "assumed": true,
-            "messageId": "d6912e61-7d81-4c3e-a806-8a2f235a03ca",
-            "positionId": 636140,
-            "minutes": 0
-          },
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 1
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 16, −3.7%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Anthropic",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/anthropic.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short ANT · posted Dec 16 16:29 UTC",
-              "url": "https://x.com/PaperGainsInc/status/2133238012096201215"
-            },
-            {
-              "kind": "held",
-              "text": "Open short ANT since Dec 16 · entry $126.7 · now $131.44 · −3.7%",
-              "url": "https://x.com/PaperGainsInc/status/2133238012096201215"
-            },
-            {
-              "kind": "history",
-              "text": "1 position opened on ANT in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "d304e32c-6f15-4663-bfca-9230df259334",
-      "url": "https://x.com/Mr_Derivatives/status/2133237255540261015",
-      "statusId": "2133237255540261015",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:26:10.000Z",
-      "text": "@richness305 Even better of an entry.\n\nDCA. Segments.",
-      "isReply": true,
-      "author": {
-        "traderId": 2095,
-        "name": "Heisenberg",
-        "slug": "heisenberg",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1648535580870078465/OtGyTOWY_400x400.jpg",
-        "handle": "Mr_Derivatives",
-        "displayName": "Heisenberg",
-        "profileUrl": "https://x.com/Mr_Derivatives",
-        "audienceCount": 638134
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 12, −2.4%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 42.92,
-        "medianReturnPercentage": -1.88,
-        "averageReturnPercentage": -1.42,
-        "positionsCount": 219,
-        "longCount": 205,
-        "shortCount": 22
-      },
-      "notes": [
-        {
-          "asset": "GOOGL",
-          "assetId": 800,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 577510,
-            "openAt": "2026-12-12T14:10:47.000Z",
-            "openPrice": 270.2,
-            "currentPrice": 263.77995,
-            "currentReturnPercentage": -2.38,
-            "openingMessageId": "16b2faad-a9aa-4631-80fc-5a207c7b7e12"
-          },
-          "heldAtPost": true,
-          "openNearPost": null,
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 2
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 12, −2.4%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Alphabet (Google)",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/alphabet.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long GOOGL · posted Dec 16 16:26 UTC",
-              "url": "https://x.com/Mr_Derivatives/status/2133237255540261015"
-            },
-            {
-              "kind": "held",
-              "text": "Open long GOOGL since Dec 12 · entry $270.2 · now $263.78 · −2.4%",
-              "url": "https://x.com/Mr_Derivatives/status/2131753635931664421"
-            },
-            {
-              "kind": "history",
-              "text": "2 positions opened on GOOGL in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "1c4bc10e-6b62-403f-8fda-b61cada8c3d6",
-      "url": "https://x.com/Mr_Derivatives/status/2133236619272667434",
-      "statusId": "2133236619272667434",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:23:38.000Z",
-      "text": "$GOOGL Another fresh 52wk low today at $259. Now -37% off ATH’s.\n\nLong term investors gotta love this for an entry.",
-      "isReply": false,
-      "author": {
-        "traderId": 2095,
-        "name": "Heisenberg",
-        "slug": "heisenberg",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1648535580870078465/OtGyTOWY_400x400.jpg",
-        "handle": "Mr_Derivatives",
-        "displayName": "Heisenberg",
-        "profileUrl": "https://x.com/Mr_Derivatives",
-        "audienceCount": 638134
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 12, −2.4%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 42.92,
-        "medianReturnPercentage": -1.88,
-        "averageReturnPercentage": -1.42,
-        "positionsCount": 219,
-        "longCount": 205,
-        "shortCount": 22
-      },
-      "notes": [
-        {
-          "asset": "GOOGL",
-          "assetId": 800,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 577510,
-            "openAt": "2026-12-12T14:10:47.000Z",
-            "openPrice": 270.2,
-            "currentPrice": 263.77995,
-            "currentReturnPercentage": -2.38,
-            "openingMessageId": "16b2faad-a9aa-4631-80fc-5a207c7b7e12"
-          },
-          "heldAtPost": true,
-          "openNearPost": null,
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 2
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 12, −2.4%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Alphabet (Google)",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/alphabet.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long GOOGL · posted Dec 16 16:23 UTC",
-              "url": "https://x.com/Mr_Derivatives/status/2133236619272667434"
-            },
-            {
-              "kind": "held",
-              "text": "Open long GOOGL since Dec 12 · entry $270.2 · now $263.78 · −2.4%",
-              "url": "https://x.com/Mr_Derivatives/status/2131753635931664421"
-            },
-            {
-              "kind": "history",
-              "text": "2 positions opened on GOOGL in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "91d9a023-e362-46ae-92f7-41149c536287",
-      "url": "https://x.com/Globalflows/status/2133235195751055861",
-      "statusId": "2133235195751055861",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:17:58.000Z",
-      "text": "From the report https://t.co/QZIwqysvwA https://t.co/GxlcFkBtMX",
-      "isReply": false,
-      "author": {
-        "traderId": 1104,
-        "name": "Capital Flows",
-        "slug": "capital-flows",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1775914379982389248/N59oRUId_400x400.jpg",
-        "handle": "Globalflows",
-        "displayName": "Capital Flows",
-        "profileUrl": "https://x.com/Globalflows",
-        "audienceCount": 223900
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 3, +17.4%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 64.29,
-        "medianReturnPercentage": 2.28,
-        "averageReturnPercentage": 1.49,
-        "positionsCount": 14,
-        "longCount": 16,
-        "shortCount": 7
-      },
-      "notes": [
-        {
-          "asset": "BTC",
-          "assetId": 1,
-          "direction": "short",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 564114,
-            "openAt": "2026-12-03T21:10:52.000Z",
-            "openPrice": 52095.35534279681,
-            "currentPrice": 43038.41544556467,
-            "currentReturnPercentage": 17.39,
-            "openingMessageId": "894510e9-21a1-4341-b4b4-a21082233c87"
-          },
-          "heldAtPost": true,
-          "openNearPost": null,
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 1
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 3, +17.4%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Bitcoin",
-          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/1.png",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short BTC · posted Dec 16 16:17 UTC",
-              "url": "https://x.com/Globalflows/status/2133235195751055861"
-            },
-            {
-              "kind": "held",
-              "text": "Open short BTC since Dec 3 · entry $52,095 · now $43,038 · +17.4%",
-              "url": "https://x.com/Globalflows/status/2128597864234500201"
-            },
-            {
-              "kind": "history",
-              "text": "1 position opened on BTC in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "f5b07f9a-fbf1-49e8-b9a1-77cb1bd853c9",
-      "url": "https://x.com/oguzerkan/status/2133235051806736800",
-      "statusId": "2133235051806736800",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:17:24.000Z",
-      "text": "$META and $ANT are valued same by the market.\n\n$ANT November ARR was reportedly around $90 billion.\n\n$META generated $91 billion in operating income over the past twelve months.\n\nThe market is giving 0 value to $META’s AI lab which is frontier and pioneered personal AI agents. https://t.co/WBHxJmOKmd",
-      "isReply": false,
-      "author": {
-        "traderId": 2171,
-        "name": "Oguz Erkan",
-        "slug": "oguz-erkan",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1726230219558678528/DxkXqYqo_400x400.jpg",
-        "handle": "oguzerkan",
-        "displayName": "Oguz Erkan",
-        "profileUrl": "https://x.com/oguzerkan",
-        "audienceCount": 132371
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Jan 15, +8.4%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 60,
-        "medianReturnPercentage": 0.62,
-        "averageReturnPercentage": 5.12,
-        "positionsCount": 20,
-        "longCount": 18,
-        "shortCount": 2
-      },
-      "notes": [
-        {
-          "asset": "META",
-          "assetId": 815,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 587650,
-            "openAt": "2026-01-15T15:21:50.000Z",
-            "openPrice": 617.095,
-            "currentPrice": 668.6356,
-            "currentReturnPercentage": 8.35,
-            "openingMessageId": null
-          },
-          "heldAtPost": true,
-          "openNearPost": null,
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Jan 15, +8.4%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Meta Platforms",
-          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/39513.png",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long META · posted Dec 16 16:17 UTC",
-              "url": "https://x.com/oguzerkan/status/2133235051806736800"
-            },
-            {
-              "kind": "held",
-              "text": "Open long META since Jan 15 · entry $617.1 · now $668.64 · +8.4%",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on META in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "b78bf899-ea0e-4244-b74c-7d952f791841",
-      "url": "https://x.com/PaperGainsInc/status/2133234570938257535",
-      "statusId": "2133234570938257535",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:15:29.000Z",
-      "text": "$ANT $136 extension hit and immediately reversed below last nights gap 👀 \n\nAre you front running the $QQQ inclusion sell off?? https://t.co/xQCquNeWNT",
-      "isReply": false,
-      "author": {
-        "traderId": 2155,
-        "name": "Paper Gains",
-        "slug": "paper-gains",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1349471018960658432/V6PQq1sA_400x400.jpg",
-        "handle": "PaperGainsInc",
-        "displayName": "Paper Gains",
-        "profileUrl": "https://x.com/PaperGainsInc",
-        "audienceCount": 58430
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 16, −3.7%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 42.55,
-        "medianReturnPercentage": -2.36,
-        "averageReturnPercentage": -3.71,
-        "positionsCount": 47,
-        "longCount": 37,
-        "shortCount": 25
-      },
-      "notes": [
-        {
-          "asset": "ANT",
-          "assetId": 2041,
-          "direction": "short",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 636140,
-            "openAt": "2026-12-16T16:29:10.000Z",
-            "openPrice": 126.6974,
-            "currentPrice": 131.44,
-            "currentReturnPercentage": -3.74,
-            "openingMessageId": "d6912e61-7d81-4c3e-a806-8a2f235a03ca"
-          },
-          "heldAtPost": false,
-          "openNearPost": {
-            "eventId": 1736988,
-            "type": "open",
-            "at": "2026-12-16T16:29:10.000Z",
-            "price": 126.6974,
-            "priceStatus": "final",
-            "assumed": true,
-            "messageId": "d6912e61-7d81-4c3e-a806-8a2f235a03ca",
-            "positionId": 636140,
-            "minutes": 14
-          },
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 1
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 16, −3.7%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Anthropic",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/anthropic.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short ANT · posted Dec 16 16:15 UTC",
-              "url": "https://x.com/PaperGainsInc/status/2133234570938257535"
-            },
-            {
-              "kind": "held",
-              "text": "Open short ANT since Dec 16 · entry $126.7 · now $131.44 · −3.7%",
-              "url": "https://x.com/PaperGainsInc/status/2133238012096201215"
-            },
-            {
-              "kind": "history",
-              "text": "1 position opened on ANT in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "cda4cc17-21ec-4a25-ad6d-e844d8599a20",
-      "url": "https://x.com/MikeLongTerm/status/2133234231249625226",
-      "statusId": "2133234231249625226",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:14:08.000Z",
-      "text": "BREAKING $AMD | $GOOGL  @Google  Introduces @Gemini  Titanium, Its Frontier Cybersecurity Model With State Of The Art Performance For Cyber Defense.\n\nGoogle will need lots of @AMD  CPUs to scale to millions of agents to help companies from cybersecurity attacks. \n\nNow we know why Sundar was happy to talk to Dr. Su!",
-      "isReply": false,
-      "author": {
-        "traderId": 2153,
-        "name": "MikeLongTerm",
-        "slug": "mikelongterm",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/2109098828372541440/ika3nLmK_400x400.jpg",
-        "handle": "MikeLongTerm",
-        "displayName": "Mike",
-        "profileUrl": "https://x.com/MikeLongTerm",
-        "audienceCount": 28366
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Jan 11, +116.0%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 42.11,
-        "medianReturnPercentage": -4.92,
-        "averageReturnPercentage": -4.45,
-        "positionsCount": 19,
-        "longCount": 18,
-        "shortCount": 2
-      },
-      "notes": [
-        {
-          "asset": "AMD",
-          "assetId": 781,
-          "direction": "long",
-          "kinds": [
-            "view"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 468536,
-            "openAt": "2026-01-11T18:39:01.000Z",
-            "openPrice": 203.5096,
-            "currentPrice": 439.59,
-            "currentReturnPercentage": 116,
-            "openingMessageId": null
-          },
-          "heldAtPost": true,
-          "openNearPost": null,
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 0
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Jan 11, +116.0%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Advanced Micro Devices",
-          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/39489.png",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long AMD · posted Dec 16 16:14 UTC",
-              "url": "https://x.com/MikeLongTerm/status/2133234231249625226"
-            },
-            {
-              "kind": "held",
-              "text": "Open long AMD since Jan 11 · entry $203.51 · now $439.59 · +116.0%",
-              "url": null
-            },
-            {
-              "kind": "history",
-              "text": "0 positions opened on AMD in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "95dc2990-ce9d-4eae-bd86-bad56a079efb",
-      "url": "https://x.com/eliz883/status/2133234048545788361",
-      "statusId": "2133234048545788361",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:13:25.000Z",
-      "text": "@macnamara89 🤝😂 https://t.co/M5PI9Q78Uq",
-      "isReply": true,
-      "author": {
-        "traderId": 1532,
-        "name": "EliZ",
-        "slug": "eliz",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1712027562258350080/nYVHZExf_400x400.jpg",
-        "handle": "eliz883",
-        "displayName": "EliZ",
-        "profileUrl": "https://x.com/eliz883",
-        "audienceCount": 603630
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 16, ±0.0%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 45.36,
-        "medianReturnPercentage": -2.24,
-        "averageReturnPercentage": -1.65,
-        "positionsCount": 97,
-        "longCount": 111,
-        "shortCount": 4
-      },
-      "notes": [
-        {
-          "asset": "USELESS",
-          "assetId": 431,
-          "direction": "short",
-          "kinds": [
-            "open"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 635460,
-            "openAt": "2026-12-16T16:13:25.000Z",
-            "openPrice": 0.07724975954991402,
-            "currentPrice": 0.07728010801487326,
-            "currentReturnPercentage": -0.04,
-            "openingMessageId": "95dc2990-ce9d-4eae-bd86-bad56a079efb"
-          },
-          "heldAtPost": true,
-          "openNearPost": {
-            "eventId": 1735333,
-            "type": "open",
-            "at": "2026-12-16T16:13:25.000Z",
-            "price": 0.07724975954991402,
-            "priceStatus": "final",
-            "assumed": false,
-            "messageId": "95dc2990-ce9d-4eae-bd86-bad56a079efb",
-            "positionId": 635460,
-            "minutes": 0
-          },
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 3
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 16, ±0.0%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Useless Coin",
-          "logoUrl": "https://s2.coinmarketcap.com/static/img/coins/128x128/36828.png",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short USELESS · posted Dec 16 16:13 UTC",
-              "url": "https://x.com/eliz883/status/2133234048545788361"
-            },
-            {
-              "kind": "held",
-              "text": "Open short USELESS since Dec 16 · entry $0.0772 · now $0.0773 · ±0.0%",
-              "url": "https://x.com/eliz883/status/2133234048545788361"
-            },
-            {
-              "kind": "history",
-              "text": "3 positions opened on USELESS in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "67217207-9a31-4194-b384-9e134af40d99",
-      "url": "https://x.com/OptionsHawk/status/2133231998928093672",
-      "statusId": "2133231998928093672",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:05:16.000Z",
-      "text": "Boeing (BA) 200 June 2028 $135 short puts $16.30 opens\n\nFeels like a good sale",
-      "isReply": false,
-      "author": {
-        "traderId": 3155,
-        "name": "Joe Kunkle",
-        "slug": "joe-kunkle",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1892023318871519232/tIzLnLW0_400x400.jpg",
-        "handle": "OptionsHawk",
-        "displayName": "Joe Kunkle",
-        "profileUrl": "https://x.com/OptionsHawk",
-        "audienceCount": 119557
-      },
-      "verdict": {
-        "code": "backed",
-        "label": "Backed — holding since Dec 16, +0.6%",
-        "tone": "green",
-        "stamp": "BACKED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 48.34,
-        "medianReturnPercentage": -0.24,
-        "averageReturnPercentage": 0.01,
-        "positionsCount": 211,
-        "longCount": 211,
-        "shortCount": 14
-      },
-      "notes": [
-        {
-          "asset": "BA",
-          "assetId": 1060,
-          "direction": "long",
-          "kinds": [
-            "open"
-          ],
-          "backedByPosition": true,
-          "heldNow": {
-            "positionId": 635054,
-            "openAt": "2026-12-16T16:05:16.000Z",
-            "openPrice": 148.31,
-            "currentPrice": 149.1301,
-            "currentReturnPercentage": 0.55,
-            "openingMessageId": "67217207-9a31-4194-b384-9e134af40d99"
-          },
-          "heldAtPost": true,
-          "openNearPost": {
-            "eventId": 1734361,
-            "type": "open",
-            "at": "2026-12-16T16:05:16.000Z",
-            "price": 148.31,
-            "priceStatus": "final",
-            "assumed": false,
-            "messageId": "67217207-9a31-4194-b384-9e134af40d99",
-            "positionId": 635054,
-            "minutes": 0
-          },
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 1
-          },
-          "verdict": {
-            "code": "backed",
-            "label": "Backed — holding since Dec 16, +0.6%",
-            "tone": "green",
-            "stamp": "BACKED"
-          },
-          "assetName": "Boeing",
-          "logoUrl": "https://centaur-asset-images-prod.s3.amazonaws.com/boeing--big.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: long BA · posted Dec 16 16:05 UTC",
-              "url": "https://x.com/OptionsHawk/status/2133231998928093672"
-            },
-            {
-              "kind": "held",
-              "text": "Open long BA since Dec 16 · entry $148.31 · now $149.13 · +0.6%",
-              "url": "https://x.com/OptionsHawk/status/2133231998928093672"
-            },
-            {
-              "kind": "history",
-              "text": "1 position opened on BA in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
-    },
-    {
-      "id": "d84409e5-6f77-4778-89ef-23fb7d28be4c",
-      "url": "https://x.com/InvestorsLive/status/2133231177763053821",
-      "statusId": "2133231177763053821",
-      "platform": "X",
-      "writtenAt": "2026-12-16T16:02:00.000Z",
-      "text": "$ANT $SPCX - cover early every day - the only way! @IUTraders https://t.co/g7cpbBKDe7",
-      "isReply": false,
-      "author": {
-        "traderId": 2220,
-        "name": "Nathan Michaud",
-        "slug": "nathan-michaud",
-        "avatarUrl": "https://pbs.twimg.com/profile_images/1810815034446282752/yZDTLudt_400x400.jpg",
-        "handle": "InvestorsLive",
-        "displayName": "Nathan Michaud",
-        "profileUrl": "https://x.com/InvestorsLive",
-        "audienceCount": 247036
-      },
-      "verdict": {
-        "code": "exit_posted",
-        "label": "Exit posted — closed ANT at $127.68 in public",
-        "tone": "green",
-        "stamp": "EXIT POSTED"
-      },
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 50.43,
-        "medianReturnPercentage": 0.17,
-        "averageReturnPercentage": 2.2,
-        "positionsCount": 230,
-        "longCount": 113,
-        "shortCount": 131
-      },
-      "notes": [
-        {
-          "asset": "ANT",
-          "assetId": 2041,
-          "direction": "short",
-          "kinds": [
-            "close"
-          ],
-          "backedByPosition": true,
-          "heldNow": null,
-          "heldAtPost": false,
-          "openNearPost": null,
-          "talkOnly": false,
-          "exitAfterPost": null,
-          "trimAfterPost": null,
-          "exitBeforePost": null,
-          "assetHistory": {
-            "positions90d": 3
-          },
-          "verdict": {
-            "code": "exit_posted",
-            "label": "Exit posted — closed ANT at $127.68 in public",
-            "tone": "green",
-            "stamp": "EXIT POSTED"
-          },
-          "assetName": "Anthropic",
-          "logoUrl": "https://centaur-asset-images-prod.s3.eu-west-1.amazonaws.com/anthropic.svg",
-          "evidence": [
-            {
-              "kind": "post",
-              "text": "Call: short ANT · posted Dec 16 16:02 UTC",
-              "url": "https://x.com/InvestorsLive/status/2133231177763053821"
-            },
-            {
-              "kind": "history",
-              "text": "3 positions opened on ANT in the last 90 days",
-              "url": null
-            }
-          ]
-        }
-      ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     }
   ]
 }

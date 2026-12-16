@@ -12,14 +12,14 @@ Demo: https://x.com/safwaan_uddin/status/2133263840674730350 (38 s video, live d
 
 Share card (1200×675, the same image "Save note as image" exports; open any note as `/?url=<x.com link>&card=1`): [`docs/screenshot-export.png`](docs/screenshot-export.png) · Extension on a simulated X timeline: [`docs/screenshot-extension.png`](docs/screenshot-extension.png)
 
-Screenshots are taken from the live site. The mobile shot is 500px wide, the narrowest headless Chrome allows.
+Screenshots are taken from the live site (desktop 1440px wide, mobile 390px) and are point-in-time; the extension shot uses a local fixture of an X status page.
 
 ## The headline number
 
-> **53% of 1,844 calls on X this week had no matching Centaur position on record.**
+> **53% of 1,854 calls on X this week had no matching Centaur position on record.**
 > Matched on trader + asset + direction: an open position now or at post time, or an open within ±24h of the post.
 
-Live run on 2026-12-16 at 16:48 UTC across 205 traders ([`docs/sample-board.json`](docs/sample-board.json)): 860 calls (46.6%) were backed, 975 (52.9%) were talk with no trade, 54 were exits within 72h of posting, and 9 came right after an exit. The site recomputes this every 3 minutes, and the page's Open Graph description carries the current number.
+As of 2026-12-16 18:42 UTC (the live site recomputes every few minutes, so its numbers move; the snapshot is in [`docs/sample-board.json`](docs/sample-board.json)), across 207 traders: 867 calls (46.8%) were backed, 978 (52.8%) were talk with no trade, 46 were full exits within 72h of posting, 10 were partial trims after posting, and 9 came right after an exit. The page's Open Graph description carries the current number.
 
 How it's computed:
 
@@ -34,7 +34,7 @@ How it's computed:
 One page that mirrors an X timeline:
 
 - **Top:** the live headline number and how it's matched; the 3 most damning live notes (one exited-before-posting, the fastest shill → exit, and talk-only from the biggest account; top-level posts only, one per trader); and a box to paste any X post URL, with 3 one-click sample links from the live feed (one per verdict type).
-- **Timeline, contradictions first:** real posts (avatar, name, handle, time, text, link to the original). Directly under each post sits a **Trade Note · from Centaur position data** with a colored verdict, one plain sentence, at most two stats and links to the evidence posts. Filters: Contradictions first / Exited / Talk only / Backed.
+- **Timeline, contradictions first:** real posts (avatar, name, handle, time, text, link to the original). Directly under each post sits a **Trade Note · from Centaur position data** with a colored verdict, one plain sentence, at most two stats and links to the evidence posts. Filters: Contradictions first / Exited / Talk only / Trimmed / Backed.
 - **Contradictions board:** every trader with 2+ calls in 7 days, showing % backed, % talk-only, fastest shill → exit and 30D win rate.
 - **Sharing:** every note has **Save note as image** (a 1200×675 PNG of the post plus its note, ready to quote-post) and **Copy note** (plain text plus a link back).
 - **Chrome extension:** the same note on x.com itself, as a collapsed pill under tracked traders' tweets.
@@ -86,7 +86,7 @@ Centaur limits each API key. During development, a version that fetched data per
 
 ## Setup in 10 minutes
 
-Needs Node 20+. There are no runtime dependencies.
+Needs Node 20.19+ or 22.9+ (for `--env-file-if-exists`). There are no runtime dependencies.
 
 ```bash
 git clone https://github.com/safwaankira/trade-notes && cd trade-notes
@@ -108,7 +108,7 @@ Every response is JSON and includes `"source": "Centaur API v2 (live)"`, `comput
 
 | Route | Returns |
 |---|---|
-| `GET /api/feed` | Up to 60 X posts from the last 7 days, contradictions first: 20 exited (exited-before first, then fastest shill → exit), 20 talk-only, 20 backed. Each has `verdict`, `notes[]` (evidence + links) and `record` |
+| `GET /api/feed` | Up to 70 recent X posts from the last 7 days (the cap in `selectFeed`), contradictions first: 20 exited (exited-before first, then fastest shill → exit), 20 talk-only, 10 trimmed, 20 backed. Each has `verdict`, `notes[]` (evidence + links) and `record` |
 | `GET /api/note?url=<x.com status URL>` | `{tracked:true, post}`; `{tracked:false, trader, record, openPositions, latestViews}` if the post isn't in Centaur; `404 {error:"not_tracked"}` for handles Centaur doesn't follow. `&lite=1` answers only from the precomputed window |
 | `GET /api/board` | `headline`, `damning[]` (top 3 notes), and per-trader rows: calls, % backed, % talk-only, fastest shill → exit |
 | `GET /api/health` | `{ok, upstream:"centaur", lastRefresh, posts, stale, rateLimitedUntil, upstreamCalls}` |

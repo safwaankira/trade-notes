@@ -1,19 +1,19 @@
 {
   "source": "Centaur API v2 (live)",
-  "computedAt": "2026-12-16T17:50:55.461Z",
+  "computedAt": "2026-12-16T18:42:00.093Z",
   "headline": {
-    "calls": 1850,
-    "backed": 864,
-    "talkOnly": 977,
-    "shillExits": 45,
+    "calls": 1854,
+    "backed": 867,
+    "talkOnly": 978,
+    "shillExits": 46,
     "exitedBefore": 9,
     "trimmedAfter": 10,
-    "backedPct": 46.7,
-    "notBackedPct": 53.3,
+    "backedPct": 46.8,
+    "notBackedPct": 53.2,
     "talkOnlyPct": 52.8,
-    "text": "53% of 1,850 calls on X this week had no matching Centaur position on record",
+    "text": "53% of 1,854 calls on X this week had no matching Centaur position on record",
     "howMatched": "Matched on trader + asset + direction: an open position now or at post time, or an open within ±24h of the post.",
-    "windowStart": "2026-12-09T17:50:55.461Z"
+    "windowStart": "2026-12-09T18:42:00.093Z"
   },
   "traders": [
     {
@@ -45,29 +45,6 @@
       "talkOnlyPct": 52.6
     },
     {
-      "traderId": 2543,
-      "name": "Ehrmantraut Capital",
-      "handle": "EhrmantrautCap_",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2028515384656052224/Tn5X39Pw_400x400.jpg",
-      "profileUrl": "https://x.com/EhrmantrautCap_",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 45.07,
-        "medianReturnPercentage": -1.45,
-        "averageReturnPercentage": 0.08,
-        "positionsCount": 71,
-        "longCount": 74,
-        "shortCount": 1
-      },
-      "calls": 54,
-      "backed": 32,
-      "talkOnly": 22,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 59.3,
-      "talkOnlyPct": 40.7
-    },
-    {
       "traderId": 2378,
       "name": "Babyfolio",
       "handle": "babyfolio",
@@ -91,6 +68,29 @@
       "talkOnlyPct": 80.4
     },
     {
+      "traderId": 2543,
+      "name": "Ehrmantraut Capital",
+      "handle": "EhrmantrautCap_",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2028515384656052224/Tn5X39Pw_400x400.jpg",
+      "profileUrl": "https://x.com/EhrmantrautCap_",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 45.07,
+        "medianReturnPercentage": -1.45,
+        "averageReturnPercentage": 0.08,
+        "positionsCount": 71,
+        "longCount": 74,
+        "shortCount": 1
+      },
+      "calls": 50,
+      "backed": 29,
+      "talkOnly": 21,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 58,
+      "talkOnlyPct": 42
+    },
+    {
       "traderId": 2200,
       "name": "Antonio Costa",
       "handle": "ACInvestorBlog",
@@ -105,13 +105,13 @@
         "longCount": 139,
         "shortCount": 0
       },
-      "calls": 49,
+      "calls": 48,
       "backed": 17,
-      "talkOnly": 32,
+      "talkOnly": 31,
       "exits": 0,
       "fastestExit": null,
-      "backedPct": 34.7,
-      "talkOnlyPct": 65.3
+      "backedPct": 35.4,
+      "talkOnlyPct": 64.6
     },
     {
       "traderId": 622,
@@ -151,13 +151,13 @@
         "longCount": 1190,
         "shortCount": 6
       },
-      "calls": 42,
-      "backed": 28,
+      "calls": 44,
+      "backed": 30,
       "talkOnly": 13,
       "exits": 1,
       "fastestExit": null,
-      "backedPct": 66.7,
-      "talkOnlyPct": 31
+      "backedPct": 68.2,
+      "talkOnlyPct": 29.5
     },
     {
       "traderId": 2182,
@@ -234,6 +234,29 @@
       "talkOnlyPct": 31.3
     },
     {
+      "traderId": 2540,
+      "name": "Jonah Lupton",
+      "handle": "JonahLupton",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2059018722522914816/GrsQ6pC__400x400.jpg",
+      "profileUrl": "https://x.com/JonahLupton",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 38.1,
+        "medianReturnPercentage": -4.03,
+        "averageReturnPercentage": -1.95,
+        "positionsCount": 63,
+        "longCount": 73,
+        "shortCount": 5
+      },
+      "calls": 32,
+      "backed": 23,
+      "talkOnly": 9,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 71.9,
+      "talkOnlyPct": 28.1
+    },
+    {
       "traderId": 2314,
       "name": "AskLivermore",
       "handle": "asklivermore",
@@ -257,27 +280,32 @@
       "talkOnlyPct": 51.6
     },
     {
-      "traderId": 2540,
-      "name": "Jonah Lupton",
-      "handle": "JonahLupton",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2059018722522914816/GrsQ6pC__400x400.jpg",
-      "profileUrl": "https://x.com/JonahLupton",
+      "traderId": 3205,
+      "name": "Grains",
+      "handle": "Grains_BTC",
+      "avatarUrl": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+      "profileUrl": "https://x.com/Grains_BTC",
       "record": {
         "window": "30D",
-        "winRatePercentage": 38.1,
-        "medianReturnPercentage": -4.03,
-        "averageReturnPercentage": -1.95,
-        "positionsCount": 63,
-        "longCount": 73,
-        "shortCount": 5
+        "winRatePercentage": 18.75,
+        "medianReturnPercentage": -5.37,
+        "averageReturnPercentage": -12.29,
+        "positionsCount": 16,
+        "longCount": 65,
+        "shortCount": 47
       },
       "calls": 30,
-      "backed": 21,
-      "talkOnly": 9,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 70,
-      "talkOnlyPct": 30
+      "backed": 23,
+      "talkOnly": 7,
+      "exits": 10,
+      "fastestExit": {
+        "minutes": 158,
+        "label": "3h",
+        "asset": "XMR",
+        "postUrl": "https://x.com/Grains_BTC/status/2132276906238071123"
+      },
+      "backedPct": 76.7,
+      "talkOnlyPct": 23.3
     },
     {
       "traderId": 2316,
@@ -306,34 +334,6 @@
       },
       "backedPct": 37.9,
       "talkOnlyPct": 48.3
-    },
-    {
-      "traderId": 3205,
-      "name": "Grains",
-      "handle": "Grains_BTC",
-      "avatarUrl": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
-      "profileUrl": "https://x.com/Grains_BTC",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 18.75,
-        "medianReturnPercentage": -5.37,
-        "averageReturnPercentage": -12.29,
-        "positionsCount": 16,
-        "longCount": 65,
-        "shortCount": 47
-      },
-      "calls": 29,
-      "backed": 23,
-      "talkOnly": 6,
-      "exits": 9,
-      "fastestExit": {
-        "minutes": 158,
-        "label": "3h",
-        "asset": "XMR",
-        "postUrl": "https://x.com/Grains_BTC/status/2132276906238071123"
-      },
-      "backedPct": 79.3,
-      "talkOnlyPct": 20.7
     },
     {
       "traderId": 3201,
@@ -470,13 +470,13 @@
         "longCount": 18,
         "shortCount": 2
       },
-      "calls": 26,
-      "backed": 22,
+      "calls": 27,
+      "backed": 23,
       "talkOnly": 4,
       "exits": 0,
       "fastestExit": null,
-      "backedPct": 84.6,
-      "talkOnlyPct": 15.4
+      "backedPct": 85.2,
+      "talkOnlyPct": 14.8
     },
     {
       "traderId": 1912,
@@ -576,29 +576,6 @@
       "talkOnlyPct": 54.5
     },
     {
-      "traderId": 2268,
-      "name": "Antonio Linares",
-      "handle": "alc2022",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1760288524467679233/Uixuxsg3_400x400.jpg",
-      "profileUrl": "https://x.com/alc2022",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 57.14,
-        "medianReturnPercentage": 5.21,
-        "averageReturnPercentage": 22.72,
-        "positionsCount": 14,
-        "longCount": 15,
-        "shortCount": 0
-      },
-      "calls": 22,
-      "backed": 22,
-      "talkOnly": 0,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 100,
-      "talkOnlyPct": 0
-    },
-    {
       "traderId": 608,
       "name": "hedgedhog",
       "handle": "hedgedhog7",
@@ -620,6 +597,29 @@
       "fastestExit": null,
       "backedPct": 47.6,
       "talkOnlyPct": 52.4
+    },
+    {
+      "traderId": 2268,
+      "name": "Antonio Linares",
+      "handle": "alc2022",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1760288524467679233/Uixuxsg3_400x400.jpg",
+      "profileUrl": "https://x.com/alc2022",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 57.14,
+        "medianReturnPercentage": 5.21,
+        "averageReturnPercentage": 22.72,
+        "positionsCount": 14,
+        "longCount": 15,
+        "shortCount": 0
+      },
+      "calls": 21,
+      "backed": 21,
+      "talkOnly": 0,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 100,
+      "talkOnlyPct": 0
     },
     {
       "traderId": 2998,
@@ -668,34 +668,6 @@
       "talkOnlyPct": 35
     },
     {
-      "traderId": 578,
-      "name": "Ansem",
-      "handle": "blknoiz06",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2120295476029194240/GxsF3s-A_400x400.jpg",
-      "profileUrl": "https://x.com/blknoiz06",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 67.57,
-        "medianReturnPercentage": 7.67,
-        "averageReturnPercentage": 6.35,
-        "positionsCount": 37,
-        "longCount": 37,
-        "shortCount": 11
-      },
-      "calls": 20,
-      "backed": 13,
-      "talkOnly": 5,
-      "exits": 3,
-      "fastestExit": {
-        "minutes": 1293,
-        "label": "22h",
-        "asset": "BTC",
-        "postUrl": "https://x.com/blknoiz06/status/2130770118367940792"
-      },
-      "backedPct": 65,
-      "talkOnlyPct": 25
-    },
-    {
       "traderId": 2385,
       "name": "PhotonBull",
       "handle": "PhotonBull",
@@ -719,6 +691,34 @@
       "talkOnlyPct": 50
     },
     {
+      "traderId": 578,
+      "name": "Ansem",
+      "handle": "blknoiz06",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2120295476029194240/GxsF3s-A_400x400.jpg",
+      "profileUrl": "https://x.com/blknoiz06",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 67.57,
+        "medianReturnPercentage": 7.67,
+        "averageReturnPercentage": 6.35,
+        "positionsCount": 37,
+        "longCount": 37,
+        "shortCount": 11
+      },
+      "calls": 18,
+      "backed": 11,
+      "talkOnly": 5,
+      "exits": 3,
+      "fastestExit": {
+        "minutes": 1293,
+        "label": "22h",
+        "asset": "BTC",
+        "postUrl": "https://x.com/blknoiz06/status/2130770118367940792"
+      },
+      "backedPct": 61.1,
+      "talkOnlyPct": 27.8
+    },
+    {
       "traderId": 2375,
       "name": "Temple 8 Research",
       "handle": "Temple_Eight",
@@ -740,6 +740,29 @@
       "fastestExit": null,
       "backedPct": 72.2,
       "talkOnlyPct": 27.8
+    },
+    {
+      "traderId": 3023,
+      "name": "Hoyooyoo",
+      "handle": "Hoyooyoo",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1348954898386149382/Yf1kNBc9_400x400.jpg",
+      "profileUrl": "https://x.com/Hoyooyoo",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 51.85,
+        "medianReturnPercentage": 0.29,
+        "averageReturnPercentage": 0.43,
+        "positionsCount": 108,
+        "longCount": 56,
+        "shortCount": 57
+      },
+      "calls": 17,
+      "backed": 2,
+      "talkOnly": 15,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 11.8,
+      "talkOnlyPct": 88.2
     },
     {
       "traderId": 3045,
@@ -811,34 +834,6 @@
       "talkOnlyPct": 70.6
     },
     {
-      "traderId": 353,
-      "name": "Mandelbrot",
-      "handle": "Wild_Randomness",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1583864031852781568/5IrqTaVc_400x400.jpg",
-      "profileUrl": "https://x.com/Wild_Randomness",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 47.9,
-        "medianReturnPercentage": -0.81,
-        "averageReturnPercentage": -0.28,
-        "positionsCount": 238,
-        "longCount": 193,
-        "shortCount": 66
-      },
-      "calls": 17,
-      "backed": 9,
-      "talkOnly": 8,
-      "exits": 2,
-      "fastestExit": {
-        "minutes": 88,
-        "label": "1h",
-        "asset": "ANT",
-        "postUrl": "https://x.com/Wild_Randomness/status/2131506983169851397"
-      },
-      "backedPct": 52.9,
-      "talkOnlyPct": 47.1
-    },
-    {
       "traderId": 3078,
       "name": "George Robertson",
       "handle": "BickerinBrattle",
@@ -885,6 +880,34 @@
       "talkOnlyPct": 68.8
     },
     {
+      "traderId": 353,
+      "name": "Mandelbrot",
+      "handle": "Wild_Randomness",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1583864031852781568/5IrqTaVc_400x400.jpg",
+      "profileUrl": "https://x.com/Wild_Randomness",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 47.9,
+        "medianReturnPercentage": -0.81,
+        "averageReturnPercentage": -0.28,
+        "positionsCount": 238,
+        "longCount": 193,
+        "shortCount": 66
+      },
+      "calls": 16,
+      "backed": 9,
+      "talkOnly": 7,
+      "exits": 2,
+      "fastestExit": {
+        "minutes": 88,
+        "label": "1h",
+        "asset": "ANT",
+        "postUrl": "https://x.com/Wild_Randomness/status/2131506983169851397"
+      },
+      "backedPct": 56.3,
+      "talkOnlyPct": 43.8
+    },
+    {
       "traderId": 2052,
       "name": "Rittenhouse Research",
       "handle": "RHouseResearch",
@@ -908,29 +931,6 @@
       "talkOnlyPct": 100
     },
     {
-      "traderId": 3023,
-      "name": "Hoyooyoo",
-      "handle": "Hoyooyoo",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1348954898386149382/Yf1kNBc9_400x400.jpg",
-      "profileUrl": "https://x.com/Hoyooyoo",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 51.85,
-        "medianReturnPercentage": 0.29,
-        "averageReturnPercentage": 0.43,
-        "positionsCount": 108,
-        "longCount": 56,
-        "shortCount": 57
-      },
-      "calls": 15,
-      "backed": 2,
-      "talkOnly": 13,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 13.3,
-      "talkOnlyPct": 86.7
-    },
-    {
       "traderId": 742,
       "name": "Peter Schiff",
       "handle": "PeterSchiff",
@@ -952,6 +952,29 @@
       "fastestExit": null,
       "backedPct": 20,
       "talkOnlyPct": 80
+    },
+    {
+      "traderId": 1336,
+      "name": "Killa",
+      "handle": "KillaXBT",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_400x400.jpg",
+      "profileUrl": "https://x.com/KillaXBT",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 54.93,
+        "medianReturnPercentage": 0.55,
+        "averageReturnPercentage": 1.7,
+        "positionsCount": 71,
+        "longCount": 48,
+        "shortCount": 25
+      },
+      "calls": 15,
+      "backed": 13,
+      "talkOnly": 2,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 86.7,
+      "talkOnlyPct": 13.3
     },
     {
       "traderId": 2094,
@@ -1000,29 +1023,6 @@
       "talkOnlyPct": 28.6
     },
     {
-      "traderId": 1336,
-      "name": "Killa",
-      "handle": "KillaXBT",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2121367277324972032/HUZ7UpKP_400x400.jpg",
-      "profileUrl": "https://x.com/KillaXBT",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 54.93,
-        "medianReturnPercentage": 0.55,
-        "averageReturnPercentage": 1.7,
-        "positionsCount": 71,
-        "longCount": 48,
-        "shortCount": 25
-      },
-      "calls": 14,
-      "backed": 12,
-      "talkOnly": 2,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 85.7,
-      "talkOnlyPct": 14.3
-    },
-    {
       "traderId": 1907,
       "name": "Serenity",
       "handle": "aleabitoreddit",
@@ -1069,27 +1069,27 @@
       "talkOnlyPct": 0
     },
     {
-      "traderId": 588,
-      "name": "Jonah",
-      "handle": "jvb_xyz",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1985011515616010240/BcmvWxTh_400x400.jpg",
-      "profileUrl": "https://x.com/jvb_xyz",
+      "traderId": 2550,
+      "name": "Flowseidon",
+      "handle": "kiantrades",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2085123741236031488/GKotSM4g_400x400.jpg",
+      "profileUrl": "https://x.com/kiantrades",
       "record": {
         "window": "30D",
-        "winRatePercentage": 66.67,
-        "medianReturnPercentage": 6.92,
-        "averageReturnPercentage": 4.08,
-        "positionsCount": 3,
-        "longCount": 4,
-        "shortCount": 0
+        "winRatePercentage": 47.95,
+        "medianReturnPercentage": -0.36,
+        "averageReturnPercentage": 0.18,
+        "positionsCount": 244,
+        "longCount": 204,
+        "shortCount": 54
       },
       "calls": 13,
-      "backed": 3,
-      "talkOnly": 10,
+      "backed": 8,
+      "talkOnly": 5,
       "exits": 0,
       "fastestExit": null,
-      "backedPct": 23.1,
-      "talkOnlyPct": 76.9
+      "backedPct": 61.5,
+      "talkOnlyPct": 38.5
     },
     {
       "traderId": 430,
@@ -1113,6 +1113,29 @@
       "fastestExit": null,
       "backedPct": 69.2,
       "talkOnlyPct": 30.8
+    },
+    {
+      "traderId": 588,
+      "name": "Jonah",
+      "handle": "jvb_xyz",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1985011515616010240/BcmvWxTh_400x400.jpg",
+      "profileUrl": "https://x.com/jvb_xyz",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 66.67,
+        "medianReturnPercentage": 6.92,
+        "averageReturnPercentage": 4.08,
+        "positionsCount": 3,
+        "longCount": 4,
+        "shortCount": 0
+      },
+      "calls": 12,
+      "backed": 3,
+      "talkOnly": 9,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 25,
+      "talkOnlyPct": 75
     },
     {
       "traderId": 2621,
@@ -1174,29 +1197,6 @@
         "positionsCount": 101,
         "longCount": 89,
         "shortCount": 25
-      },
-      "calls": 12,
-      "backed": 7,
-      "talkOnly": 5,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 58.3,
-      "talkOnlyPct": 41.7
-    },
-    {
-      "traderId": 2550,
-      "name": "Flowseidon",
-      "handle": "kiantrades",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2085123741236031488/GKotSM4g_400x400.jpg",
-      "profileUrl": "https://x.com/kiantrades",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 47.95,
-        "medianReturnPercentage": -0.36,
-        "averageReturnPercentage": 0.18,
-        "positionsCount": 244,
-        "longCount": 204,
-        "shortCount": 54
       },
       "calls": 12,
       "backed": 7,
@@ -1493,6 +1493,29 @@
       "talkOnlyPct": 20
     },
     {
+      "traderId": 3128,
+      "name": "Robin Brooks",
+      "handle": "robin_j_brooks",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/931170812262010880/-X2Xdf_U_400x400.jpg",
+      "profileUrl": "https://x.com/robin_j_brooks",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": null,
+        "medianReturnPercentage": null,
+        "averageReturnPercentage": null,
+        "positionsCount": 0,
+        "longCount": 0,
+        "shortCount": 0
+      },
+      "calls": 9,
+      "backed": 0,
+      "talkOnly": 9,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 0,
+      "talkOnlyPct": 100
+    },
+    {
       "traderId": 2304,
       "name": "Traderstewie",
       "handle": "traderstewie",
@@ -1608,29 +1631,6 @@
       "talkOnlyPct": 66.7
     },
     {
-      "traderId": 2152,
-      "name": "pennycheck",
-      "handle": "pennycheck",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2132644356527976448/C5jcoOa2_400x400.jpg",
-      "profileUrl": "https://x.com/pennycheck",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 55.88,
-        "medianReturnPercentage": 7.62,
-        "averageReturnPercentage": 9.65,
-        "positionsCount": 34,
-        "longCount": 34,
-        "shortCount": 4
-      },
-      "calls": 9,
-      "backed": 4,
-      "talkOnly": 5,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 44.4,
-      "talkOnlyPct": 55.6
-    },
-    {
       "traderId": 214,
       "name": "Evanss6",
       "handle": "Evan_ss6",
@@ -1700,29 +1700,6 @@
       "talkOnlyPct": 100
     },
     {
-      "traderId": 3128,
-      "name": "Robin Brooks",
-      "handle": "robin_j_brooks",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/931170812262010880/-X2Xdf_U_400x400.jpg",
-      "profileUrl": "https://x.com/robin_j_brooks",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": null,
-        "medianReturnPercentage": null,
-        "averageReturnPercentage": null,
-        "positionsCount": 0,
-        "longCount": 0,
-        "shortCount": 0
-      },
-      "calls": 8,
-      "backed": 0,
-      "talkOnly": 8,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 0,
-      "talkOnlyPct": 100
-    },
-    {
       "traderId": 2318,
       "name": "Aksel Kibar, CMT",
       "handle": "TechCharts",
@@ -1767,34 +1744,6 @@
       "fastestExit": null,
       "backedPct": 25,
       "talkOnlyPct": 75
-    },
-    {
-      "traderId": 2086,
-      "name": "Michael Sikand",
-      "handle": "michaelsikand",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2094507396555235328/KU09N687_400x400.jpg",
-      "profileUrl": "https://x.com/michaelsikand",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 52.17,
-        "medianReturnPercentage": 0.3,
-        "averageReturnPercentage": 5.1,
-        "positionsCount": 138,
-        "longCount": 146,
-        "shortCount": 0
-      },
-      "calls": 8,
-      "backed": 3,
-      "talkOnly": 5,
-      "exits": 1,
-      "fastestExit": {
-        "minutes": 488,
-        "label": "8h",
-        "asset": "ORCL",
-        "postUrl": "https://x.com/michaelsikand/status/2132725883115069505"
-      },
-      "backedPct": 37.5,
-      "talkOnlyPct": 62.5
     },
     {
       "traderId": 2935,
@@ -1984,6 +1933,57 @@
       "fastestExit": null,
       "backedPct": 14.3,
       "talkOnlyPct": 85.7
+    },
+    {
+      "traderId": 2152,
+      "name": "pennycheck",
+      "handle": "pennycheck",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2132644356527976448/C5jcoOa2_400x400.jpg",
+      "profileUrl": "https://x.com/pennycheck",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 55.88,
+        "medianReturnPercentage": 7.62,
+        "averageReturnPercentage": 9.65,
+        "positionsCount": 34,
+        "longCount": 34,
+        "shortCount": 4
+      },
+      "calls": 7,
+      "backed": 3,
+      "talkOnly": 4,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 42.9,
+      "talkOnlyPct": 57.1
+    },
+    {
+      "traderId": 2086,
+      "name": "Michael Sikand",
+      "handle": "michaelsikand",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2094507396555235328/KU09N687_400x400.jpg",
+      "profileUrl": "https://x.com/michaelsikand",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 52.17,
+        "medianReturnPercentage": 0.3,
+        "averageReturnPercentage": 5.1,
+        "positionsCount": 138,
+        "longCount": 146,
+        "shortCount": 0
+      },
+      "calls": 7,
+      "backed": 3,
+      "talkOnly": 4,
+      "exits": 1,
+      "fastestExit": {
+        "minutes": 488,
+        "label": "8h",
+        "asset": "ORCL",
+        "postUrl": "https://x.com/michaelsikand/status/2132725883115069505"
+      },
+      "backedPct": 42.9,
+      "talkOnlyPct": 57.1
     },
     {
       "traderId": 2169,
@@ -2387,6 +2387,29 @@
       "talkOnlyPct": 60
     },
     {
+      "traderId": 1042,
+      "name": "jords",
+      "handle": "jords",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1846181078442106880/WvdVeNBj_400x400.jpg",
+      "profileUrl": "https://x.com/jords",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 36.36,
+        "medianReturnPercentage": -1.19,
+        "averageReturnPercentage": -2.11,
+        "positionsCount": 11,
+        "longCount": 10,
+        "shortCount": 2
+      },
+      "calls": 5,
+      "backed": 3,
+      "talkOnly": 2,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 60,
+      "talkOnlyPct": 40
+    },
+    {
       "traderId": 370,
       "name": "Astekz",
       "handle": "astekz",
@@ -2433,27 +2456,50 @@
       "talkOnlyPct": 40
     },
     {
-      "traderId": 602,
-      "name": "Mayne",
-      "handle": "Tradermayne",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2130453779140984832/n_kc_xdG_400x400.jpg",
-      "profileUrl": "https://x.com/Tradermayne",
+      "traderId": 2081,
+      "name": "Paradis Labs",
+      "handle": "ParadisLabs",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2110719323362717696/Ypu0GLqO_400x400.jpg",
+      "profileUrl": "https://x.com/ParadisLabs",
       "record": {
         "window": "30D",
-        "winRatePercentage": 36.36,
-        "medianReturnPercentage": -3.18,
-        "averageReturnPercentage": -5.76,
-        "positionsCount": 11,
-        "longCount": 14,
-        "shortCount": 6
+        "winRatePercentage": 65.08,
+        "medianReturnPercentage": 3.86,
+        "averageReturnPercentage": 12.51,
+        "positionsCount": 63,
+        "longCount": 65,
+        "shortCount": 3
       },
       "calls": 5,
-      "backed": 3,
-      "talkOnly": 2,
+      "backed": 4,
+      "talkOnly": 1,
       "exits": 0,
       "fastestExit": null,
-      "backedPct": 60,
-      "talkOnlyPct": 40
+      "backedPct": 80,
+      "talkOnlyPct": 20
+    },
+    {
+      "traderId": 316,
+      "name": "Zeke",
+      "handle": "Zeke_Gripto",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1801558882256621570/2QR97OsS_400x400.jpg",
+      "profileUrl": "https://x.com/Zeke_Gripto",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 46.75,
+        "medianReturnPercentage": -1.13,
+        "averageReturnPercentage": -1.26,
+        "positionsCount": 77,
+        "longCount": 54,
+        "shortCount": 36
+      },
+      "calls": 5,
+      "backed": 4,
+      "talkOnly": 1,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 80,
+      "talkOnlyPct": 20
     },
     {
       "traderId": 1104,
@@ -2755,19 +2801,19 @@
       "talkOnlyPct": 50
     },
     {
-      "traderId": 316,
-      "name": "Zeke",
-      "handle": "Zeke_Gripto",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1801558882256621570/2QR97OsS_400x400.jpg",
-      "profileUrl": "https://x.com/Zeke_Gripto",
+      "traderId": 602,
+      "name": "Mayne",
+      "handle": "Tradermayne",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/2130453779140984832/n_kc_xdG_400x400.jpg",
+      "profileUrl": "https://x.com/Tradermayne",
       "record": {
         "window": "30D",
-        "winRatePercentage": 46.75,
-        "medianReturnPercentage": -1.13,
-        "averageReturnPercentage": -1.26,
-        "positionsCount": 77,
-        "longCount": 53,
-        "shortCount": 36
+        "winRatePercentage": 36.36,
+        "medianReturnPercentage": -3.18,
+        "averageReturnPercentage": -5.76,
+        "positionsCount": 11,
+        "longCount": 14,
+        "shortCount": 6
       },
       "calls": 4,
       "backed": 2,
@@ -2776,29 +2822,6 @@
       "fastestExit": null,
       "backedPct": 50,
       "talkOnlyPct": 50
-    },
-    {
-      "traderId": 2081,
-      "name": "Paradis Labs",
-      "handle": "ParadisLabs",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/2110719323362717696/Ypu0GLqO_400x400.jpg",
-      "profileUrl": "https://x.com/ParadisLabs",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 65.08,
-        "medianReturnPercentage": 3.86,
-        "averageReturnPercentage": 12.51,
-        "positionsCount": 63,
-        "longCount": 65,
-        "shortCount": 3
-      },
-      "calls": 4,
-      "backed": 3,
-      "talkOnly": 1,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 75,
-      "talkOnlyPct": 25
     },
     {
       "traderId": 2826,
@@ -2814,29 +2837,6 @@
         "positionsCount": 8,
         "longCount": 8,
         "shortCount": 0
-      },
-      "calls": 4,
-      "backed": 3,
-      "talkOnly": 1,
-      "exits": 0,
-      "fastestExit": null,
-      "backedPct": 75,
-      "talkOnlyPct": 25
-    },
-    {
-      "traderId": 1042,
-      "name": "jords",
-      "handle": "jords",
-      "avatarUrl": "https://pbs.twimg.com/profile_images/1846181078442106880/WvdVeNBj_400x400.jpg",
-      "profileUrl": "https://x.com/jords",
-      "record": {
-        "window": "30D",
-        "winRatePercentage": 36.36,
-        "medianReturnPercentage": -1.19,
-        "averageReturnPercentage": -2.11,
-        "positionsCount": 11,
-        "longCount": 10,
-        "shortCount": 2
       },
       "calls": 4,
       "backed": 3,
@@ -3358,6 +3358,29 @@
       "talkOnlyPct": 0
     },
     {
+      "traderId": 1271,
+      "name": "Tom Lee",
+      "handle": "fundstrat",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1946026960305410048/h2oEpnJS_400x400.jpg",
+      "profileUrl": "https://x.com/fundstrat",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 50,
+        "medianReturnPercentage": -8.27,
+        "averageReturnPercentage": -8.27,
+        "positionsCount": 2,
+        "longCount": 3,
+        "shortCount": 0
+      },
+      "calls": 2,
+      "backed": 0,
+      "talkOnly": 2,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 0,
+      "talkOnlyPct": 100
+    },
+    {
       "traderId": 1892,
       "name": "Warren Pies",
       "handle": "WarrenPies",
@@ -3586,6 +3609,29 @@
       "fastestExit": null,
       "backedPct": 0,
       "talkOnlyPct": 100
+    },
+    {
+      "traderId": 730,
+      "name": "Eliant Capital",
+      "handle": "eliant_capital",
+      "avatarUrl": "https://pbs.twimg.com/profile_images/1976469775640358912/JZ9RPHyl_400x400.jpg",
+      "profileUrl": "https://x.com/eliant_capital",
+      "record": {
+        "window": "30D",
+        "winRatePercentage": 60.23,
+        "medianReturnPercentage": 1.68,
+        "averageReturnPercentage": 4.06,
+        "positionsCount": 176,
+        "longCount": 159,
+        "shortCount": 19
+      },
+      "calls": 2,
+      "backed": 1,
+      "talkOnly": 1,
+      "exits": 0,
+      "fastestExit": null,
+      "backedPct": 50,
+      "talkOnlyPct": 50
     },
     {
       "traderId": 2857,
@@ -3904,7 +3950,7 @@
         "handle": "blknoiz06",
         "displayName": "Ansem 🐂🀄️",
         "profileUrl": "https://x.com/blknoiz06",
-        "audienceCount": 1436373
+        "audienceCount": 1436392
       },
       "verdict": {
         "code": "exited_before",
@@ -3982,7 +4028,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "d2281995-0831-4e80-98f8-29f8e4fc0721",
@@ -4093,7 +4139,7 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     },
     {
       "id": "2d03d50e-9053-4bd8-94ec-4195975a01cd",
@@ -4179,12 +4225,12 @@
           ]
         }
       ],
-      "computedAt": "2026-12-16T17:50:55.461Z"
+      "computedAt": "2026-12-16T18:42:00.093Z"
     }
   ],
-  "postsScanned": 1588,
-  "tradersScanned": 205,
-  "stale": true,
-  "lastRefresh": "2026-12-16T17:47:45.619Z",
+  "postsScanned": 1597,
+  "tradersScanned": 207,
+  "stale": false,
+  "lastRefresh": "2026-12-16T18:42:00.444Z",
   "rateLimitedUntil": null
 }
