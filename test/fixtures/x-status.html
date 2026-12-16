@@ -6,6 +6,8 @@
 <script>
   // Mimics X's post-detail page: the SPA renders the conversation after load,
   // the focal post first, then replies; X re-renders the focal article's contents once data arrives.
+  // ?notime renders X's current DOM: no <time> anywhere in the focal post, only status links.
+  const NOTIME = /notime/.test(location.search);
   function article(handle, id, text, focal) {
     const a = document.createElement('article');
     a.setAttribute('data-testid', 'tweet');
@@ -13,9 +15,12 @@
     if (focal) a.setAttribute('tabindex', '-1');
     const body = `
       <div class="r-user"><div data-testid="User-Name"><a href="/${handle}" role="link"><span>${handle}</span></a>
-        ${focal ? '' : `<a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">Dec 15</time></a>`}</div></div>
+        ${focal || NOTIME ? '' : `<a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">Dec 15</time></a>`}</div></div>
       <div><div data-testid="tweetText" lang="en"><span>${text}</span></div></div>
-      ${focal ? `<div class="meta"><a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">10:00 AM · Dec 15, 2026</time></a>
+      ${focal && NOTIME ? `<div role="link" tabindex="0"><a href="/${handle}/status/${id}/photo/1" role="link"><img alt="chart"></a></div>
+        <div class="meta"><a href="/${handle}/status/${id}/analytics" role="link"><span>12K</span> Views</a>
+        <a href="/${handle}/status/${id}/quotes" role="link">1 Quote</a><a href="/${handle}/status/${id}" role="link">Link</a></div>` : ''}
+      ${focal && !NOTIME ? `<div class="meta"><a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">10:00 AM · Dec 15, 2026</time></a>
         <span> · </span><a href="/${handle}/status/${id}/analytics" role="link"><span>12K</span> Views</a></div>` : ''}
       <div role="group"><button data-testid="reply">0</button></div>`;
     a.innerHTML = `<div class="css-175oi2r"><div class="css-175oi2r">${body}</div></div>`;

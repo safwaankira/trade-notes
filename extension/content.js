@@ -5,13 +5,48 @@
   const seen = new WeakMap(); // article -> { statusId, res }
   const STATUS_RE = /^\/([A-Za-z0-9_]{1,15})\/status\/(\d{5,25})(?:\/|$)/;
 
+  const STATUS_SUFFIX_RE = /^\/([A-Za-z0-9_]{1,15})\/status\/(\d{5,25})(?:\/(?:photo|video|analytics|quotes|history|retweets|likes)(?:\/\d+)?)?\/?$/;
+
+  function pathOf(a) {
+    try {
+      return new URL(a.getAttribute('href') || '', location.origin).pathname;
+    } catch (_) {
+      return '';
+    }
+  }
+
   function permalink(article) {
-    // The tweet's own permalink is the status link wrapping its <time>.
+    // 1. The tweet's own permalink is the status link wrapping its <time>.
     const time = article.querySelector('a[href*="/status/"] time');
-    const a = time ? time.closest('a') : null;
-    if (!a) return null;
-    const m = new URL(a.href, location.origin).pathname.match(STATUS_RE);
-    return m ? { handle: m[1], statusId: m[2] } : null;
+    const ta = time ? time.closest('a') : null;
+    if (ta) {
+      const m = new URL(ta.href, location.origin).pathname.match(STATUS_RE);
+      if (m) return { handle: m[1], statusId: m[2] };
+    }
+    const links = Array.from(article.querySelectorAll('a[href*="/status/"]'));
+    // A. Post detail page with no <time>: the main article links to its own /handle/status/id[/...].
+    const here = location.pathname.match(STATUS_RE);
+    if (here && !(article.parentElement && article.parentElement.closest('article'))) {
+      const base = `/${here[1]}/status/${here[2]}`.toLowerCase();
+      const hit = links.some((a) => {
+        const p = pathOf(a).toLowerCase();
+        return p === base || p.startsWith(base + '/');
+      });
+      if (hit) return { handle: here[1], statusId: here[2] };
+    }
+    // B. Otherwise normalise the article's own status links, skipping ones inside a quoted tweet.
+    const cands = [];
+    for (const a of links) {
+      const container = a.parentElement && a.parentElement.closest('[role="link"], [data-testid="quoteTweet"]');
+      if (container && container !== article && article.contains(container)) continue;
+      const m = pathOf(a).match(STATUS_SUFFIX_RE);
+      if (!m) continue;
+      cands.push({ handle: m[1], statusId: m[2], plain: pathOf(a).replace(/\/$/, '') === `/${m[1]}/status/${m[2]}`, text: (a.textContent || '').trim() });
+    }
+    if (!cands.length) return null;
+    const distinct = new Set(cands.map((c) => c.statusId));
+    const pick = distinct.size === 1 ? cands[0] : cands.find((c) => c.plain || /\d(?::\d\d)?\s?(?:[AP]M|[smhd])\b|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b/i.test(c.text));
+    return pick ? { handle: pick.handle, statusId: pick.statusId } : null;
   }
 
   function mount(article, post, server) {

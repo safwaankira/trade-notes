@@ -36,7 +36,7 @@ async function expectPill(page, label) {
   if (!/EXITED/.test(text) || others !== 0) throw new Error(`${label}: unexpected result`);
 }
 
-async function realExtension() {
+async function realExtension(qs) {
   const ctx = await chromium.launchPersistentContext(mkdtempSync(join(tmpdir(), 'tn-ext-')), {
     executablePath,
     headless: true,
@@ -50,15 +50,15 @@ async function realExtension() {
     await page.route(/^https:\/\/(x|twitter)\.com\//, (r) =>
       r.request().resourceType() === 'document' ? r.fulfill({ status: 200, contentType: 'text/html', body: fixture }) : r.abort(),
     );
-    await page.goto(STATUS);
-    await expectPill(page, 'real extension');
+    await page.goto(STATUS + qs);
+    await expectPill(page, `real extension${qs}`);
     await page.screenshot({ path: join(tmpdir(), 'tn-ext-e2e.png') });
   } finally {
     await ctx.close();
   }
 }
 
-async function injected() {
+async function injected(qs) {
   const srv = http.createServer((_q, s) => s.end(fixture)).listen(0);
   const port = srv.address().port;
   const browser = await chromium.launch({ executablePath });
@@ -80,17 +80,19 @@ async function injected() {
         },
       };
     }, SERVER);
-    await page.goto(`http://localhost:${port}/CryptoTony__/status/2132541635430928570`);
+    await page.goto(`http://localhost:${port}/CryptoTony__/status/2132541635430928570${qs}`);
     await page.addStyleTag({ path: join(ext, 'note.css') });
     await page.addScriptTag({ path: join(ext, 'note.js') });
     await page.addScriptTag({ path: join(ext, 'content.js') });
-    await expectPill(page, 'injected content script');
+    await expectPill(page, `injected content script${qs}`);
   } finally {
     await browser.close();
     srv.close();
   }
 }
 
-await injected();
-await realExtension();
+for (const qs of ['', '?notime']) {
+  await injected(qs);
+  await realExtension(qs);
+}
 console.log('PASS');
