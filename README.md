@@ -4,7 +4,7 @@
 
 **Live: https://trade-notes.fly.dev** · Code: https://github.com/safwaankira/trade-notes · Data: [Centaur API v2](https://docs.centaur.io) (live) · MIT
 
-Demo: (X post link added at submission)
+Demo: https://x.com/safwaan_uddin/status/2133263840674730350 (38 s video, live data)
 
 | Desktop | Mobile |
 |---|---|
