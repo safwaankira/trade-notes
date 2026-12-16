@@ -131,6 +131,7 @@
     var c = post.verdict.code;
     if (f === 'exited') return c === 'shill_exit' || c === 'exited_before';
     if (f === 'talk') return c === 'talk_only';
+    if (f === 'trimmed') return c === 'trimmed_after';
     if (f === 'backed') return c === 'backed' || c === 'exit_posted';
     return true;
   }
@@ -207,8 +208,8 @@
     sub.appendChild(document.createTextNode('Across ' + b.tradersScanned + ' traders Centaur tracks: '));
     sub.appendChild(el('b', null, h.talkOnlyPct + '% talk with no trade'));
     sub.appendChild(document.createTextNode(', '));
-    sub.appendChild(el('b', null, (h.shillExits || 0) + ' exits within 72h of posting'));
-    sub.appendChild(document.createTextNode(', ' + (h.exitedBefore || 0) + ' calls made right after closing.'));
+    sub.appendChild(el('b', null, (h.shillExits || 0) + ' full exits within 72h of posting'));
+    sub.appendChild(document.createTextNode(', ' + (h.exitedBefore || 0) + ' calls made right after closing the same position, ' + (h.trimmedAfter || 0) + ' partial trims after posting.'));
   }
 
   function renderDamning(b) {

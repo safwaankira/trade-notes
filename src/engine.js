@@ -17,7 +17,7 @@ const EVENT_TYPES = 'open,increase,close,decrease';
 export function computeBoard(posts, now = Date.now()) {
   const since = now - 7 * DAY;
   const byTrader = new Map();
-  let calls = 0, backed = 0, talk = 0, shill = 0, exitedBefore = 0;
+  let calls = 0, backed = 0, talk = 0, shill = 0, exitedBefore = 0, trimmed = 0;
   for (const p of posts) {
     if (p.platform !== 'X' || Date.parse(p.writtenAt) < since) continue;
     for (const n of p.notes) {
@@ -27,6 +27,7 @@ export function computeBoard(posts, now = Date.now()) {
       if (n.talkOnly) talk++;
       if (n.verdict.code === 'shill_exit') shill++;
       if (n.verdict.code === 'exited_before') exitedBefore++;
+      if (n.verdict.code === 'trimmed_after') trimmed++;
       const id = p.author.traderId;
       const row = byTrader.get(id) || { traderId: id, name: p.author.name, handle: p.author.handle, avatarUrl: p.author.avatarUrl, profileUrl: p.author.profileUrl, record: p.record, calls: 0, backed: 0, talkOnly: 0, exits: 0, fastestExit: null };
       row.calls++;
@@ -52,6 +53,7 @@ export function computeBoard(posts, now = Date.now()) {
       talkOnly: talk,
       shillExits: shill,
       exitedBefore,
+      trimmedAfter: trimmed,
       backedPct,
       notBackedPct: backedPct == null ? null : Math.round((100 - backedPct) * 10) / 10,
       talkOnlyPct: pct(talk, calls),
@@ -67,15 +69,16 @@ const EXIT_CODES = new Set(['exited_before', 'shill_exit']);
 const fastestExit = (p) => Math.min(...p.notes.filter((n) => n.verdict.code === 'shill_exit' && n.exitAfterPost).map((n) => n.exitAfterPost.minutes), Infinity);
 const newest = (a, b) => Date.parse(b.writtenAt) - Date.parse(a.writtenAt);
 
-/** Contradictions first: exited-before-posting, then fastest shill → exit, then talk-only, then backed. */
+/** Contradictions first: exited-before-posting, fastest full exit, then talk-only, then trims, then backed. */
 export function selectFeed(posts, size = 40) {
   const x = posts.filter((p) => p.platform === 'X');
   const per = Math.ceil(size / 2);
   const exited = x.filter((p) => EXIT_CODES.has(p.verdict.code)).sort((a, b) =>
     (a.verdict.code === 'exited_before' ? 0 : 1) - (b.verdict.code === 'exited_before' ? 0 : 1) || fastestExit(a) - fastestExit(b) || newest(a, b));
   const talk = x.filter((p) => p.verdict.code === 'talk_only').sort(newest);
+  const trimmed = x.filter((p) => p.verdict.code === 'trimmed_after').sort(newest);
   const backed = x.filter((p) => p.verdict.code === 'backed' || p.verdict.code === 'exit_posted').sort(newest);
-  return [...exited.slice(0, per), ...talk.slice(0, per), ...backed.slice(0, per)];
+  return [...exited.slice(0, per), ...talk.slice(0, per), ...trimmed.slice(0, Math.ceil(per / 2)), ...backed.slice(0, per)];
 }
 
 /** Most damning, one of each: exited-before-posting, fastest shill → exit, talk-only from the biggest account.

@@ -5,9 +5,9 @@
 (function () {
   'use strict';
 
-  var LABEL = { backed: 'Backed', exit_posted: 'Exit posted', talk_only: 'Talk, no trade', shill_exit: 'Shill → exit', exited_before: 'Exited before posting', no_data: 'Not enough data' };
-  var SHORT = { backed: 'BACKED', exit_posted: 'EXIT POSTED', talk_only: 'TALK ONLY', shill_exit: 'EXITED', exited_before: 'EXITED', no_data: 'NO DATA' };
-  var SEVERITY = ['shill_exit', 'exited_before', 'talk_only', 'backed', 'exit_posted', 'no_data'];
+  var LABEL = { backed: 'Backed', exit_posted: 'Exit posted', talk_only: 'Talk, no trade', trimmed_after: 'Trimmed after posting', shill_exit: 'Shill → exit', exited_before: 'Exited before posting', no_data: 'Not enough data' };
+  var SHORT = { backed: 'BACKED', exit_posted: 'EXIT POSTED', talk_only: 'TALK ONLY', trimmed_after: 'TRIMMED', shill_exit: 'EXITED', exited_before: 'EXITED', no_data: 'NO DATA' };
+  var SEVERITY = ['shill_exit', 'exited_before', 'talk_only', 'trimmed_after', 'backed', 'exit_posted', 'no_data'];
 
   function el(tag, cls, text) {
     var n = document.createElement(tag);
@@ -74,10 +74,13 @@
     switch (n.verdict.code) {
       case 'shill_exit':
         var x = n.exitAfterPost;
-        return who + ' posted ' + call + ', then ' + (x.type === 'decrease' ? 'trimmed' : 'closed') + ' the position ' + dur(x.minutes) + ' later' + (x.price != null ? ' at ' + money(x.price) : '') + '.';
+        return who + ' posted ' + call + ', then fully closed the ' + n.direction + ' ' + sym(n) + ' position ' + dur(x.minutes) + ' later' + (x.price != null ? ' at ' + money(x.price) : '') + '.';
+      case 'trimmed_after':
+        var tr = n.trimAfterPost;
+        return who + ' posted ' + call + ', then reduced the position ' + dur(tr.minutes) + ' later' + (tr.price != null ? ' at ' + money(tr.price) : '') + '. A partial trim, not a full exit within 72h.';
       case 'exited_before':
         var b = n.exitBeforePost;
-        return who + ' ' + (b.type === 'decrease' ? 'trimmed' : 'closed') + ' ' + sym(n) + ' ' + dur(b.minutes) + ' before posting ' + call + '.';
+        return who + ' closed a ' + n.direction + ' ' + sym(n) + ' position ' + dur(b.minutes) + ' before posting ' + call + ', and held none when posting.';
       case 'talk_only':
         return who + ' posted ' + call + ' with no ' + n.direction + ' position on record: none open now, none at post time, no trade within 24h.';
       case 'backed':
@@ -98,6 +101,9 @@
     if (c === 'shill_exit') {
       out.push(['Exit after post', dur(n.exitAfterPost.minutes)]);
       out.push(['Exit price', money(n.exitAfterPost.price)]);
+    } else if (c === 'trimmed_after') {
+      out.push(['Trimmed after post', dur(n.trimAfterPost.minutes)]);
+      out.push(['Trim price', money(n.trimAfterPost.price)]);
     } else if (c === 'exited_before') {
       out.push(['Closed before post', dur(n.exitBeforePost.minutes)]);
       out.push(['Exit price', money(n.exitBeforePost.price)]);

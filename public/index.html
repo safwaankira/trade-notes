@@ -72,6 +72,7 @@
         <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">Contradictions first <span></span></button>
         <button type="button" class="chip" data-filter="exited" aria-pressed="false">Exited <span></span></button>
         <button type="button" class="chip" data-filter="talk" aria-pressed="false">Talk only <span></span></button>
+        <button type="button" class="chip" data-filter="trimmed" aria-pressed="false">Trimmed <span></span></button>
         <button type="button" class="chip" data-filter="backed" aria-pressed="false">Backed <span></span></button>
       </div>
       <div id="posts" class="timeline" aria-busy="true"><div class="state">Loading live posts…</div></div>
@@ -106,13 +107,14 @@
       <h2 id="how-title">How a note is decided</h2>
       <p>Centaur turns traders' posts into views (talk) and trades (positions). Each call in a post is matched to that trader's positions on the same asset and direction, and the first rule that fits wins:</p>
       <ul class="rules">
-        <li class="tn-tone-red"><span class="tn-dot"></span><b>Shill → exit in Nh</b> They closed or trimmed the position within 72h after the post.</li>
-        <li class="tn-tone-red"><span class="tn-dot"></span><b>Exited before posting</b> They closed within 24h before posting, and held nothing when they posted.</li>
+        <li class="tn-tone-red"><span class="tn-dot"></span><b>Shill → exit in Nh</b> They fully closed a same-direction position within 72h after the post.</li>
+        <li class="tn-tone-red"><span class="tn-dot"></span><b>Exited before posting</b> They fully closed a same-direction position within 24h before posting, and held none when they posted.</li>
+        <li class="tn-tone-amber"><span class="tn-dot"></span><b>Trimmed Nh after posting</b> They reduced the position within 72h but didn't fully close it. A trim, not an exit.</li>
         <li class="tn-tone-green"><span class="tn-dot"></span><b>Backed</b> They hold the position now, held it at post time, or opened it within 24h of the post.</li>
         <li class="tn-tone-amber"><span class="tn-dot"></span><b>Talk, no trade</b> They posted a view with no matching position, then or now.</li>
         <li class="tn-tone-grey"><span class="tn-dot"></span><b>Not enough data</b> The asset or the positions couldn't be resolved.</li>
       </ul>
-      <p class="fine">No position on record means none was recorded, not proof of what someone holds privately. System-generated closes never count as exits. No AI is involved: every note comes from these rules.</p>
+      <p class="fine">Direction always matters: closing a long and then posting bearish is consistent, not a contradiction. Replies never get red notes. No position on record means none was recorded, not proof of what someone holds privately. System-generated closes never count as exits. No AI is involved: every note comes from these rules.</p>
 
       <h3 id="extension">See notes on x.com</h3>
       <p>The Chrome extension adds a small <span class="tn-pill tn-tone-amber demo-pill">Trade Note: TALK ONLY</span> under tweets from tracked traders. Click it to expand the note.</p>

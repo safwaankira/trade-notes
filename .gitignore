@@ -2,3 +2,5 @@
 node_modules
 research/samples/
 data/
+demo/*.mp4
+demo/*.webm
