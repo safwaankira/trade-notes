@@ -37,6 +37,14 @@ async function expectPill(page, label) {
       return { group: before(a.querySelector('[role="group"]')), composer: before(a.querySelector('[data-testid="tweetTextarea_0"]')), stamp: before(a.querySelector('a[href$="/2132541635430928570"]')) };
     });
     console.log(`${label}: placement`, JSON.stringify(pos));
+    const adj = await focal.evaluate((a) => {
+      const pill = a.querySelector('.tn-ext');
+      const next = pill.nextElementSibling;
+      const prev = pill.previousElementSibling;
+      return { nextIsRow: !!next && next.classList.contains('meta') && !!next.querySelector('a[href$="/2132541635430928570"]'), prevIsMedia: !!prev && prev.classList.contains('media'), afterText: !!a.querySelector('lang, [lang]') && !!(a.querySelector('[lang="en"]').compareDocumentPosition(pill) & Node.DOCUMENT_POSITION_FOLLOWING) };
+    });
+    console.log(`${label}: adjacency`, JSON.stringify(adj));
+    if (!adj.nextIsRow || !adj.afterText) throw new Error(`${label}: pill is not immediately before the timestamp row and after the text`);
     if (!pos.group || !pos.composer || !pos.stamp) throw new Error(`${label}: pill is not above the timestamp row, action bar and composer`);
   }
   console.log(`${label}: pill "${text}" title="${await focal.locator('.tn-pill').getAttribute('title')}" · pills on untracked posts: ${others}`);

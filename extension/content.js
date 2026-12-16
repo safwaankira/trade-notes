@@ -87,6 +87,20 @@
     return null;
   }
 
+  // The timestamp row: the first ancestor of the timestamp link whose parent also holds a link to the author's profile
+  // (the post column with the header), while the ancestor itself does not.
+  function timestampRow(stamp) {
+    const m = pathOf(stamp).match(/^\/([^/]+)\/status\//);
+    if (!m) return null;
+    const handle = m[1].toLowerCase();
+    const hasProfile = (el) => Array.from(el.querySelectorAll('a[href]')).some((a) => pathOf(a).replace(/\/$/, '').toLowerCase() === `/${handle}`);
+    for (let n = stamp; n.parentElement; n = n.parentElement) {
+      if (!hasProfile(n.parentElement)) continue;
+      return hasProfile(n) ? null : n;
+    }
+    return null;
+  }
+
   // Put the pill right under the post text, never after the reply composer (the detail-page article holds both).
   function place(article, box) {
     // 1. After the parent of the tweet text.
@@ -102,7 +116,7 @@
       return TIME_TEXT_RE.test((a.textContent || '').trim());
     });
     if (stamp) {
-      const anchor = (group && childTowards(stamp, group)) || (composer && childTowards(stamp, composer));
+      const anchor = timestampRow(stamp) || (group && childTowards(stamp, group)) || (composer && childTowards(stamp, composer));
       if (anchor) return void anchor.insertAdjacentElement('beforebegin', box);
     }
     // 3. Before the action bar.

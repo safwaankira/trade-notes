@@ -15,19 +15,28 @@
     a.setAttribute('data-testid', 'tweet');
     a.setAttribute('role', 'article');
     if (focal) a.setAttribute('tabindex', '-1');
-    const body = `
-      <div class="r-user"><div data-testid="User-Name"><a href="/${handle}" role="link"><span>${handle}</span></a>
-        ${focal || NOTIME ? '' : `<a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">Dec 15</time></a>`}</div></div>
-      <div><div ${NOTEXT ? '' : 'data-testid="tweetText"'} lang="en"><span>${text}</span></div></div>
-      ${focal && NOTEXT ? `<div class="meta"><a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-14T23:52:00.000Z">11:52 PM · Dec 14, 2026</time></a>
-        <span> · </span><a href="/${handle}/status/${id}/analytics" role="link"><span>12K</span> Views</a></div>` : ''}
-      ${focal && NOTIME && !NOTEXT ? `<div role="link" tabindex="0"><a href="/${handle}/status/${id}/photo/1" role="link"><img alt="chart"></a></div>
+    const header = `<div class="r-user"><div data-testid="User-Name"><a href="/${handle}" role="link"><span>${handle}</span></a>
+        ${focal || NOTIME ? '' : `<a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">Dec 15</time></a>`}</div></div>`;
+    const textDiv = `<div><div ${NOTEXT ? '' : 'data-testid="tweetText"'} lang="en"><span>${text}</span></div></div>`;
+    const actions = `<div role="group"><button data-testid="reply">0</button></div>`;
+    // ?notext mirrors live X: header, text, media and timestamp row are four children of ONE column div,
+    // then the action bar, then the composer; the timestamp link sits in a span inside the row.
+    const body = NOTEXT ? `
+      <div class="column">${header}${textDiv}
+        <div class="media"><img alt="chart"></div>
+        ${focal ? `<div class="meta"><span><a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-14T23:52:00.000Z">11:52 PM · Dec 14, 2026</time></a></span>
+          <span> · </span><span><a href="/${handle}/status/${id}/analytics" role="link"><span>12K</span> Views</a></span></div>` : ''}
+      </div>
+      ${actions}
+      ${focal ? `<div class="composer"><div><div data-testid="tweetTextarea_0" contenteditable="true" role="textbox">Post your reply</div></div><button>Reply</button></div>` : ''}` : `
+      ${header}
+      ${textDiv}
+      ${focal && NOTIME ? `<div role="link" tabindex="0"><a href="/${handle}/status/${id}/photo/1" role="link"><img alt="chart"></a></div>
         <div class="meta"><a href="/${handle}/status/${id}/analytics" role="link"><span>12K</span> Views</a>
         <a href="/${handle}/status/${id}/quotes" role="link">1 Quote</a><a href="/${handle}/status/${id}" role="link">Link</a></div>` : ''}
-      ${focal && !NOTIME && !NOTEXT ? `<div class="meta"><a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">10:00 AM · Dec 15, 2026</time></a>
+      ${focal && !NOTIME ? `<div class="meta"><a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">10:00 AM · Dec 15, 2026</time></a>
         <span> · </span><a href="/${handle}/status/${id}/analytics" role="link"><span>12K</span> Views</a></div>` : ''}
-      <div role="group"><button data-testid="reply">0</button></div>
-      ${focal && NOTEXT ? `<div class="composer"><div><div data-testid="tweetTextarea_0" contenteditable="true" role="textbox">Post your reply</div></div><button>Reply</button></div>` : ''}`;
+      ${actions}`;
     a.innerHTML = `<div class="css-175oi2r"><div class="css-175oi2r">${body}</div></div>`;
     const cell = document.createElement('div');
     cell.setAttribute('data-testid', 'cellInnerDiv');
