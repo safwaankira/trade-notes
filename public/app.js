@@ -166,6 +166,7 @@
       $('computed-at').textContent = new Date(r.body.computedAt).toLocaleString();
       $('computed-at').dateTime = r.body.computedAt;
       freshness(r.body);
+      renderSamples();
       renderFeed();
     }).catch(function (e) {
       var box = $('posts');
@@ -199,7 +200,8 @@
       return;
     }
     $('hero-num').textContent = Math.round(h.notBackedPct) + '%';
-    $('hero-line').textContent = 'of ' + h.calls.toLocaleString('en-US') + ' trading calls on X this week had no position behind them.';
+    $('hero-line').textContent = 'of ' + h.calls.toLocaleString('en-US') + ' calls on X this week had no matching Centaur position on record.';
+    if (h.howMatched) $('how-matched').textContent = h.howMatched;
     var sub = $('hero-sub');
     sub.textContent = '';
     sub.appendChild(document.createTextNode('Across ' + b.tradersScanned + ' traders Centaur tracks: '));
@@ -338,6 +340,7 @@
         out.appendChild(el('div', 'state error', b.message || 'Lookup failed (HTTP ' + r.status + '). Try again.'));
       } else if (b.tracked && b.post) {
         out.appendChild(card(b.post));
+        return b.post;
       } else {
         var wrap = el('div', 'tn-post');
         wrap.appendChild(el('div', 'tn-avatar tn-avatar-letter', ((b.trader && b.trader.handle) || '?').slice(0, 1).toUpperCase()));
@@ -365,11 +368,46 @@
     showNote(url);
   });
 
+  // One-click sample URLs from the live feed: one per verdict type, top-level posts only.
+  function renderSamples() {
+    var box = $('samples');
+    while (box.childNodes.length > 1) box.removeChild(box.lastChild);
+    var picks = [
+      ['Exited', function (p) { return p.verdict.code === 'exited_before' || p.verdict.code === 'shill_exit'; }],
+      ['Talk only', function (p) { return p.verdict.code === 'talk_only'; }],
+      ['Backed', function (p) { return p.verdict.code === 'backed'; }],
+    ];
+    picks.forEach(function (pk) {
+      var p = state.posts.find(function (x) { return !x.isReply && x.url && pk[1](x); });
+      if (!p) return;
+      var b = el('button', 'sample tn-tone-' + p.verdict.tone, pk[0] + ': @' + p.author.handle);
+      b.type = 'button';
+      b.title = p.url;
+      b.addEventListener('click', function () {
+        $('paste-url').value = p.url;
+        history.replaceState(null, '', '?url=' + encodeURIComponent(p.url));
+        showNote(p.url);
+      });
+      box.appendChild(b);
+    });
+    box.hidden = box.childNodes.length <= 1;
+  }
+
   // ---------- boot ----------
   var qs = new URLSearchParams(location.search).get('url');
   if (qs) {
     $('paste-url').value = qs;
-    showNote(qs);
+    var noteP = showNote(qs);
+    // ?url=…&card=1 shows the 1200×675 share card on its own (the same card "Save note as image" exports).
+    if (new URLSearchParams(location.search).get('card') === '1') {
+      document.body.classList.add('card-mode');
+      noteP.then(function (post) {
+        if (!post) { document.body.classList.remove('card-mode'); return; }
+        var c = exportCard(post);
+        c.classList.add('export-visible');
+        document.body.appendChild(c);
+      });
+    }
   }
   loadBoard();
   loadFeed();

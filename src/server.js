@@ -56,7 +56,16 @@ async function serveStatic(req, res, pathname) {
   const file = join(ROOT, p);
   if (!file.startsWith(ROOT + sep)) return send(res, 403, 'forbidden');
   try {
-    const data = await readFile(file);
+    let data = await readFile(file);
+    if (file.endsWith('index.html')) {
+      // Open Graph text = the live headline (escaped), so shared links show the real number.
+      const h = engine.state.board?.headline;
+      const desc = h?.text ? `${h.text}. ${h.howMatched}` : 'Community Notes for trading calls: is there a position behind the post? Live from the Centaur API.';
+      const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      const host = /^[a-z0-9.:-]+$/i.test(req.headers.host || '') ? req.headers.host : 'trade-notes.fly.dev';
+      const proto = host.startsWith('localhost') || host.startsWith('127.') ? 'http' : 'https';
+      data = Buffer.from(data.toString('utf8').replaceAll('__OG_DESC__', esc(desc)).replaceAll('__OG_IMAGE__', `${proto}://${host}/og.png`));
+    }
     send(res, 200, data, {
       'content-type': TYPES[extname(file)] || 'application/octet-stream',
       'cache-control': extname(file) === '.html' ? 'no-cache' : 'public, max-age=300',

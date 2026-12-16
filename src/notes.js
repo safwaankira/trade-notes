@@ -106,6 +106,17 @@ export function buildPost(group, bundles, now = Date.now()) {
     return note;
   });
   const src = group.source || {};
+  // Replies are conversation, not top-level calls ("no entry for me just yet" is a negation, not a pump).
+  // Be conservative: a reply never gets a red verdict; it becomes "Not enough data".
+  if (src.x?.replyTo) {
+    for (const n of notes) {
+      if (n.verdict.tone === 'red') {
+        n.verdict = { code: 'no_data', label: 'Not enough data — reply, not a top-level call', tone: 'grey', stamp: 'NO DATA', downgradedFrom: n.verdict.code };
+        n.backedByPosition = false;
+        n.talkOnly = false;
+      }
+    }
+  }
   return {
     id: group.id,
     url: src.url || null,

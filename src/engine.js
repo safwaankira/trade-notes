@@ -55,7 +55,8 @@ export function computeBoard(posts, now = Date.now()) {
       backedPct,
       notBackedPct: backedPct == null ? null : Math.round((100 - backedPct) * 10) / 10,
       talkOnlyPct: pct(talk, calls),
-      text: calls ? `Of ${calls.toLocaleString('en-US')} calls tracked in the last 7 days, ${backedPct}% were backed by an actual position` : null,
+      text: calls ? `${Math.round(100 - backedPct)}% of ${calls.toLocaleString('en-US')} calls on X this week had no matching Centaur position on record` : null,
+      howMatched: 'Matched on trader + asset + direction: an open position now or at post time, or an open within ±24h of the post.',
       windowStart: new Date(since).toISOString(),
     },
     traders,
@@ -77,21 +78,30 @@ export function selectFeed(posts, size = 40) {
   return [...exited.slice(0, per), ...talk.slice(0, per), ...backed.slice(0, per)];
 }
 
-/** The most damning notes for the top of the page: one per trader, worst first, biggest audience breaks ties. */
+/** Most damning, one of each: exited-before-posting, fastest shill → exit, talk-only from the biggest account.
+ *  Top-level posts only (no replies), one per trader. Empty slots are filled from the same ranking. */
 export function pickDamning(posts, n = 3) {
-  const rank = { exited_before: 0, shill_exit: 1, talk_only: 2 };
   const reach = (p) => p.author.audienceCount || 0;
-  const pool = posts.filter((p) => p.platform === 'X' && p.verdict.code in rank).sort((a, b) =>
-    rank[a.verdict.code] - rank[b.verdict.code] || (a.verdict.code === 'shill_exit' ? fastestExit(a) - fastestExit(b) : 0) || reach(b) - reach(a));
+  const pool = posts.filter((p) => p.platform === 'X' && !p.isReply);
+  const exitedBefore = pool.filter((p) => p.verdict.code === 'exited_before').sort((a, b) => reach(b) - reach(a) || newest(a, b));
+  const shill = pool.filter((p) => p.verdict.code === 'shill_exit').sort((a, b) => fastestExit(a) - fastestExit(b) || reach(b) - reach(a));
+  const talk = pool.filter((p) => p.verdict.code === 'talk_only').sort((a, b) => reach(b) - reach(a) || newest(a, b));
   const out = [];
   const seen = new Set();
-  for (const p of pool) {
-    if (seen.has(p.author.traderId)) continue;
-    seen.add(p.author.traderId);
-    out.push(p);
-    if (out.length === n) break;
-  }
-  return out;
+  const take = (list) => {
+    for (const p of list) {
+      if (seen.has(p.author.traderId) || out.includes(p)) continue;
+      seen.add(p.author.traderId);
+      out.push(p);
+      return true;
+    }
+    return false;
+  };
+  take(exitedBefore);
+  take(shill);
+  take(talk);
+  for (const list of [exitedBefore, shill, talk]) while (out.length < n && take(list));
+  return out.slice(0, n);
 }
 
 const chunk = (arr, n) => Array.from({ length: Math.ceil(arr.length / n) }, (_, i) => arr.slice(i * n, i * n + n));
@@ -477,18 +487,6 @@ export function createEngine(api, opts = {}) {
       history: hist ? hist.rows : null,
       stats: store.stats.get(trader.id) || statsD?.results?.[0] || null,
     };
-  }
-
-  async function assetsById(ids) {
-    const m = new Map();
-    if (!ids.length) return m;
-    try {
-      const d = await api.get('/assets', { assetIds: ids.slice(0, 200), limit: Math.min(200, ids.length) });
-      for (const a of d.results || []) m.set(a.id, { id: a.id, name: a.name, symbol: a.symbol, slug: a.slug, logoUrl: a.logoUrl });
-    } catch {
-      /* symbols fall back to null */
-    }
-    return m;
   }
 
   function groupShell(id, writtenAt, src, trader) {

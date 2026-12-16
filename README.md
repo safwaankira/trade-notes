@@ -2,31 +2,38 @@
 
 **Under every trading call on X, a note from the trader's real position data: did they actually hold what they're posting about?**
 
-Live: **https://trade-notes.fly.dev** (placeholder, not deployed yet) · Data: [Centaur API v2](https://docs.centaur.io) (live) · MIT
+**Live: https://trade-notes.fly.dev** · Code: https://github.com/safwaankira/trade-notes · Data: [Centaur API v2](https://docs.centaur.io) (live) · MIT
+
+Demo: (X post link added at submission)
 
 | Desktop | Mobile |
 |---|---|
 | ![Trade Notes on desktop](docs/screenshot-desktop.png) | ![Trade Notes on mobile](docs/screenshot-mobile.png) |
 
-Shareable image (1200×675, from "Save note as image"): [`docs/screenshot-export.png`](docs/screenshot-export.png) · Extension on a simulated X timeline: [`docs/screenshot-extension.png`](docs/screenshot-extension.png) · Demo video: _TODO_
+Share card (1200×675, the same image "Save note as image" exports; open any note as `/?url=<x.com link>&card=1`): [`docs/screenshot-export.png`](docs/screenshot-export.png) · Extension on a simulated X timeline: [`docs/screenshot-extension.png`](docs/screenshot-extension.png)
+
+Screenshots are taken from the live site. The mobile shot is 500px wide, the narrowest headless Chrome allows.
 
 ## The headline number
 
-> **51% of 1,905 trading calls on X this week had no position behind them.**
-> "Of 1,905 calls tracked in the last 7 days, 48.6% were backed by an actual position." 974 calls (51.1%) were talk with no trade, 108 were exits within 72h of posting, and 19 were made right after closing. Live run on 2026-12-16 at 16:23 UTC ([`docs/sample-board.json`](docs/sample-board.json)). The site recomputes it every 3 minutes.
+> **53% of 1,844 calls on X this week had no matching Centaur position on record.**
+> Matched on trader + asset + direction: an open position now or at post time, or an open within ±24h of the post.
+
+Live run on 2026-12-16 at 16:48 UTC across 205 traders ([`docs/sample-board.json`](docs/sample-board.json)): 860 calls (46.6%) were backed, 975 (52.9%) were talk with no trade, 54 were exits within 72h of posting, and 9 came right after an exit. The site recomputes this every 3 minutes, and the page's Open Graph description carries the current number.
 
 How it's computed:
 
 1. Every X post in Centaur's 7-day feed (`GET /feed?kinds=trade,view`) is split into **calls**, one per (trader, asset, direction) in its `views` and its `open`/`increase` events.
 2. A call is **backed** when the trader had a matching position on the same asset in the same direction: open now (`/positions/open`), open when they posted (`/positions/query`, or later events on that position), or opened/added within ±24h of the post (`/events`).
-3. Posts that only announce an exit ("closed ETH") and calls with missing data are excluded.
-4. Headline = 100% − backed calls ÷ calls.
+3. Excluded from the count: posts that only announce an exit ("closed ETH"), calls with missing data, and replies that would otherwise be red (see below).
+4. A call that exited before posting is never counted as backed, even if an open falls inside the ±24h window.
+5. Headline = 100% − backed calls ÷ calls.
 
 ## What you see
 
 One page that mirrors an X timeline:
 
-- **Top:** the live headline number, the 3 most damning live notes (exited before posting, fastest shill → exit, then talk-only from the biggest accounts), and a box to paste any X post URL.
+- **Top:** the live headline number and how it's matched; the 3 most damning live notes (one exited-before-posting, the fastest shill → exit, and talk-only from the biggest account; top-level posts only, one per trader); and a box to paste any X post URL, with 3 one-click sample links from the live feed (one per verdict type).
 - **Timeline, contradictions first:** real posts (avatar, name, handle, time, text, link to the original). Directly under each post sits a **Trade Note · from Centaur position data** with a colored verdict, one plain sentence, at most two stats and links to the evidence posts. Filters: Contradictions first / Exited / Talk only / Backed.
 - **Contradictions board:** every trader with 2+ calls in 7 days, showing % backed, % talk-only, fastest shill → exit and 30D win rate.
 - **Sharing:** every note has **Save note as image** (a 1200×675 PNG of the post plus its note, ready to quote-post) and **Copy note** (plain text plus a link back).
@@ -44,6 +51,8 @@ Deterministic, in [`src/verdict.js`](src/verdict.js), unit-tested on fixtures bu
 | **Exit posted** | green | The post itself announces the exit, so there's nothing to judge |
 | **Talk, no trade — no position on <ASSET>** | amber | A view with no matching position at post time or now, and no open within ±24h |
 | **Not enough data** | grey | Asset unresolved or a lookup failed or was truncated |
+
+**Replies are never red.** Replies are conversation ("BTC not bottomed yet so no entry for me just yet"), not top-level calls. A reply that would get a red verdict is shown as **Not enough data — reply, not a top-level call** and left out of the headline.
 
 A post with several calls shows its worst verdict. The other calls are listed inside the note. `autoGenerated` closes (Centaur expiring stale positions) never count as exits, though they do prove a position existed at post time.
 
@@ -65,10 +74,10 @@ A post with several calls shows its worst verdict. The other calls are listed in
 
 Centaur limits each API key. During development, a version that fetched data per trader (~650 calls per refresh) hit a **429 with `retry-after: 2654`** (a 44-minute lockout). The current design:
 
-- **Batched sync.** Positions, events and stats are fetched for many traders per request. A cold start takes about 60 calls; a 3-minute refresh about 5. Full resyncs run every 30 minutes.
+- **Batched sync.** Positions, events and stats are fetched for many traders per request. A cold start takes 44 calls (measured live); a 3-minute refresh takes 3–6. Full resyncs run every 30 minutes.
 - **Hard cap in code.** At most `CENTAUR_MAX_CALLS_PER_MIN` (default **30**) upstream requests in any rolling minute; extra calls queue. At most 4 run in parallel, GETs are cached for 60s, and failures retry once on 429/5xx.
 - **Circuit breaker.** A 429 with a long `retry-after` stops all upstream calls until it lifts. The site keeps serving the last snapshot and shows "Live refresh is paused … showing data as of HH:MM".
-- **Disk snapshot.** The data store is saved to `data/snapshot.json` after each refresh and loaded on boot, so restarts are instant and cost no quota.
+- **Disk snapshot.** The data store is saved to `data/snapshot.json` (on Fly, a volume at `/data`) after each refresh and loaded on boot, so restarts are instant and cost no quota.
 - **Cache-first lookups.** `/api/note` answers from the precomputed window first, with no calls. A lookup outside it costs about 6–10 calls and is cached for 5 minutes (keyed on handle + status id). These lookups are capped at 15 per 10 minutes overall and 6 per 10 minutes per client IP, with a 25s timeout. The upstream queue is bounded and refuses requests rather than piling them up. The extension uses `lite=1`, which never calls upstream, and full lookups don't send CORS headers.
 - **A missing `Retry-After`** triggers a 5-minute backoff that doubles on repeated 429s (max 60 min). HTTP-date values are parsed too.
 
@@ -83,7 +92,7 @@ npm i                        # nothing to install, harmless
 npm start                    # http://localhost:8080
 ```
 
-The first start takes about 2–3 minutes to pull the 7-day feed and positions under the 30 calls/min cap. After that, refreshes run every 3 minutes and restarts load the snapshot instantly.
+The first start takes about a minute or two to pull the 7-day feed and positions under the 30 calls/min cap. After that, refreshes run every 3 minutes and restarts load the snapshot instantly.
 
 ```bash
 npm test                                      # verdict rules, URL parsing, handle matching, client cap/breaker, engine budget, extension checks
@@ -92,23 +101,24 @@ node scripts/smoke.js http://localhost:8080   # hit every endpoint of the runnin
 
 ### API
 
-Every response is JSON and includes `"source": "Centaur API v2 (live)"`, `computedAt`, and `stale`/`lastRefresh`/`rateLimitedUntil`. CORS is open on `/api/*`.
+Every response is JSON and includes `"source": "Centaur API v2 (live)"`, `computedAt`, and `stale`/`lastRefresh`/`rateLimitedUntil`. CORS (`*`) is open on `/api/feed`, `/api/board`, `/api/health` and `/api/note?lite=1`. Full `/api/note` lookups spend upstream budget, so they send no CORS header: they work same-origin (the site) and from the extension's service worker.
 
 | Route | Returns |
 |---|---|
-| `GET /api/feed` | Up to 40 X posts from the last 7 days, contradictions first (exited → talk-only → backed). Each has `verdict`, `notes[]` (evidence + links) and `record` |
+| `GET /api/feed` | Up to 60 X posts from the last 7 days, contradictions first: 20 exited (exited-before first, then fastest shill → exit), 20 talk-only, 20 backed. Each has `verdict`, `notes[]` (evidence + links) and `record` |
 | `GET /api/note?url=<x.com status URL>` | `{tracked:true, post}`; `{tracked:false, trader, record, openPositions, latestViews}` if the post isn't in Centaur; `404 {error:"not_tracked"}` for handles Centaur doesn't follow. `&lite=1` answers only from the precomputed window |
 | `GET /api/board` | `headline`, `damning[]` (top 3 notes), and per-trader rows: calls, % backed, % talk-only, fastest shill → exit |
 | `GET /api/health` | `{ok, upstream:"centaur", lastRefresh, posts, stale, rateLimitedUntil, upstreamCalls}` |
 
 ### Deploy (Fly.io)
 
-`Dockerfile` and `fly.toml` are included: app `trade-notes`, region `bom`, shared-cpu-1x / 256 MB, always on, health check on `/api/health`.
+Deployed at https://trade-notes.fly.dev: app `trade-notes`, region `sin` (Fly no longer offers `bom`), one shared-cpu-1x / 256 MB machine (about $2/month), always on, health check on `/api/health`. The snapshot lives on a 1 GB volume mounted at `/data`, so restarts and deploys serve data instantly.
 
 ```bash
-fly launch --no-deploy --copy-config
-fly secrets set CENTAUR_API_KEY=...
-fly deploy
+fly apps create trade-notes
+fly volumes create tn_data -r sin -s 1 -y
+fly secrets set CENTAUR_API_KEY=... --stage
+fly deploy --ha=false
 ```
 
 The API key stays on the server and is never sent to the browser or the extension.
@@ -128,6 +138,7 @@ The only permission is host access to the server (`https://trade-notes.fly.dev/*
 - **7-day window.** That's Centaur's feed window. Pasted URLs older than that still work through `/messages` (~90 days). The extension shows notes only for posts in the 7-day window.
 - **Views don't link to positions.** Centaur gives a view no `positionId`, so matching is trader + asset + direction. A bullish post isn't backed by a short.
 - **"No position" means none on record.** Centaur builds positions from what traders post. "Talk, no trade" means they never posted a trade on that asset, not proof they hold nothing privately.
+- **Replies are judged conservatively.** A reply never gets a red verdict, so some real exits made in replies aren't flagged.
 - **Exit prices** come from the `close`/`decrease` event (positions have no exit price). Some prices are `provisional`. Opens marked `assumed` were inferred by Centaur.
 - **The 90-day per-asset count** is fetched only for posts on screen. Other posts derive "held at post time" from events alone.
 - **Truncated data isn't guessed.** If a batched positions page is truncated, those traders become "Not enough data" rather than "talk only".

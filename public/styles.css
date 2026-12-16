@@ -40,6 +40,11 @@ main { max-width: 640px; margin: 0 auto; border-left: 1px solid var(--line); bor
 h1 { margin: 0; font-family: var(--display); letter-spacing: -0.03em; }
 .hero-num { display: block; font-size: clamp(84px, 21vw, 150px); line-height: 0.86; font-weight: 800; color: var(--paper); font-variant-numeric: tabular-nums; }
 .hero-line { display: block; margin-top: 12px; font-size: clamp(23px, 4.8vw, 31px); line-height: 1.12; font-weight: 600; max-width: 19ch; }
+.how-matched { margin: 10px 0 0; color: var(--muted); font-size: 13px; }
+.samples { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+.paste .sample { font: 600 13px var(--ui); color: var(--tn-tone); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+.paste .sample:hover { border-color: var(--tn-tone); }
+.samples .tn-tone-red { --tn-tone: #ec4b4f; } .samples .tn-tone-amber { --tn-tone: #e0960f; } .samples .tn-tone-green { --tn-tone: #1fa463; }
 .hero-sub { margin: 14px 0 0; color: var(--muted); max-width: 58ch; }
 .hero-sub b { color: var(--text); font-weight: 600; }
 
@@ -132,6 +137,10 @@ code { font-family: var(--mono); font-size: 13px; background: #16181c; padding: 
 .export .tn-stats dt { font-size: 15px; }
 .export .tn-stats dd { font-size: 26px; }
 .export .tn-others, .export .tn-links, .export .tn-note-f { display: none; }
+
+.card-mode > :not(.export) { display: none !important; }
+.card-mode { overflow: hidden; }
+.export-visible { position: static; left: 0; }
 
 @media (max-width: 600px) {
   .top { padding: 10px 14px; }

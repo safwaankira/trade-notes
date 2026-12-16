@@ -146,6 +146,8 @@ export function analyzeClaim({ claim, writtenAt, messageId, openNow = [], histor
     return withVerdict(base, 'shill_exit', `Shill → ${after.type === 'decrease' ? 'trim' : 'exit'} in ${fmtDuration(base.exitAfterPost.minutes)}`);
   }
   if (before && !heldAtPostRow) {
+    // They had exited by the time they posted: an earlier open inside the ±24h window doesn't back this call.
+    base.backedByPosition = false;
     return withVerdict(base, 'exited_before', `Exited before posting — ${before.type === 'decrease' ? 'trimmed' : 'closed'} ${sym} ${fmtDuration(base.exitBeforePost.minutes)} earlier`);
   }
   if (heldNow) {

@@ -1,13 +1,21 @@
 # Fly.io config for Trade Notes (not deployed yet).
-# Deploy: fly launch --no-deploy --copy-config && fly secrets set CENTAUR_API_KEY=... && fly deploy
+# Deploy: fly apps create trade-notes && fly volumes create tn_data -r sin -s 1 -y
+#         fly secrets set CENTAUR_API_KEY=... --stage && fly deploy --ha=false
 app = "trade-notes"
-primary_region = "bom"
+primary_region = "sin"
 
 [build]
 
 [env]
   PORT = "8080"
   NODE_ENV = "production"
+  SNAPSHOT_PATH = "/data/snapshot.json"
+  CENTAUR_MAX_CALLS_PER_MIN = "30"
+
+# Snapshot survives restarts/deploys, so the site serves data instantly without spending API quota.
+[mounts]
+  source = "tn_data"
+  destination = "/data"
 
 [http_service]
   internal_port = 8080

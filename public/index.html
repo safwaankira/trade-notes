@@ -6,6 +6,14 @@
   <title>Trade Notes — Community Notes for trading calls</title>
   <meta name="description" content="Under every trading call on X, a note from real position data: did they actually hold what they're pumping? Live from the Centaur API.">
   <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trade Notes — Community Notes for trading calls">
+  <meta property="og:description" content="__OG_DESC__">
+  <meta property="og:image" content="__OG_IMAGE__">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trade Notes — Community Notes for trading calls">
+  <meta name="twitter:description" content="__OG_DESC__">
+  <meta name="twitter:image" content="__OG_IMAGE__">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +43,8 @@
   <main>
     <section class="hero" aria-labelledby="hero-title">
       <p class="kicker"><span class="live-dot" aria-hidden="true"></span><span id="kicker-text">Live from Centaur position data · last 7 days</span></p>
-      <h1 id="hero-title"><span class="hero-num" id="hero-num">··%</span> <span class="hero-line" id="hero-line">of trading calls on X this week had no position behind them.</span></h1>
+      <h1 id="hero-title"><span class="hero-num" id="hero-num">··%</span> <span class="hero-line" id="hero-line">of calls on X this week had no matching Centaur position on record.</span></h1>
+      <p class="how-matched" id="how-matched">Matched on trader + asset + direction: an open position now or at post time, or an open within ±24h of the post.</p>
       <p class="hero-sub" id="hero-sub">Checking every call against the trader's actual positions…</p>
 
       <form class="paste" id="paste" autocomplete="off">
@@ -44,6 +53,7 @@
           <input id="paste-url" name="url" type="url" inputmode="url" placeholder="Paste an x.com/…/status/… link" required>
           <button type="submit">Check post</button>
         </div>
+        <p class="samples" id="samples" hidden><span>Try one:</span></p>
       </form>
       <div id="paste-result" class="paste-result" aria-live="polite"></div>
     </section>
