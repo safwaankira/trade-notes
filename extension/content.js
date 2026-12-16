@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const U = globalThis.TradeNotesUI;
-  const seen = new WeakSet();
+  const seen = new WeakMap(); // article -> { statusId, res }
   const STATUS_RE = /^\/([A-Za-z0-9_]{1,15})\/status\/(\d{5,25})(?:\/|$)/;
 
   function permalink(article) {
@@ -44,12 +44,22 @@
   }
 
   function check(article) {
-    if (seen.has(article)) return;
     const link = permalink(article);
     if (!link) return; // not rendered yet; the observer will call again
-    seen.add(article);
+    // X re-renders a post's contents inside the same <article> (and can reuse it for another post),
+    // which wipes our pill: remember the answer per article + status and re-mount when it goes missing.
+    const prev = seen.get(article);
+    if (prev && prev.statusId === link.statusId) {
+      if (prev.res && !article.querySelector(':scope .tn-ext')) mount(article, prev.res.body.post, prev.res.server);
+      return;
+    }
+    const entry = { statusId: link.statusId, res: null };
+    seen.set(article, entry);
+    article.querySelectorAll(':scope .tn-ext').forEach((n) => n.remove()); // stale pill from a reused article
     chrome.runtime.sendMessage({ type: 'tn-note', handle: link.handle, statusId: link.statusId }, (res) => {
       if (chrome.runtime.lastError || !res || !res.ok) return; // only tracked posts get a note
+      if (seen.get(article) !== entry) return; // article now shows a different post
+      entry.res = res;
       mount(article, res.body.post, res.server);
     });
   }

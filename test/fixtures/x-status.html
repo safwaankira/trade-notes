@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>CryptoTony on X</title></head>
+<body>
+<div id="react-root"></div>
+<script>
+  // Mimics X's post-detail page: the SPA renders the conversation after load,
+  // the focal post first, then replies; X re-renders the focal article's contents once data arrives.
+  function article(handle, id, text, focal) {
+    const a = document.createElement('article');
+    a.setAttribute('data-testid', 'tweet');
+    a.setAttribute('role', 'article');
+    if (focal) a.setAttribute('tabindex', '-1');
+    const body = `
+      <div class="r-user"><div data-testid="User-Name"><a href="/${handle}" role="link"><span>${handle}</span></a>
+        ${focal ? '' : `<a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">Dec 15</time></a>`}</div></div>
+      <div><div data-testid="tweetText" lang="en"><span>${text}</span></div></div>
+      ${focal ? `<div class="meta"><a href="/${handle}/status/${id}" role="link"><time datetime="2026-12-15T10:00:00.000Z">10:00 AM · Dec 15, 2026</time></a>
+        <span> · </span><a href="/${handle}/status/${id}/analytics" role="link"><span>12K</span> Views</a></div>` : ''}
+      <div role="group"><button data-testid="reply">0</button></div>`;
+    a.innerHTML = `<div class="css-175oi2r"><div class="css-175oi2r">${body}</div></div>`;
+    const cell = document.createElement('div');
+    cell.setAttribute('data-testid', 'cellInnerDiv');
+    cell.appendChild(a);
+    return cell;
+  }
+  setTimeout(() => {
+    const main = document.createElement('main');
+    main.setAttribute('role', 'main');
+    const tl = document.createElement('div');
+    tl.setAttribute('aria-label', 'Timeline: Conversation');
+    tl.appendChild(article('CryptoTony__', '2132541635430928570', '$BTC looking strong here, adding.', true));
+    tl.appendChild(article('someone_else', '2132541635430928999', 'nice call', false));
+    main.appendChild(tl);
+    document.getElementById('react-root').appendChild(main);
+    // X first paints the focal post from cache, then re-renders the same <article>'s contents when the
+    // full conversation arrives. Anything injected inside the old subtree is gone after this.
+    if (!/norerender/.test(location.search)) {
+      setTimeout(() => {
+        const a = document.querySelector('article[tabindex="-1"]');
+        const fresh = article('CryptoTony__', '2132541635430928570', '$BTC looking strong here, adding.', true).firstChild;
+        a.replaceChildren(...fresh.childNodes);
+      }, 4000);
+    }
+  }, 300);
+</script>
+</body>
+</html>
