@@ -1,0 +1,14 @@
+{
+  "name": "trade-notes",
+  "version": "1.0.0",
+  "description": "Community Notes for trading calls: a receipt under every trader's post, built on the live Centaur API v2.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "test": "node --test test/*.test.js",
+    "sync-ext": "node scripts/sync-extension.js"
+  }
+}

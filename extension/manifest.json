@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Trade Notes \u2014 Community Notes for trading calls",
+  "short_name": "Trade Notes",
+  "version": "1.0.0",
+  "description": "Adds a Trade Note under tweets from traders tracked by Centaur: did they actually hold what they're posting about?",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*",
+        "https://mobile.twitter.com/*"
+      ],
+      "js": [
+        "note.js",
+        "content.js"
+      ],
+      "css": [
+        "note.css",
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": false
+  },
+  "host_permissions": [
+    "https://trade-notes.fly.dev/*"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ]
+}

@@ -1,0 +1,4 @@
+.tn-ext { margin: 10px 0 4px; position: relative; z-index: 1; }
+.tn-ext-body { margin-top: 2px; max-width: 560px; }
+.tn-ext .tn-note { margin-top: 8px; }
+.tn-ext-more { display: inline-block; margin-top: 6px; font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: rgb(139, 145, 150); }

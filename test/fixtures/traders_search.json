@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "data": {
+    "results": [
+      {
+        "id": 2934,
+        "name": "Francis",
+        "slug": "francis",
+        "avatarUrl": "https://pbs.twimg.com/profile_images/2074181786838372352/Or8SgjTC_400x400.jpg",
+        "source": {
+          "platform": "X",
+          "sourceIdentityId": "1858227799280230400",
+          "displayName": "Francis",
+          "handle": "FrancisCashFlow",
+          "avatarUrl": "https://pbs.twimg.com/profile_images/2074181786838372352/Or8SgjTC_400x400.jpg",
+          "profileUrl": "https://x.com/FrancisCashFlow",
+          "audienceCount": 7347
+        }
+      }
+    ],
+    "meta": {
+      "hasMore": false,
+      "nextCursor": null,
+      "serverTime": "2026-12-16T15:20:12.418Z"
+    }
+  },
+  "requestId": "7d4f8cf5-10ca-4785-8732-6ec46f429252"
+}

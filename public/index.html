@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Trade Notes — Community Notes for trading calls</title>
+  <meta name="description" content="Under every trading call on X, a note from real position data: did they actually hold what they're pumping? Live from the Centaur API.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500;700&display=swap" crossorigin="anonymous">
+  <link rel="stylesheet" href="/note.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/note.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#timeline">Skip to the timeline</a>
+  <header class="top">
+    <a class="wordmark" href="/" aria-label="Trade Notes home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16"><path d="M2 2.5h12v8.5l-4 3.5H2z M10 15v-4h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4.5 6h7M4.5 8.5h4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+      <span class="wm-name">Trade Notes</span>
+      <span class="wm-tag">Community Notes for trading calls</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#timeline">Timeline</a>
+      <a href="#board">Board</a>
+      <a href="#how">How it works</a>
+    </nav>
+  </header>
+
+  <div id="banner" class="banner" role="status" hidden></div>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="kicker"><span class="live-dot" aria-hidden="true"></span><span id="kicker-text">Live from Centaur position data · last 7 days</span></p>
+      <h1 id="hero-title"><span class="hero-num" id="hero-num">··%</span> <span class="hero-line" id="hero-line">of trading calls on X this week had no position behind them.</span></h1>
+      <p class="hero-sub" id="hero-sub">Checking every call against the trader's actual positions…</p>
+
+      <form class="paste" id="paste" autocomplete="off">
+        <label for="paste-url">Check any X post</label>
+        <div class="paste-row">
+          <input id="paste-url" name="url" type="url" inputmode="url" placeholder="Paste an x.com/…/status/… link" required>
+          <button type="submit">Check post</button>
+        </div>
+      </form>
+      <div id="paste-result" class="paste-result" aria-live="polite"></div>
+    </section>
+
+    <section class="damning" aria-labelledby="damning-title">
+      <h2 id="damning-title">Most damning right now</h2>
+      <div id="damning" class="timeline"><div class="state">Loading live notes…</div></div>
+    </section>
+
+    <section id="timeline" class="feed" aria-labelledby="feed-title">
+      <div class="section-head">
+        <h2 id="feed-title">Timeline, contradictions first</h2>
+        <p class="section-sub">Real posts from the traders Centaur tracks, each with a note built from their positions. The page leads with exits and talk-only calls.</p>
+      </div>
+      <div class="chips" role="group" aria-label="Filter notes">
+        <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">Contradictions first <span></span></button>
+        <button type="button" class="chip" data-filter="exited" aria-pressed="false">Exited <span></span></button>
+        <button type="button" class="chip" data-filter="talk" aria-pressed="false">Talk only <span></span></button>
+        <button type="button" class="chip" data-filter="backed" aria-pressed="false">Backed <span></span></button>
+      </div>
+      <div id="posts" class="timeline" aria-busy="true"><div class="state">Loading live posts…</div></div>
+    </section>
+
+    <section id="board" class="board" aria-labelledby="board-title">
+      <div class="section-head">
+        <h2 id="board-title">Contradictions board</h2>
+        <p class="section-sub" id="board-sub">Traders with at least 2 calls in the last 7 days.</p>
+      </div>
+      <div class="board-controls">
+        <label for="board-sort">Sort</label>
+        <select id="board-sort">
+          <option value="talk">Most talk-only</option>
+          <option value="exit">Fastest shill → exit</option>
+          <option value="calls">Most calls</option>
+          <option value="backed">Most backed</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Trader</th><th scope="col" class="num">Calls</th><th scope="col">Backed by a position</th><th scope="col" class="num">Talk only</th><th scope="col" class="num">Fastest exit</th><th scope="col" class="num">30D win</th></tr>
+          </thead>
+          <tbody id="board-rows"><tr><td colspan="6" class="state">Loading the board…</td></tr></tbody>
+        </table>
+      </div>
+      <button type="button" class="more" id="board-more" hidden>Show all traders</button>
+    </section>
+
+    <section id="how" class="how" aria-labelledby="how-title">
+      <h2 id="how-title">How a note is decided</h2>
+      <p>Centaur turns traders' posts into views (talk) and trades (positions). Each call in a post is matched to that trader's positions on the same asset and direction, and the first rule that fits wins:</p>
+      <ul class="rules">
+        <li class="tn-tone-red"><span class="tn-dot"></span><b>Shill → exit in Nh</b> They closed or trimmed the position within 72h after the post.</li>
+        <li class="tn-tone-red"><span class="tn-dot"></span><b>Exited before posting</b> They closed within 24h before posting, and held nothing when they posted.</li>
+        <li class="tn-tone-green"><span class="tn-dot"></span><b>Backed</b> They hold the position now, held it at post time, or opened it within 24h of the post.</li>
+        <li class="tn-tone-amber"><span class="tn-dot"></span><b>Talk, no trade</b> They posted a view with no matching position, then or now.</li>
+        <li class="tn-tone-grey"><span class="tn-dot"></span><b>Not enough data</b> The asset or the positions couldn't be resolved.</li>
+      </ul>
+      <p class="fine">No position on record means none was recorded, not proof of what someone holds privately. System-generated closes never count as exits. No AI is involved: every note comes from these rules.</p>
+
+      <h3 id="extension">See notes on x.com</h3>
+      <p>The Chrome extension adds a small <span class="tn-pill tn-tone-amber demo-pill">Trade Note: TALK ONLY</span> under tweets from tracked traders. Click it to expand the note.</p>
+      <ol>
+        <li>Download the repo, open <code>chrome://extensions</code>, and turn on <b>Developer mode</b>.</li>
+        <li>Click <b>Load unpacked</b> and choose the <code>extension/</code> folder.</li>
+        <li>Optional: point it at your own server in the extension options.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Data: <b>Centaur API v2 (live)</b> · computed <time id="computed-at">—</time></p>
+    <p><a href="https://github.com/safwaankira/trade-notes" rel="noopener">GitHub</a> · <a href="#extension">Chrome extension</a> · <a href="/api/health">Status</a> · Not financial advice.</p>
+  </footer>
+  <noscript><p class="state">Trade Notes needs JavaScript to load live notes.</p></noscript>
+</body>
+</html>
